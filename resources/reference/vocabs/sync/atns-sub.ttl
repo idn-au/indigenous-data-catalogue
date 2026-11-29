@@ -706,10 +706,11 @@ cs:
     skos:altLabel "Agreements, Treaties and Negotiated Settlements Subjects"@en ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2026-06-22"^^xsd:date ;
-    schema:dateModified "2026-08-14"^^xsd:date ;
-    schema:keywords "Treaties" ;
+    schema:dateModified "2026-11-29"^^xsd:date ;
+    schema:keywords "Treaties" , "Reference" ;
+    schema:additionalType schema:DefinedTermSet ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
     schema:version "None" ;
-    schema:codeRepository "https://github.com/idn-au/atns-preservation"^^xsd:anyURI ;
+    schema:codeRepository "https://github.com/idn-au/indigenous-data-catalogue"^^xsd:anyURI ;
 .
