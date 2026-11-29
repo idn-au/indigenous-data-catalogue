@@ -106,7 +106,7 @@ The Native Title Representative Body for this area is the Yamatji Marlpa Aborigi
         atns-sub:e52a2091-dcda-569c-aafb-6497428c615c ,
         atns-sub:f630e08a-ea9c-57e3-ab87-066e4b9ad57e ,
         "Demo" ;
-    schema:mainEntityOfPage <https://database.atns.net.au/agreement.asp?EntityID=8100> ;
+    schema:mainEntityOfPage "https://database.atns.net.au/agreement.asp?EntityID=8100"^^xsd:anyURI ;
     schema:name "Yamatji Nation Indigenous Land Use Agreement (ILUA)"@en ;
     schema:spatialCoverage <https://data.idnau.org/pid/nntt/WI2020-002> ;
     schema:startDate "2020-07-30"^^xsd:date ;
