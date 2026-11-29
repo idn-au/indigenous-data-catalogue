@@ -89,6 +89,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://data.idnau.org/pid/vocab/indigeneity> ,
         <https://data.idnau.org/pid/vocab/lc-notices> ,
         <https://data.idnau.org/pid/vocab/massacre-roles> ,
+        <https://data.idnau.org/pid/vocab/massacre-weapons> ,
         <https://data.idnau.org/pid/vocab/org-indigeneity> ,
         <https://data.idnau.org/pid/vocab/oric> ,
         <https://data.idnau.org/pid/vocab/persons-indigenous-status> ,

@@ -385,9 +385,11 @@ cs:
         atns-ref:ff2fbe3e-26e6-5133-8acb-8edaa1078ff3 ;
     skos:historyNote "Derived manually from the ATNS reference types report to support preservation and migration of the ATNS data. Source record 182 was omitted because it has no label."@en ;
     skos:prefLabel "ATNS Reference Types"@en ;
+    schema:keywords "Reference" ;
+    schema:additionalType schema:DefinedTermSet ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2026-06-24"^^xsd:date ;
-    schema:dateModified "2026-08-14"^^xsd:date ;
+    schema:dateModified "2026-11-29"^^xsd:date ;
     schema:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;

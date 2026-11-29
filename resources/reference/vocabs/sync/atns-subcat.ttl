@@ -1589,10 +1589,12 @@ cs:
         atns-subcat:0057a2c2-f2e6-5896-942d-c99eeaa42337 ;
     skos:historyNote "2026-06-24 - Derived manually from the ATNS subcategories.tsv report to support preservation and migration of the ATNS data. Source records 326, 334, 335, 338, 339, 340 were omitted because they have no label."@en , "2026-08-14 - Subcategory definitions were recovered from archived ATNS website pages. Each enriched concept cites the capture used; these historical definitions have not been reconfirmed by the current ATNS custodians."@en ;
     skos:prefLabel "ATNS Subcategories"@en ;
-    schema:codeRepository "https://github.com/idn-au/atns-preservation"^^xsd:anyURI ;
+    schema:additionalType schema:DefinedTermSet ;
+    schema:keywords "Reference" ;
+    schema:codeRepository "https://github.com/idn-au/indigenous-data-catalogue"^^xsd:anyURI ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2026-06-24"^^xsd:date ;
-    schema:dateModified "2026-08-14"^^xsd:date ;
+    schema:dateModified "2026-11-29"^^xsd:date ;
     schema:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;

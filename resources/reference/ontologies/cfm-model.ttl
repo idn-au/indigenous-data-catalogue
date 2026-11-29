@@ -23,6 +23,8 @@ cfm:ont
     rdfs:member
         cfm:aboriginalPlaceName ,
         cfm:attackersDead ,
+        cfm:attackerDescription ,
+        cfm:attackers ,
         cfm:attackTime ,
         cfm:colony ,
         cfm:corroborationRating ,
@@ -34,14 +36,18 @@ cfm:ont
         cfm:policeDistrict ,
         cfm:sourceRecordType ,
         cfm:transport ,
+        cfm:victimDescription ,
         cfm:victimNotes ,
+        cfm:victims ,
         cfm:victimsDead ,
         cfm:weaponsUsed ;
     schema:creator <https://linked.data.gov.au/org/idn> ;
     schema:dateCreated "2026-08-05"^^xsd:date ;
-    schema:dateModified "2026-08-21"^^xsd:date ;
+    schema:dateModified "2026-11-29"^^xsd:date ;
     schema:description "Model for the Colonial Frontier Massacres in Australia, 1788–1930 dataset."@en ;
     schema:name "Colonial Frontier Massacres in Australia Ontology"@en ;
+    schema:additionalType schema:DataModel ;
+    schema:keywords "Reference" ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
 .
 
@@ -67,6 +73,27 @@ cfm:aboriginalPlaceName
     schema:name "Aboriginal or Torres Strait Islander place name"@en ;
     skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
 .
+
+cfm:attackerDescription
+    a rdf:Property ;
+    rdfs:comment "Description of an attacker"@en ;
+    rdfs:domain cfm:Massacre ;
+    rdfs:isDefinedBy cfm:ont ;
+    rdfs:range xsd:string ;
+    schema:name "Attacker description"@en ;
+    skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
+.
+
+cfm:attackers
+    a rdf:Property ;
+    rdfs:comment "Attackers"@en ;
+    rdfs:domain cfm:Massacre ;
+    rdfs:isDefinedBy cfm:ont ;
+    rdfs:range xsd:string ;
+    schema:name "Attackers"@en ;
+    skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
+.
+
 
 cfm:attackTime
     a rdf:Property ;
@@ -178,6 +205,16 @@ cfm:transport
     skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
 .
 
+cfm:victimDescription
+    a rdf:Property ;
+    rdfs:comment "Source notes qualifying the victim information for a massacre event."@en ;
+    rdfs:domain cfm:Massacre ;
+    rdfs:isDefinedBy cfm:ont ;
+    rdfs:range xsd:string ;
+    schema:name "Victim description"@en ;
+    skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
+.
+
 cfm:victimNotes
     a rdf:Property ;
     rdfs:comment "Source notes qualifying the victim information for a massacre event."@en ;
@@ -195,6 +232,16 @@ cfm:victimsDead
     rdfs:isDefinedBy cfm:ont ;
     rdfs:range xsd:integer ;
     schema:name "Victims dead"@en ;
+    skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
+.
+
+cfm:victims
+    a rdf:Property ;
+    rdfs:comment "Source notes qualifying the victim information for a massacre event."@en ;
+    rdfs:domain cfm:Massacre ;
+    rdfs:isDefinedBy cfm:ont ;
+    rdfs:range xsd:string ;
+    schema:name "Victims"@en ;
     skos:historyNote "Developed for the Colonial Frontier Massacres in Australia Ontology."@en ;
 .
 
