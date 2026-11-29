@@ -20,7 +20,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     a skos:Concept ;
     dcterms:provenance "Created for the IDN project, 2026"@en ;
     rdfs:isDefinedBy cs: ;
-    skos:broader :persons ;
     skos:definition "The median age of persons per unit area" ;
     skos:inScheme cs: ;
     skos:prefLabel "Median Age"@en ;
@@ -30,7 +29,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     a skos:Concept ;
     dcterms:provenance "Created for the IDN project, 2026"@en ;
     rdfs:isDefinedBy cs: ;
-    skos:broader :persons ;
     skos:definition "The median income of income earning persons per unit area" ;
     skos:inScheme cs: ;
     skos:prefLabel "Median Income"@en ;
@@ -72,5 +70,5 @@ cs:
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
-    schema:version "1" ;
+    schema:version "2" ;
 .
