@@ -2,6 +2,7 @@ PREFIX dcat: <http://www.w3.org/ns/dcat#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 PREFIX odrl: <http://www.w3.org/ns/odrl/2/>
+PREFIX odrl-model: <https://www.w3.org/TR/odrl-model/>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX prof: <http://www.w3.org/ns/dx/prof/>
 PREFIX prov: <http://www.w3.org/ns/prov#>
@@ -614,6 +615,10 @@ prof:hasResource
 prof:hasRole
     schema:description "The function of an artifact described by a Resource Descriptor, such as specification, guidance etc."@en ;
     schema:name "has role" ;
+.
+
+odrl-model:
+    schema:name "ODRL Information Model 2.2"@en ;
 .
 
 odrl:
