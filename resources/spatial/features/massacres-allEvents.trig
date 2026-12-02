@@ -466,7 +466,7 @@ ns1:td0c77
     ns1:corroborationRating "***" ;
     ns1:knownDate "February 1839" ;
     ns1:languageGroup "Djadjawurrung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -506,7 +506,7 @@ ns1:td0c78
     ns1:corroborationRating "*" ;
     ns1:knownDate "1890" ;
     ns1:languageGroup "Wongai" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Goldfields" ;
     ns1:retaliationForDeaths "Prospector named Cahill" ;
     ns1:sourceRecordType "Site" ;
@@ -551,7 +551,7 @@ ns1:td0c79
     ns1:corroborationRating "***" ;
     ns1:knownDate "1839" ;
     ns1:languageGroup "Djargurd Wurrung or Keeray- Woorroong or Wirngilgnad dhalinanong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -596,7 +596,7 @@ ns1:td0c7a
     ns1:corroborationRating "*" ;
     ns1:knownDate "1839" ;
     ns1:languageGroup "Djadjawurrung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -635,7 +635,7 @@ ns1:td0c7b
     ns1:corroborationRating "***" ;
     ns1:knownDate "1886" ;
     ns1:languageGroup "Yamatji" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Gascoyne" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -676,7 +676,7 @@ ns1:td0c7c
     ns1:corroborationRating "*" ;
     ns1:knownDate "1840" ;
     ns1:languageGroup "Wulluwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -717,7 +717,7 @@ ns1:td0c7d
     ns1:corroborationRating "***" ;
     ns1:knownDate "8 March 1840" ;
     ns1:languageGroup "Nundadjali" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -764,7 +764,7 @@ ns1:td0c7e
     ns1:corroborationRating "**" ;
     ns1:knownDate "1 April 1840" ;
     ns1:languageGroup "Wulluwurrung or Nundadjali" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -823,7 +823,7 @@ ns1:td0c7f
     ns1:corroborationRating "***" ;
     ns1:knownDate "11 June 1840" ;
     ns1:languageGroup "Djab wurrung or Gai wurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:retaliationForDeaths "Patrick Codd" ;
     ns1:sourceRecordType "Site" ;
@@ -865,7 +865,7 @@ ns1:td0c80
     ns1:corroborationRating "*" ;
     ns1:knownDate "1830" ;
     ns1:languageGroup "Whadjuk" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Perth" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -907,7 +907,7 @@ ns1:td0c81
     ns1:corroborationRating "***" ;
     ns1:knownDate "9 June 1838" ;
     ns1:languageGroup "Djadjawurrung or Ngurai-illamwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -951,7 +951,7 @@ ns1:td0c82
     ns1:corroborationRating "*" ;
     ns1:knownDate "1860" ;
     ns1:languageGroup "Kaniyang / Wardandi" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Bridgetown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -992,7 +992,7 @@ ns1:td0c83
     ns1:corroborationRating "***" ;
     ns1:knownDate "1840" ;
     ns1:languageGroup "Djabwurrung or Gai wurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1034,7 +1034,7 @@ ns1:td0c84
     ns1:corroborationRating "***" ;
     ns1:knownDate "12 and 29 August 1840" ;
     ns1:languageGroup "Djabwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1077,7 +1077,7 @@ ns1:td0c85
     ns1:corroborationRating "***" ;
     ns1:knownDate "28 June 1837" ;
     ns1:languageGroup "Wardandi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Busselton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1119,7 +1119,7 @@ ns1:td0c86
     ns1:corroborationRating "**" ;
     ns1:knownDate "October 1840" ;
     ns1:languageGroup "Gunnai or Tatungalung or Braiakaulung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "stock" ;
     ns1:sourceRecordType "Site" ;
@@ -1160,7 +1160,7 @@ ns1:td0c87
     ns1:corroborationRating "***" ;
     ns1:knownDate "30 July 1837" ;
     ns1:languageGroup "Wardandi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Busselton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1204,7 +1204,7 @@ ns1:td0c88
     ns1:corroborationRating "***" ;
     ns1:knownDate "November 1840" ;
     ns1:languageGroup "Nundadjali or Wulluwwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -1248,7 +1248,7 @@ ns1:td0c89
     ns1:corroborationRating "***" ;
     ns1:knownDate "12/1927" ;
     ns1:languageGroup "Nyikena" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "West Kimberley" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1290,7 +1290,7 @@ ns1:td0c8a
     ns1:corroborationRating "**" ;
     ns1:knownDate "November 1840" ;
     ns1:languageGroup "Pirtpirtwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -1331,7 +1331,7 @@ ns1:td0c8b
     ns1:corroborationRating "**" ;
     ns1:knownDate "7 November 1908" ;
     ns1:languageGroup "Wongai" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Laverton" ;
     ns1:retaliationForDeaths "Inter se fighting" ;
     ns1:sourceRecordType "Site" ;
@@ -1374,7 +1374,7 @@ ns1:td0c8c
     ns1:corroborationRating "*" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Tatungalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "stock" ;
     ns1:sourceRecordType "Site" ;
@@ -1416,7 +1416,7 @@ ns1:td0c8d
     ns1:corroborationRating "***" ;
     ns1:knownDate "11/09/1910" ;
     ns1:languageGroup "Wongai" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Laverton" ;
     ns1:retaliationForDeaths "Inter-se fighting." ;
     ns1:sourceRecordType "Site" ;
@@ -1459,7 +1459,7 @@ ns1:td0c8e
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1841" ;
     ns1:languageGroup "Djabwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1500,7 +1500,7 @@ ns1:td0c8f
     ns1:corroborationRating "**" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Knenknenwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1542,7 +1542,7 @@ ns1:td0c90
     ns1:corroborationRating "***" ;
     ns1:knownDate "May 1885" ;
     ns1:languageGroup "Garawa, Mara, Yanyuwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -1585,7 +1585,7 @@ ns1:td0c91
     ns1:corroborationRating "*" ;
     ns1:knownDate "13 May 1841" ;
     ns1:languageGroup "Marrawarra, Ngintait" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1625,7 +1625,7 @@ ns1:td0c92
     ns1:corroborationRating "**" ;
     ns1:knownDate "1910" ;
     ns1:languageGroup "Ngarinyman, Karrangpurru, Nungali, Malngin, Wardaman, Ngaliwurru, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Victoria River" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -1673,7 +1673,7 @@ ns1:td0c93
     ns1:corroborationRating "**" ;
     ns1:knownDate "February 1842" ;
     ns1:languageGroup "Koornkopanoot or Bi:gwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -1715,7 +1715,7 @@ ns1:td0c94
     ns1:corroborationRating "*" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Bundjalung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1756,7 +1756,7 @@ ns1:td0c95
     ns1:corroborationRating "***" ;
     ns1:knownDate "24 February 1842" ;
     ns1:languageGroup "Gai wurrung or Djabwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -1797,7 +1797,7 @@ ns1:td0c96
     ns1:corroborationRating "*" ;
     ns1:knownDate "September 1842" ;
     ns1:languageGroup "Bundjalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Clarence" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1838,7 +1838,7 @@ ns1:td0c97
     ns1:corroborationRating "**" ;
     ns1:knownDate "18 August 1842" ;
     ns1:languageGroup "Tatungalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -1880,7 +1880,7 @@ ns1:td0c98
     ns1:knownDate "1928" ;
     ns1:languageGroup "Warlpiri" ;
     ns1:massacreGroup "1928: Coniston, NT" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Barrow Creek" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -1946,7 +1946,7 @@ ns1:td0c99
     ns1:corroborationRating "*" ;
     ns1:knownDate "December 1842" ;
     ns1:languageGroup "Tatungalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -1989,7 +1989,7 @@ ns1:td0c9a
     ns1:corroborationRating "***" ;
     ns1:knownDate "1892" ;
     ns1:languageGroup "Garawa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "Ted Lenehan" ;
     ns1:sourceRecordType "Site" ;
@@ -2032,7 +2032,7 @@ ns1:td0c9b
     ns1:corroborationRating "**" ;
     ns1:knownDate "late 1880s" ;
     ns1:languageGroup "Garawa, Yanuywa, Gudanji" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Palmerston (Darwin)" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2075,7 +2075,7 @@ ns1:td0c9c
     ns1:knownDate "July 1843" ;
     ns1:languageGroup "Brataualung" ;
     ns1:massacreGroup "1843: Warrigal Creek, Gippsland, PPD/VIC" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -2231,7 +2231,7 @@ ns1:td0c9d
     ns1:knownDate "July 1843" ;
     ns1:languageGroup "Brataualung" ;
     ns1:massacreGroup "1843: Warrigal Creek, Gippsland, PPD/VIC" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -2281,7 +2281,7 @@ ns1:td0c9e
     ns1:knownDate "1893" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
     ns1:massacreGroup "1893: Behn River reprisals, WA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Victoria River" ;
     ns1:retaliationForDeaths "Trooper Joe Collins at the Behn River" ;
     ns1:sourceRecordType "Site" ;
@@ -2325,7 +2325,7 @@ ns1:td0c9f
     ns1:knownDate "July 1843" ;
     ns1:languageGroup "Brataualung" ;
     ns1:massacreGroup "1843: Warrigal Creek, Gippsland, PPD/VIC" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -2370,7 +2370,7 @@ ns1:td0ca0
     ns1:knownDate "July 1843" ;
     ns1:languageGroup "Brataualung" ;
     ns1:massacreGroup "1843: Warrigal Creek, Gippsland, PPD/VIC" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -2423,7 +2423,7 @@ ns1:td0ca1
     ns1:knownDate "5 July 1827" ;
     ns1:languageGroup "Pallittore" ;
     ns1:massacreGroup "1827: Quamby Bluff, Western Marshes, VDL/TAS" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "2 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -2467,7 +2467,7 @@ ns1:td0ca2
     ns1:corroborationRating "**" ;
     ns1:knownDate "1920" ;
     ns1:languageGroup "Gurindji" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Wave Hill" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2512,7 +2512,7 @@ ns1:td0ca3
     ns1:corroborationRating "***" ;
     ns1:knownDate "6 August 1843" ;
     ns1:languageGroup "Djabwurrung or Nundadjali" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -2554,7 +2554,7 @@ ns1:td0ca4
     ns1:corroborationRating "***" ;
     ns1:knownDate "September 1843" ;
     ns1:languageGroup "Dhauwurd wurrung, Gunditjmara" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Portland" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -2602,7 +2602,7 @@ ns1:td0ca5
     ns1:corroborationRating "*" ;
     ns1:knownDate "August 1894" ;
     ns1:languageGroup "Luritja" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2646,7 +2646,7 @@ ns1:td0ca6
     ns1:knownDate "1906" ;
     ns1:languageGroup "Yolngu, Djinang" ;
     ns1:massacreGroup "1903-1908: Arafura Station" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2705,7 +2705,7 @@ ns1:td0ca7
     ns1:corroborationRating "**" ;
     ns1:knownDate "November 1843" ;
     ns1:languageGroup "Nundadjali or Mardidjali" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -2745,7 +2745,7 @@ ns1:td0ca8
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
     ns1:corroborationRating "***" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2790,7 +2790,7 @@ ns1:td0ca9
     ns1:corroborationRating "*" ;
     ns1:knownDate "1842" ;
     ns1:languageGroup "Tatungalung or Brabralung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -2831,7 +2831,7 @@ ns1:td0caa
     ns1:corroborationRating "**" ;
     ns1:knownDate "1920" ;
     ns1:languageGroup "Manngayarri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wave Hill" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -2873,7 +2873,7 @@ ns1:td0cab
     ns1:corroborationRating "**" ;
     ns1:knownDate "2 July 1845" ;
     ns1:languageGroup "Buandig" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -2915,7 +2915,7 @@ ns1:td0cac
     ns1:corroborationRating "**" ;
     ns1:knownDate "27/08/1841" ;
     ns1:languageGroup "Marrawarra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -2959,7 +2959,7 @@ ns1:td0cad
     ns1:corroborationRating "*" ;
     ns1:knownDate "July 1845" ;
     ns1:languageGroup "Mardidjali" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -2999,7 +2999,7 @@ ns1:td0cae
     ns1:corroborationRating "*" ;
     ns1:knownDate "1824" ;
     ns1:languageGroup "Biripi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:retaliationForDeaths "wounding of 2 soldiers" ;
     ns1:sourceRecordType "Site" ;
@@ -3042,7 +3042,7 @@ ns1:td0caf
     ns1:corroborationRating "*" ;
     ns1:knownDate "1824" ;
     ns1:languageGroup "Biripi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot, Boat" ;
@@ -3083,7 +3083,7 @@ ns1:td0cb0
     ns1:corroborationRating "***" ;
     ns1:knownDate "20 December 1846" ;
     ns1:languageGroup "Tatungalung or Krauatungalang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "Alleged kidnapping of white woman" ;
     ns1:sourceRecordType "Site" ;
@@ -3152,7 +3152,7 @@ ns1:td0cb1
     ns1:corroborationRating "*" ;
     ns1:knownDate "1826" ;
     ns1:languageGroup "Biripi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -3194,7 +3194,7 @@ ns1:td0cb2
     ns1:corroborationRating "*" ;
     ns1:knownDate "July 1847" ;
     ns1:languageGroup "Gunditjmara, Wulluwurrung or Djabwurrung or Gai wurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -3286,7 +3286,7 @@ ns1:td0cb3
     ns1:corroborationRating "**" ;
     ns1:knownDate "1894" ;
     ns1:languageGroup "Ngarinyman, Karrangpurru, Nungali, Malngin, Wardaman, Ngaliwurru, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -3328,7 +3328,7 @@ ns1:td0cb4
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1848" ;
     ns1:languageGroup "Wemba Wemba or Wadi Wadi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Murray" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3370,7 +3370,7 @@ ns1:td0cb5
     ns1:corroborationRating "**" ;
     ns1:knownDate "1894" ;
     ns1:languageGroup "Ngarinyman, Karrangpurru, Nungali, Malngin, Wardaman, Ngaliwurru, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -3413,7 +3413,7 @@ ns1:td0cb6
     ns1:corroborationRating "*" ;
     ns1:knownDate "1850" ;
     ns1:languageGroup "Tatungalung or Brabralung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3455,7 +3455,7 @@ ns1:td0cb7
     ns1:corroborationRating "**" ;
     ns1:knownDate "1910" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -3500,7 +3500,7 @@ ns1:td0cb8
     ns1:corroborationRating "*" ;
     ns1:knownDate "1851" ;
     ns1:languageGroup "Krauatungalang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -3541,7 +3541,7 @@ ns1:td0cb9
     ns1:corroborationRating "**" ;
     ns1:knownDate "1925" ;
     ns1:languageGroup "Ngarinman, Bilinara, Pililuna" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3583,7 +3583,7 @@ ns1:td0cba
     ns1:corroborationRating "*" ;
     ns1:knownDate "Early 1850s" ;
     ns1:languageGroup "Dhauwurd wurrung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3629,7 +3629,7 @@ ns1:td0cbb
     ns1:corroborationRating "***" ;
     ns1:knownDate "13 December 1884" ;
     ns1:languageGroup "Arrernte" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "Alleged attempted murder." ;
     ns1:sourceRecordType "Site" ;
@@ -3675,7 +3675,7 @@ ns1:td0cbc
     ns1:knownDate "1886" ;
     ns1:languageGroup "Garawa, Yanuywa, Gudanji" ;
     ns1:massacreGroup "1886: Abner Range, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Roper River" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3723,7 +3723,7 @@ ns1:td0cbd
     ns1:corroborationRating "*" ;
     ns1:knownDate "November 1854" ;
     ns1:languageGroup "Jandwadjali" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Wimmera" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3764,7 +3764,7 @@ ns1:td0cbe
     ns1:corroborationRating "*" ;
     ns1:knownDate "1884" ;
     ns1:languageGroup "Nyangga" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Burketown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3805,7 +3805,7 @@ ns1:td0cbf
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/ppd> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "1841-2" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Murray" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -3871,7 +3871,7 @@ ns1:td0cc0
     ns1:corroborationRating "*" ;
     ns1:knownDate "August 1852" ;
     ns1:languageGroup "Baanbay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Armidale" ;
     ns1:retaliationForDeaths "3" ;
     ns1:sourceRecordType "Site" ;
@@ -3950,7 +3950,7 @@ ns1:td0cc1
     ns1:corroborationRating "*" ;
     ns1:knownDate "1840" ;
     ns1:languageGroup "unknown" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Gippsland" ;
     ns1:retaliationForDeaths "Unknown" ;
     ns1:sourceRecordType "Site" ;
@@ -3991,7 +3991,7 @@ ns1:td0cc2
     ns1:corroborationRating "*" ;
     ns1:knownDate "August 1839" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4033,7 +4033,7 @@ ns1:td0cc3
     ns1:corroborationRating "**" ;
     ns1:knownDate "01/09/1794" ;
     ns1:languageGroup "Bediagal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Parramatta" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4074,7 +4074,7 @@ ns1:td0cc4
     ns1:corroborationRating "*" ;
     ns1:knownDate "1854" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4120,7 +4120,7 @@ ns1:td0cc5
     ns1:corroborationRating "*" ;
     ns1:knownDate "07/06/1795" ;
     ns1:languageGroup "Bediagal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Parramatta" ;
     ns1:retaliationForDeaths "2 settlers" ;
     ns1:sourceRecordType "Site" ;
@@ -4160,7 +4160,7 @@ ns1:td0cc6
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nt> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Miriwoong and Gajirrabeng" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wyndham, WA" ;
     ns1:retaliationForDeaths "Richard (Rudolph) Augustus Pilchowski" ;
     ns1:sourceRecordType "Site" ;
@@ -4204,7 +4204,7 @@ ns1:td0cc7
     ns1:corroborationRating "***" ;
     ns1:knownDate "27/04/1805" ;
     ns1:languageGroup "Bediagal/Dharug" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Green Hills (Windsor)" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4244,7 +4244,7 @@ ns1:td0cc8
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "February 1883" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Normanton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4286,7 +4286,7 @@ ns1:td0cc9
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/03/1806" ;
     ns1:languageGroup "Thawa or Djirringany" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Sydney" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4328,7 +4328,7 @@ ns1:td0cca
     ns1:corroborationRating "**" ;
     ns1:knownDate "16 February 1879" ;
     ns1:languageGroup "Guugu Yimidhirr" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4376,7 +4376,7 @@ ns1:td0ccb
     ns1:corroborationRating "***" ;
     ns1:knownDate "17/04/1816" ;
     ns1:languageGroup "Gundungurra" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Parramatta" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4418,7 +4418,7 @@ ns1:td0ccc
     ns1:knownDate "18 December 1864" ;
     ns1:languageGroup "Kunjen / Kokomini" ;
     ns1:massacreGroup "1864: Mitchell River, QLD" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Somerset" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4460,7 +4460,7 @@ ns1:td0ccd
     ns1:corroborationRating "***" ;
     ns1:knownDate "01/10/1818" ;
     ns1:languageGroup "Dharawal" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Sydney" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4500,7 +4500,7 @@ ns1:td0cce
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
     ns1:corroborationRating "***" ;
     ns1:languageGroup "Garrwa" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4541,7 +4541,7 @@ ns1:td0ccf
     ns1:corroborationRating "*" ;
     ns1:knownDate "July 1886" ;
     ns1:languageGroup "Garrawa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "Cattle killing." ;
     ns1:sourceRecordType "Site" ;
@@ -4583,7 +4583,7 @@ ns1:td0cd0
     ns1:corroborationRating "**" ;
     ns1:knownDate "11 September 1824" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bathurst" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4627,7 +4627,7 @@ ns1:td0cd1
     ns1:corroborationRating "***" ;
     ns1:knownDate "1910 circa" ;
     ns1:languageGroup "Gurdanji" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -4675,7 +4675,7 @@ ns1:td0cd2
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Bathurst" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -4793,7 +4793,7 @@ ns1:td0cd3
     ns1:corroborationRating "***" ;
     ns1:knownDate "15/12/1843" ;
     ns1:languageGroup "Yorta Yorta, Bangerang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Murray" ;
     ns1:retaliationForDeaths "2 employees of Horatio Spencer Wills" ;
     ns1:sourceRecordType "Site" ;
@@ -4846,7 +4846,7 @@ ns1:td0cd4
     ns1:corroborationRating "***" ;
     ns1:knownDate "1 Sept 1826" ;
     ns1:languageGroup "Wonnarua" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wallis Plains (Maitland)" ;
     ns1:retaliationForDeaths "2 convict workmen" ;
     ns1:sourceRecordType "Site" ;
@@ -4893,7 +4893,7 @@ ns1:td0cd5
     ns1:knownDate "16 December 1864" ;
     ns1:languageGroup "Kunjen / Kokomini" ;
     ns1:massacreGroup "1864: Mitchell River, QLD" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Somerset" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -4935,7 +4935,7 @@ ns1:td0cd6
     ns1:corroborationRating "***" ;
     ns1:knownDate "30/07/1827" ;
     ns1:languageGroup "Iwaidja" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Sydney" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -4979,7 +4979,7 @@ ns1:td0cd7
     ns1:corroborationRating "**" ;
     ns1:knownDate "August 1928" ;
     ns1:languageGroup "Warlpiri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "Horse killing" ;
     ns1:sourceRecordType "Site" ;
@@ -5025,7 +5025,7 @@ ns1:td0cd8
     ns1:corroborationRating "***" ;
     ns1:knownDate "April  1828" ;
     ns1:languageGroup "Gamilaraay or Guyinbaraay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wallis Plains (Maitland)" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -5067,7 +5067,7 @@ ns1:td0cd9
     ns1:corroborationRating "**" ;
     ns1:knownDate "01/07/1831" ;
     ns1:languageGroup "Guwar" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -5107,7 +5107,7 @@ ns1:td0cda
     ns1:corroborationRating "*" ;
     ns1:knownDate "Jan - Dec 1836" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:retaliationForDeaths "2 stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -5146,7 +5146,7 @@ ns1:td0cdb
     ns1:corroborationRating "*" ;
     ns1:knownDate "1900" ;
     ns1:languageGroup "Allura or Ngarinyman" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -5190,7 +5190,7 @@ ns1:td0cdc
     ns1:corroborationRating "***" ;
     ns1:knownDate "27/05/1836" ;
     ns1:languageGroup "Kureinji or Dadi Dadi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5231,7 +5231,7 @@ ns1:td0cdd
     ns1:corroborationRating "*" ;
     ns1:knownDate "1912" ;
     ns1:languageGroup "Warlpiri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:retaliationForDeaths "Possibly in reprisal for the death of John Stewart" ;
     ns1:sourceRecordType "Site" ;
@@ -5291,7 +5291,7 @@ ns1:td0cde
     ns1:corroborationRating "**" ;
     ns1:knownDate "June/July 1836" ;
     ns1:languageGroup "Gamilaraay" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Maitland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5332,7 +5332,7 @@ ns1:td0cdf
     ns1:corroborationRating "*" ;
     ns1:knownDate "May 1824" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bathurst" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -5373,7 +5373,7 @@ ns1:td0ce0
     ns1:corroborationRating "***" ;
     ns1:knownDate "26/01/1838" ;
     ns1:languageGroup "Gamilaraay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wallis Plains (Maitland)" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5414,7 +5414,7 @@ ns1:td0ce1
     ns1:corroborationRating "*" ;
     ns1:knownDate "`1841" ;
     ns1:languageGroup "Bundjalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Kempsey" ;
     ns1:retaliationForDeaths "P.C. Pagan" ;
     ns1:sourceRecordType "Site" ;
@@ -5457,7 +5457,7 @@ ns1:td0ce2
     ns1:knownDate "March 1838" ;
     ns1:languageGroup "Gamilaraay" ;
     ns1:massacreGroup "1838: Slaughterhouse Creek" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Scone" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5514,7 +5514,7 @@ ns1:td0ce3
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1824" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bathurst" ;
     ns1:retaliationForDeaths "Wiradjuri killing seven workers in a 24 hour period, comprising six assigned servants, Richard Taylor, John Dowden, James Florid, James Buckley, James Donnelly and Joseph Rae and free worker, David Brown." ;
     ns1:sourceRecordType "Site" ;
@@ -5558,7 +5558,7 @@ ns1:td0ce4
     ns1:corroborationRating "***" ;
     ns1:knownDate "10/06/1838" ;
     ns1:languageGroup "Wirayaraay (Gamilaraay)" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Scone" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5600,7 +5600,7 @@ ns1:td0ce5
     ns1:corroborationRating "*" ;
     ns1:knownDate "March 1839" ;
     ns1:languageGroup "Tati tati" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5640,7 +5640,7 @@ ns1:td0ce6
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Arrernte" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -5679,7 +5679,7 @@ ns1:td0ce7
     ns1:corroborationRating "***" ;
     ns1:knownDate "late May 1840" ;
     ns1:languageGroup "Dhanggati" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5719,7 +5719,7 @@ ns1:td0ce8
     ns1:corroborationRating "*" ;
     ns1:knownDate "1826" ;
     ns1:languageGroup "Paredarerme" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Sorell" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -5761,7 +5761,7 @@ ns1:td0ce9
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/05/1841" ;
     ns1:languageGroup "Baanbay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Armidale" ;
     ns1:retaliationForDeaths "3 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -5805,7 +5805,7 @@ ns1:td0cea
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Marrawarra" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Warrior(s)" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -5845,7 +5845,7 @@ ns1:td0ceb
     ns1:corroborationRating "***" ;
     ns1:knownDate "01/10/1841" ;
     ns1:languageGroup "Yugara or Giabal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -5885,7 +5885,7 @@ ns1:td0cec
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/ppd> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Djabwurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -5927,7 +5927,7 @@ ns1:td0ced
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/04/1841" ;
     ns1:languageGroup "Bundjalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Grafton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -5966,7 +5966,7 @@ ns1:td0cee
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Yiiji, Ngarinyin" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6007,7 +6007,7 @@ ns1:td0cef
     ns1:corroborationRating "***" ;
     ns1:knownDate "01/02/1842" ;
     ns1:languageGroup "Giggarbarah, Woongunbarah and other groups in transit" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -6048,7 +6048,7 @@ ns1:td0cf0
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Kaurareg" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Somerset" ;
     ns1:retaliationForDeaths "17" ;
     ns1:sourceRecordType "Site" ;
@@ -6099,7 +6099,7 @@ ns1:td0cf1
     ns1:corroborationRating "**" ;
     ns1:knownDate "24/10/1841" ;
     ns1:languageGroup "Ngiyampaa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wellington" ;
     ns1:retaliationForDeaths "3" ;
     ns1:sourceRecordType "Site" ;
@@ -6140,7 +6140,7 @@ ns1:td0cf2
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Unggarangi, Umida, Warwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Warrior(s)" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -6179,7 +6179,7 @@ ns1:td0cf3
     ns1:corroborationRating "*" ;
     ns1:knownDate "11/09/1842" ;
     ns1:languageGroup "Guyambal or Ngarabul or Marbal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Armidale" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -6221,7 +6221,7 @@ ns1:td0cf4
     ns1:corroborationRating "***" ;
     ns1:languageGroup "Gayiri" ;
     ns1:massacreGroup "1861: Cullin la Ringo Aftermath, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:retaliationForDeaths "19" ;
     ns1:sourceRecordType "Site" ;
@@ -6268,7 +6268,7 @@ ns1:td0cf5
     ns1:corroborationRating "*" ;
     ns1:knownDate "late 1842" ;
     ns1:languageGroup "Bigambul?" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Drayton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6306,7 +6306,7 @@ ns1:td0cf6
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Whadjuk, Ballardong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "3" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -6374,7 +6374,7 @@ ns1:td0cf7
     ns1:corroborationRating "***" ;
     ns1:knownDate "30/07/1843" ;
     ns1:languageGroup "Yugara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Drayton" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -6414,7 +6414,7 @@ ns1:td0cf8
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Garawa, Gunindiri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -6452,7 +6452,7 @@ ns1:td0cf9
     ns1:corroborationRating "*" ;
     ns1:knownDate "Jan - Dec 1843" ;
     ns1:languageGroup "Dhanggati" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6492,7 +6492,7 @@ ns1:td0cfa
     ns1:corroborationRating "***" ;
     ns1:knownDate "Sept - Oct 1843" ;
     ns1:languageGroup "Yugara or Garumngar" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6533,7 +6533,7 @@ ns1:td0cfb
     ns1:corroborationRating "***" ;
     ns1:knownDate "17/10/1844" ;
     ns1:languageGroup "Bundjalung, Marbal or Ngarbal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Armidale" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -6575,7 +6575,7 @@ ns1:td0cfc
     ns1:corroborationRating "*" ;
     ns1:knownDate "1844 - 1847" ;
     ns1:languageGroup "Gawambaraay or Bigambul?" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Warialda" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6615,7 +6615,7 @@ ns1:td0cfd
     ns1:corroborationRating "**" ;
     ns1:knownDate "1845" ;
     ns1:languageGroup "Geynyan?" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Warialda" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6656,7 +6656,7 @@ ns1:td0cfe
     ns1:corroborationRating "**" ;
     ns1:knownDate "01/03/1845" ;
     ns1:languageGroup "Guyambal or Ngarabul or Marbal" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Armidale" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6697,7 +6697,7 @@ ns1:td0cff
     ns1:corroborationRating "**" ;
     ns1:knownDate "1845" ;
     ns1:languageGroup "Dhanggati" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -6738,7 +6738,7 @@ ns1:td0d00
     ns1:corroborationRating "*" ;
     ns1:knownDate "October 1846" ;
     ns1:languageGroup "Dhanggati" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Macquarie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6779,7 +6779,7 @@ ns1:td0d01
     ns1:corroborationRating "*" ;
     ns1:knownDate "1846" ;
     ns1:languageGroup "Dadi Dadi or Weki Weki" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Albury" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -6819,7 +6819,7 @@ ns1:td0d02
     ns1:corroborationRating "***" ;
     ns1:knownDate "mid-April 1847" ;
     ns1:languageGroup "Buyibara or Yugarabul" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -6859,7 +6859,7 @@ ns1:td0d03
     ns1:corroborationRating "***" ;
     ns1:knownDate "12-30 September 1847" ;
     ns1:languageGroup "Bigambul or Gawambaraay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Warialda" ;
     ns1:retaliationForDeaths "Johnny Mark" ;
     ns1:sourceRecordType "Site" ;
@@ -6901,7 +6901,7 @@ ns1:td0d04
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/10/1847" ;
     ns1:languageGroup "Gungabula" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Warialda" ;
     ns1:retaliationForDeaths "son of John Marks" ;
     ns1:sourceRecordType "Site" ;
@@ -6943,7 +6943,7 @@ ns1:td0d05
     ns1:corroborationRating "***" ;
     ns1:knownDate "29/11/1847" ;
     ns1:languageGroup "Gumbaynggnir" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Grafton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -6984,7 +6984,7 @@ ns1:td0d06
     ns1:corroborationRating "*" ;
     ns1:knownDate "1848" ;
     ns1:languageGroup "Bigambul from north of the Macintyre" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:retaliationForDeaths "stockman, Tierney" ;
     ns1:sourceRecordType "Site" ;
@@ -7030,7 +7030,7 @@ ns1:td0d07
     ns1:corroborationRating "*" ;
     ns1:knownDate "1848" ;
     ns1:languageGroup "Mandandanji or Bigambul or Wirray Wirray or Kogai" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7071,7 +7071,7 @@ ns1:td0d08
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/10/1848" ;
     ns1:languageGroup "Mandandanji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:retaliationForDeaths "John Gore and William Lowe" ;
     ns1:sourceRecordType "Site" ;
@@ -7113,7 +7113,7 @@ ns1:td0d09
     ns1:corroborationRating "**" ;
     ns1:knownDate "23/04/1849" ;
     ns1:languageGroup "Mandandanji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -7155,7 +7155,7 @@ ns1:td0d0a
     ns1:corroborationRating "***" ;
     ns1:knownDate "01/05/1849" ;
     ns1:languageGroup "Wiriyaraay or Gawambaraay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Warialda" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -7196,7 +7196,7 @@ ns1:td0d0b
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/05/1849" ;
     ns1:languageGroup "Marbal or Guyambul" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Warialda" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7237,7 +7237,7 @@ ns1:td0d0c
     ns1:corroborationRating "*" ;
     ns1:knownDate "June/July 1849" ;
     ns1:languageGroup "Taribelang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Maryborough" ;
     ns1:retaliationForDeaths "2 Pegg brotthers, shepherds at Gin Gin station." ;
     ns1:sourceRecordType "Site" ;
@@ -7280,7 +7280,7 @@ ns1:td0d0d
     ns1:corroborationRating "**" ;
     ns1:knownDate "Late July 1849" ;
     ns1:languageGroup "Mandandanji or Bigambul or Wirray Wirray or Kogai" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7321,7 +7321,7 @@ ns1:td0d0e
     ns1:corroborationRating "***" ;
     ns1:knownDate "04/03/1850" ;
     ns1:languageGroup "Mandandanji  or Barunggam" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7364,7 +7364,7 @@ ns1:td0d0f
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/10/1850" ;
     ns1:languageGroup "Mandandanji or Barunggam" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7405,7 +7405,7 @@ ns1:td0d10
     ns1:corroborationRating "***" ;
     ns1:knownDate "24 Dec 1851 - 3 Jan 1852" ;
     ns1:languageGroup "[Butchulla] or a collection of clans that had sought refuge on the island" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Maryborough" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7453,7 +7453,7 @@ ns1:td0d11
     ns1:corroborationRating "*" ;
     ns1:knownDate "between 5 and 8 May 1852" ;
     ns1:languageGroup "Mandandanji" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7494,7 +7494,7 @@ ns1:td0d12
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Gamilaraay, Bigambul" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Surat" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7546,7 +7546,7 @@ ns1:td0d13
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/11/1852" ;
     ns1:languageGroup "Mandandanji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -7589,7 +7589,7 @@ ns1:td0d14
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/11/1854" ;
     ns1:languageGroup "Gubbi Gubbi? or Butchulla?" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Maryborough" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7630,7 +7630,7 @@ ns1:td0d15
     ns1:corroborationRating "*" ;
     ns1:knownDate "1856" ;
     ns1:languageGroup "Dhanggati" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Grafton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot, Horse" ;
@@ -7671,7 +7671,7 @@ ns1:td0d16
     ns1:corroborationRating "**" ;
     ns1:knownDate "October 1837" ;
     ns1:languageGroup "Gamilaraay (Gomeroi)" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wallis Plains (Maitland)" ;
     ns1:retaliationForDeaths "4 stockmen; 2 assigned to George Bowman at Terry Hie Hie staton and 2 assigned to John Cobb at Anambah station on the Gwydir River. end to man at Terry Hie Hie station  s" ;
     ns1:sourceRecordType "Site" ;
@@ -7789,7 +7789,7 @@ ns1:td0d17
     ns1:corroborationRating "***" ;
     ns1:knownDate "23/02 /1827" ;
     ns1:languageGroup "Wonnarua" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Newcastle" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -7834,7 +7834,7 @@ ns1:td0d18
     ns1:corroborationRating "**" ;
     ns1:knownDate "01/08/1838" ;
     ns1:languageGroup "Wiriyaraay or Gamilaraay or Yugambul" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Muswellbrook" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7875,7 +7875,7 @@ ns1:td0d19
     ns1:corroborationRating "*" ;
     ns1:knownDate "1835" ;
     ns1:languageGroup "Gamilaraay or Nganyaywana" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Wallis Plains (Maitland)" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -7917,7 +7917,7 @@ ns1:td0d1a
     ns1:corroborationRating "**" ;
     ns1:knownDate "22/12/1832" ;
     ns1:languageGroup "Noonucal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -7957,7 +7957,7 @@ ns1:td0d1b
     ns1:corroborationRating "***" ;
     ns1:knownDate "1829" ;
     ns1:languageGroup "Whadjuk Noongar" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Perth" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -8012,7 +8012,7 @@ ns1:td0d1c
     ns1:corroborationRating "*" ;
     ns1:knownDate "1853/54" ;
     ns1:languageGroup "Bundjalung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Lismore" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -8056,7 +8056,7 @@ ns1:td0d1d
     ns1:corroborationRating "***" ;
     ns1:knownDate "3 May 1830" ;
     ns1:languageGroup "Whadjuk Noongar" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Perth" ;
     ns1:retaliationForDeaths "Retaliation for what were considered as acts of aggression on colonists' stock." ;
     ns1:sourceRecordType "Site" ;
@@ -8143,7 +8143,7 @@ ns1:td0d1e
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "01/09/1845" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wellington" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -8228,7 +8228,7 @@ ns1:td0d1f
     ns1:corroborationRating "*" ;
     ns1:knownDate "April-September  1833" ;
     ns1:languageGroup "Whadjuk Noongar" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Perth" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -8270,7 +8270,7 @@ ns1:td0d20
     ns1:corroborationRating "***" ;
     ns1:knownDate "28 October 1834" ;
     ns1:languageGroup "Pinjarup Noongar" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Pinjarra - Peel region" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -8316,7 +8316,7 @@ ns1:td0d21
     ns1:corroborationRating "**" ;
     ns1:knownDate "1843" ;
     ns1:languageGroup "Bundjalung, Birihn" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Grafton" ;
     ns1:retaliationForDeaths "5" ;
     ns1:sourceRecordType "Site" ;
@@ -8366,7 +8366,7 @@ ns1:td0d22
     ns1:corroborationRating "*" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Pooncarie/Parkantyi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Walgett" ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -8407,7 +8407,7 @@ ns1:td0d23
     ns1:corroborationRating "***" ;
     ns1:knownDate "February-March1841" ;
     ns1:languageGroup "Wardandi Noongar" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Busselton - South West region" ;
     ns1:retaliationForDeaths "Reprisal for killing settler George Layman" ;
     ns1:sourceRecordType "Site" ;
@@ -8451,7 +8451,7 @@ ns1:td0d24
     ns1:corroborationRating "*" ;
     ns1:knownDate "Jan/Feb 1859" ;
     ns1:languageGroup "Pooncarie/Parkantyi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Walgett" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -8492,7 +8492,7 @@ ns1:td0d25
     ns1:corroborationRating "**" ;
     ns1:knownDate "June- August 1854" ;
     ns1:languageGroup "Naaguja, Nanda" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geraldton - Midwest region" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing and threats to kill shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -8532,7 +8532,7 @@ ns1:td0d27
     ns1:corroborationRating "***" ;
     ns1:knownDate "April 1865" ;
     ns1:languageGroup "Yawru, Karajarri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "La Grange Bay - West Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for disappearance of Panter, Harding and Goldwyer." ;
     ns1:sourceRecordType "Site" ;
@@ -8575,7 +8575,7 @@ ns1:td0d28
     ns1:corroborationRating "***" ;
     ns1:knownDate "1870" ;
     ns1:languageGroup "Murrawarri and possibly Ngemba, Ngaampaa, Paakandji, Morawari, Budjiti, Barranbinya, Muruwari, Kooma, Kamilaroi or Wailwan people." ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Walgett" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -8635,7 +8635,7 @@ ns1:td0d29
     ns1:corroborationRating "***" ;
     ns1:knownDate "May 1868" ;
     ns1:languageGroup "Jaburara (or Yaburrara, Yapurarra)" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Roebourne - Pilbara region" ;
     ns1:retaliationForDeaths "Reprisal for killing PC Griffis" ;
     ns1:sourceRecordType "Site" ;
@@ -8679,7 +8679,7 @@ ns1:td0d2a
     ns1:corroborationRating "*" ;
     ns1:knownDate "11/11/1839" ;
     ns1:languageGroup "Tati tati" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Goulburn" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -8721,7 +8721,7 @@ ns1:td0d2b
     ns1:corroborationRating "***" ;
     ns1:knownDate "July-September  1886" ;
     ns1:languageGroup "Jaru, Kitja, Wawarl" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for killing of Fred Marriott." ;
     ns1:sourceRecordType "Site" ;
@@ -8763,7 +8763,7 @@ ns1:td0d2c
     ns1:corroborationRating "***" ;
     ns1:knownDate "July 1869" ;
     ns1:languageGroup "Thalanyji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Roebourne - Pilbara region" ;
     ns1:retaliationForDeaths "Reprisal for killing of William Griffiths, speared near Ashburton River." ;
     ns1:sourceRecordType "Site" ;
@@ -8868,7 +8868,7 @@ ns1:td0d2d
     ns1:corroborationRating "*" ;
     ns1:knownDate "1834" ;
     ns1:languageGroup "Binghi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gloucester" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -8978,7 +8978,7 @@ ns1:td0d2e
     ns1:corroborationRating "***" ;
     ns1:knownDate "October-November 1880" ;
     ns1:languageGroup "Minang Noongar" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Ravensthorpe South West region" ;
     ns1:retaliationForDeaths "Reprisal for killing of John Dunn by Yandawalla allegedly for raping an Aboriginal girl." ;
     ns1:sourceRecordType "Site" ;
@@ -9019,7 +9019,7 @@ ns1:td0d2f
     ns1:corroborationRating "*" ;
     ns1:knownDate "1835" ;
     ns1:languageGroup "Binghi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gloucester" ;
     ns1:retaliationForDeaths "5 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -9081,7 +9081,7 @@ ns1:td0d30
     ns1:knownDate "November 1886 - January 1887" ;
     ns1:languageGroup "Worla, Jaru, Kitja" ;
     ns1:massacreGroup "1886: John Durack Massacres, NT/WA" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for the killing of John Durack." ;
     ns1:sourceRecordType "Site" ;
@@ -9124,7 +9124,7 @@ ns1:td0d31
     ns1:knownDate "01/11/1857" ;
     ns1:languageGroup "Yiman" ;
     ns1:massacreGroup "1857-1858: Hornet Bank Reprisal Massacres, NSW/QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:retaliationForDeaths "Hornet Bank massacre" ;
     ns1:sourceRecordType "Site" ;
@@ -9167,7 +9167,7 @@ ns1:td0d32
     ns1:corroborationRating "***" ;
     ns1:knownDate "April 1888" ;
     ns1:languageGroup "Kitja, Worla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for spearing of a horse." ;
     ns1:sourceRecordType "Site" ;
@@ -9210,7 +9210,7 @@ ns1:td0d33
     ns1:corroborationRating "***" ;
     ns1:knownDate "July- September  1888" ;
     ns1:languageGroup "Kija" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for the killing of teamster George Barnett" ;
     ns1:sourceRecordType "Site" ;
@@ -9253,7 +9253,7 @@ ns1:td0d34
     ns1:corroborationRating "**" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Worimi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Raymond Terrace" ;
     ns1:retaliationForDeaths "2 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -9296,7 +9296,7 @@ ns1:td0d35
     ns1:corroborationRating "***" ;
     ns1:knownDate "June-August 1892" ;
     ns1:languageGroup "Bunuba, Nyikina" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Fitzroy Crossing - West Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for the killing of Robert Allen and Thomas Henry." ;
     ns1:sourceRecordType "Site" ;
@@ -9338,7 +9338,7 @@ ns1:td0d36
     ns1:corroborationRating "*" ;
     ns1:knownDate "1828" ;
     ns1:languageGroup "Worimi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Raymond Terrace" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -9382,7 +9382,7 @@ ns1:td0d37
     ns1:knownDate "18/09/1893" ;
     ns1:languageGroup "Mirriwong, Kitja, Jaru" ;
     ns1:massacreGroup "1893: Behn River reprisals, WA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for (1) cattle killing; and (2) spearing Trooper Collins." ;
     ns1:sourceRecordType "Site" ;
@@ -9427,7 +9427,7 @@ ns1:td0d38
     ns1:corroborationRating "**" ;
     ns1:knownDate "Nov 1859" ;
     ns1:languageGroup "Yiman" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -9479,7 +9479,7 @@ ns1:td0d39
     ns1:corroborationRating "***" ;
     ns1:knownDate "October-November  1893" ;
     ns1:languageGroup "Kitja, Jaru, Mirrawong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged stock losses" ;
     ns1:sourceRecordType "Site" ;
@@ -9520,7 +9520,7 @@ ns1:td0d3a
     ns1:corroborationRating "***" ;
     ns1:knownDate "March 1860" ;
     ns1:languageGroup "Yiman" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Surat" ;
     ns1:retaliationForDeaths "3 stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -9567,7 +9567,7 @@ ns1:td0d3b
     ns1:corroborationRating "***" ;
     ns1:knownDate "May-June 1899" ;
     ns1:languageGroup "Yiiji, Ngarinyin" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for the killing of Ah Sing and Native Assistant Dicky." ;
     ns1:sourceRecordType "Site" ;
@@ -9609,7 +9609,7 @@ ns1:td0d3c
     ns1:corroborationRating "***" ;
     ns1:knownDate "December 1894-January 1895" ;
     ns1:languageGroup "Bunuba" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Fitzroy Crossing - Kimberley" ;
     ns1:retaliationForDeaths "Reprisals following killing of PC Richardson" ;
     ns1:sourceRecordType "Site" ;
@@ -9650,7 +9650,7 @@ ns1:td0d3d
     ns1:corroborationRating "***" ;
     ns1:knownDate "11 November 1895" ;
     ns1:languageGroup "Kitja, Mirrawong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wyndham - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisals for alleged cattle killing." ;
     ns1:sourceRecordType "Site" ;
@@ -9691,7 +9691,7 @@ ns1:td0d3e
     ns1:corroborationRating "***" ;
     ns1:knownDate "19/10/1861" ;
     ns1:languageGroup "Gungabula" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Taroom" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -9734,7 +9734,7 @@ ns1:td0d3f
     ns1:corroborationRating "***" ;
     ns1:knownDate "27 December 1895" ;
     ns1:languageGroup "Mirrawong Gadgerong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wyndham - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing." ;
     ns1:sourceRecordType "Site" ;
@@ -9776,7 +9776,7 @@ ns1:td0d40
     ns1:corroborationRating "***" ;
     ns1:languageGroup "Mandalgu" ;
     ns1:massacreGroup "1861: Cullin la Ringo Aftermath, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Leichhardt" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -9820,7 +9820,7 @@ ns1:td0d41
     ns1:corroborationRating "***" ;
     ns1:knownDate "22 September 1896 - 30 January 1897." ;
     ns1:languageGroup "Kitja, Worla, Jaru, Mirrawong" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Argyle - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing." ;
     ns1:sourceRecordType "Site" ;
@@ -9863,7 +9863,7 @@ ns1:td0d42
     ns1:knownDate "10/12/1861" ;
     ns1:languageGroup "Mandalgu" ;
     ns1:massacreGroup "1861: Cullin la Ringo Aftermath, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Leichhardt" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -9912,7 +9912,7 @@ ns1:td0d43
     ns1:corroborationRating "***" ;
     ns1:knownDate "14 August 1896" ;
     ns1:languageGroup "Bunuba, Nyikina, Unggarangi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Fitzroy Crossing -West Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for attacks on colonists." ;
     ns1:sourceRecordType "Site" ;
@@ -9953,7 +9953,7 @@ ns1:td0d44
     ns1:corroborationRating "*" ;
     ns1:knownDate "1 December 1861" ;
     ns1:languageGroup "Ngawun" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Burke" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -9994,7 +9994,7 @@ ns1:td0d45
     ns1:corroborationRating "***" ;
     ns1:knownDate "June 1895" ;
     ns1:languageGroup "Goonyiyandi, Bunuba" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Fitzroy Crossing" ;
     ns1:retaliationForDeaths "Reprisals for alleged cattle killing." ;
     ns1:sourceRecordType "Site" ;
@@ -10036,7 +10036,7 @@ ns1:td0d46
     ns1:corroborationRating "***" ;
     ns1:knownDate "19/11/1894" ;
     ns1:languageGroup "Bunuba, Nykina, Goonyiyandi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Fitzroy Crossing - West Kimberley" ;
     ns1:retaliationForDeaths "Reprisals in the search for Jandamarra" ;
     ns1:sourceRecordType "Site" ;
@@ -10078,7 +10078,7 @@ ns1:td0d47
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "Oct 1866" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "South Kennedy" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10117,7 +10117,7 @@ ns1:td0d48
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Mirrawong Gadjerong" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Removal of Aboriginal people from Cattle stations" ;
     ns1:sourceRecordType "Site" ;
@@ -10158,7 +10158,7 @@ ns1:td0d49
     ns1:corroborationRating "***" ;
     ns1:knownDate "1908" ;
     ns1:languageGroup "Worla, Kitja, Jaru" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing" ;
     ns1:sourceRecordType "Site" ;
@@ -10201,7 +10201,7 @@ ns1:td0d4a
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1869" ;
     ns1:languageGroup "Gudang" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Cook" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Boat" ;
@@ -10242,7 +10242,7 @@ ns1:td0d4b
     ns1:corroborationRating "***" ;
     ns1:knownDate "14/09/1911" ;
     ns1:languageGroup "Martu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Various Kimberley, Pilbara, Gascoyne" ;
     ns1:retaliationForDeaths "Reprisal for killing of colonists. A party of three drovers, George Shoesmith, James Thompson ( ex- police officer) and an Aboriginal stockman who was known as ‘Chinaman, were killed by Aboriginal People at Well 37." ;
     ns1:sourceRecordType "Site" ;
@@ -10285,7 +10285,7 @@ ns1:td0d4c
     ns1:corroborationRating "*" ;
     ns1:knownDate "20/01/1870" ;
     ns1:languageGroup "Djira" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "North Kennedy" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10324,7 +10324,7 @@ ns1:td0d4d
     ns1:corroborationRating "***" ;
     ns1:knownDate "May-June 1915" ;
     ns1:languageGroup "Kitja, Worla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10365,7 +10365,7 @@ ns1:td0d4e
     ns1:corroborationRating "**" ;
     ns1:knownDate "1862" ;
     ns1:languageGroup "Gubbi Gubbi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Moreton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10405,7 +10405,7 @@ ns1:td0d4f
     ns1:corroborationRating "***" ;
     ns1:knownDate "September 1916" ;
     ns1:languageGroup "Nyikina" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Mowla Bluff - West Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for assault of colonist." ;
     ns1:sourceRecordType "Site" ;
@@ -10448,7 +10448,7 @@ ns1:td0d50
     ns1:corroborationRating "*" ;
     ns1:knownDate "August 1862" ;
     ns1:languageGroup "Buyibara" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Moreton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10489,7 +10489,7 @@ ns1:td0d51
     ns1:corroborationRating "***" ;
     ns1:knownDate "January 1921" ;
     ns1:languageGroup "Kitja, Worla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for spearing of Harry Annear." ;
     ns1:sourceRecordType "Site" ;
@@ -10531,7 +10531,7 @@ ns1:td0d52
     ns1:knownDate "25/10/1861" ;
     ns1:languageGroup "Gayiri" ;
     ns1:massacreGroup "1861: Cullin la Ringo Aftermath, QLD" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Kennedy" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10582,7 +10582,7 @@ ns1:td0d53
     ns1:corroborationRating "***" ;
     ns1:knownDate "October 1922" ;
     ns1:languageGroup "Tjurabalan, Walmajari, Jaru, Pililuna" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Halls Creek - East Kimberley" ;
     ns1:retaliationForDeaths "Tim O'Sullivan and Joseph Condren" ;
     ns1:sourceRecordType "Site" ;
@@ -10623,7 +10623,7 @@ ns1:td0d54
     ns1:corroborationRating "***" ;
     ns1:knownDate "1924" ;
     ns1:languageGroup "Kitja, Worla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged killing of cattle." ;
     ns1:sourceRecordType "Site" ;
@@ -10663,7 +10663,7 @@ ns1:td0d55
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "***" ;
     ns1:knownDate "Oct 1884" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Cairns" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10705,7 +10705,7 @@ ns1:td0d56
     ns1:corroborationRating "***" ;
     ns1:knownDate "June/July 1926" ;
     ns1:languageGroup "Yiiji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wyndham - East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for the spearing of a colonist accused of raping Aboriginal women." ;
     ns1:sourceRecordType "Site" ;
@@ -10746,7 +10746,7 @@ ns1:td0d57
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "1887" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Normanton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10786,7 +10786,7 @@ ns1:td0d58
     ns1:corroborationRating "**" ;
     ns1:knownDate "1896" ;
     ns1:languageGroup "Kitja, Jaru" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Removal of Aboriginal people from Cattle stations" ;
     ns1:sourceRecordType "Site" ;
@@ -10827,7 +10827,7 @@ ns1:td0d59
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "1902" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Cook" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10868,7 +10868,7 @@ ns1:td0d5a
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Kitja, Jaru" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing" ;
     ns1:sourceRecordType "Site" ;
@@ -10909,7 +10909,7 @@ ns1:td0d5b
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "***" ;
     ns1:knownDate "1867" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Rockhampton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -10954,7 +10954,7 @@ ns1:td0d5c
     ns1:corroborationRating "**" ;
     ns1:knownDate "1900" ;
     ns1:languageGroup "Worla, Kitja" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Reprisal for alleged cattle killing" ;
     ns1:sourceRecordType "Site" ;
@@ -11004,7 +11004,7 @@ ns1:td0d5d
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Ngarluma, Kariyarri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Pilbara Region" ;
     ns1:retaliationForDeaths "Removal of Aboriginal people from Cattle stations" ;
     ns1:sourceRecordType "Site" ;
@@ -11047,7 +11047,7 @@ ns1:td0d5e
     ns1:knownDate "March 1872" ;
     ns1:languageGroup "Djiru" ;
     ns1:massacreGroup "1872: ‘Maria’ reprisal massacres, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cardwell" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -11108,7 +11108,7 @@ ns1:td0d5f
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Worla, Kitja" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Removal of Aboriginal people from Cattle stations" ;
     ns1:sourceRecordType "Site" ;
@@ -11155,7 +11155,7 @@ ns1:td0d60
     ns1:knownDate "March 1872" ;
     ns1:languageGroup "Djiru" ;
     ns1:massacreGroup "1872: ‘Maria’ reprisal massacres, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cardwell" ;
     ns1:retaliationForDeaths "survivors of the 'Maria' shipwreck" ;
     ns1:sourceRecordType "Site" ;
@@ -11210,7 +11210,7 @@ ns1:td0d61
     ns1:corroborationRating "*" ;
     ns1:knownDate "1880s-1890s" ;
     ns1:languageGroup "Worla, Kitja" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "East Kimberley" ;
     ns1:retaliationForDeaths "Removal of Aboriginal people from cattle stations" ;
     ns1:sourceRecordType "Site" ;
@@ -11276,7 +11276,7 @@ ns1:td0d62
     ns1:corroborationRating "**" ;
     ns1:knownDate "Sept 1884" ;
     ns1:languageGroup "Kalkadoon" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cloncurry" ;
     ns1:retaliationForDeaths "Chinese shepherd on Granada station" ;
     ns1:sourceRecordType "Site" ;
@@ -11336,7 +11336,7 @@ ns1:td0d63
     ns1:corroborationRating "***" ;
     ns1:knownDate "1891" ;
     ns1:languageGroup "Alyawarr" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -11382,7 +11382,7 @@ ns1:td0d64
     ns1:knownDate "February 1879" ;
     ns1:languageGroup "Yalarrnga" ;
     ns1:massacreGroup "1879: Selwyn Range, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burke River, Boulia" ;
     ns1:retaliationForDeaths "Bernard Molvo and three stockmen at Wonomo Waterhole in January 1879Waterhole" ;
     ns1:sourceRecordType "Site" ;
@@ -11425,7 +11425,7 @@ ns1:td0d65
     ns1:knownDate "1884" ;
     ns1:languageGroup "Anmatyerr" ;
     ns1:massacreGroup "1884: Anna's Reservoir, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Augusta" ;
     ns1:retaliationForDeaths "Harry Figg and Thomas Coombes at Anna's Reservoir." ;
     ns1:sourceRecordType "Site" ;
@@ -11468,7 +11468,7 @@ ns1:td0d66
     ns1:corroborationRating "***" ;
     ns1:knownDate "5 Nov 1873" ;
     ns1:languageGroup "Gugu-Warra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "2 miners in an earlier party." ;
     ns1:sourceRecordType "Site" ;
@@ -11520,7 +11520,7 @@ ns1:td0d67
     ns1:corroborationRating "***" ;
     ns1:knownDate "1894" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -11568,7 +11568,7 @@ ns1:td0d68
     ns1:corroborationRating "*" ;
     ns1:knownDate "1880" ;
     ns1:languageGroup "Djabugay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -11608,7 +11608,7 @@ ns1:td0d69
     ns1:corroborationRating "***" ;
     ns1:knownDate "15 August 1894" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -11652,7 +11652,7 @@ ns1:td0d6a
     ns1:corroborationRating "***" ;
     ns1:knownDate "1918" ;
     ns1:languageGroup "Kaiadilt" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Burketown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -11695,7 +11695,7 @@ ns1:td0d6b
     ns1:corroborationRating "***" ;
     ns1:knownDate "The date was original estimated here at 1895, in the early period of colonisation here, but later changed to 1924, as the narrative seems to match that of an incident estimated to have happened at 1924." ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -11742,7 +11742,7 @@ ns1:td0d6c
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "July 1872" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victimDescription "Aboriginal" ;
@@ -11784,7 +11784,7 @@ ns1:td0d6d
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890 (est)" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -11826,7 +11826,7 @@ ns1:td0d6e
     ns1:corroborationRating "*" ;
     ns1:knownDate "1865" ;
     ns1:languageGroup "Kullilla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bedourie" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -11948,7 +11948,7 @@ ns1:td0d6f
     ns1:knownDate "22 September 1884" ;
     ns1:languageGroup "Anmatyerr, Arrernte" ;
     ns1:massacreGroup "1884: Anna's Reservoir, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "Harry Figg and Thomas Coombes at Anna's Reservoir" ;
     ns1:sourceRecordType "Site" ;
@@ -11998,7 +11998,7 @@ ns1:td0d70
     ns1:corroborationRating "**" ;
     ns1:knownDate "1872" ;
     ns1:languageGroup "Kungkari" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bedourie" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -12040,7 +12040,7 @@ ns1:td0d71
     ns1:corroborationRating "**" ;
     ns1:knownDate "1911" ;
     ns1:languageGroup "Yolngu – Dhalwangu and Gumatj people" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Darwin" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -12092,7 +12092,7 @@ ns1:td0d72
     ns1:corroborationRating "*" ;
     ns1:knownDate "1884" ;
     ns1:languageGroup "Yidinydi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12133,7 +12133,7 @@ ns1:td0d73
     ns1:corroborationRating "***" ;
     ns1:knownDate "January 1861" ;
     ns1:languageGroup "Yuggera" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12174,7 +12174,7 @@ ns1:td0d74
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "Sept 1862" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "27"^^xsd:int ;
@@ -12212,7 +12212,7 @@ ns1:td0d75
     ns1:corroborationRating "**" ;
     ns1:knownDate "1861" ;
     ns1:languageGroup "Waka Waka" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Maryborough" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12297,7 +12297,7 @@ ns1:td0d76
     ns1:corroborationRating "**" ;
     ns1:knownDate "10 December 1919" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:retaliationForDeaths "James Henderson (Jim) Chrisp" ;
     ns1:sourceRecordType "Site" ;
@@ -12360,7 +12360,7 @@ ns1:td0d77
     ns1:corroborationRating "*" ;
     ns1:knownDate "1875" ;
     ns1:languageGroup "Karuwali" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Bedourie" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12402,7 +12402,7 @@ ns1:td0d78
     ns1:corroborationRating "*" ;
     ns1:knownDate "1862" ;
     ns1:languageGroup "Gayiri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimNotes "Men, women and children." ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -12442,7 +12442,7 @@ ns1:td0d79
     ns1:corroborationRating "*" ;
     ns1:knownDate "1867" ;
     ns1:languageGroup "Yadhaigana" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Somerset" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Boat" ;
@@ -12484,7 +12484,7 @@ ns1:td0d7a
     ns1:corroborationRating "***" ;
     ns1:knownDate "1886" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Palmerston" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -12535,7 +12535,7 @@ ns1:td0d7b
     ns1:corroborationRating "***" ;
     ns1:knownDate "1921" ;
     ns1:languageGroup "Anangu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -12582,7 +12582,7 @@ ns1:td0d7c
     ns1:corroborationRating "*" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Wardumba" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Innaminka" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12624,7 +12624,7 @@ ns1:td0d7d
     ns1:corroborationRating "***" ;
     ns1:knownDate "August 1852" ;
     ns1:languageGroup "Baanbay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "New England" ;
     ns1:retaliationForDeaths "Mrs Sullivan, shepherd's wife at Aberfoyle station" ;
     ns1:sourceRecordType "Site" ;
@@ -12667,7 +12667,7 @@ ns1:td0d7e
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890s" ;
     ns1:languageGroup "Wanganuru" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victimDescription "Aboriginal" ;
@@ -12708,7 +12708,7 @@ ns1:td0d7f
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1860" ;
     ns1:languageGroup "Anaiwan, McLeay River Aboriginal people" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "New England" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12749,7 +12749,7 @@ ns1:td0d80
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1840" ;
     ns1:languageGroup "Erawirung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12789,7 +12789,7 @@ ns1:td0d81
     ns1:corroborationRating "*" ;
     ns1:knownDate "mid-November 1825" ;
     ns1:languageGroup "Wonnarua, Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Windsor" ;
     ns1:retaliationForDeaths "2 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -12831,7 +12831,7 @@ ns1:td0d82
     ns1:corroborationRating "*" ;
     ns1:knownDate "January 1856" ;
     ns1:languageGroup "Darumbal" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:retaliationForDeaths "5 people" ;
     ns1:sourceRecordType "Site" ;
@@ -12873,7 +12873,7 @@ ns1:td0d83
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1872" ;
     ns1:languageGroup "Yanyuwa, Garrwa" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "No police presence at that time (Borroloola Police Stn not established until Oct 1886)." ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -12917,7 +12917,7 @@ ns1:td0d84
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Kennedy" ;
     ns1:retaliationForDeaths "Reprisal for Aboriginal killing of miner, Frank Paske" ;
     ns1:sourceRecordType "Site" ;
@@ -12958,7 +12958,7 @@ ns1:td0d85
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Marrawarra, Ngintait" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -12997,7 +12997,7 @@ ns1:td0d86
     ns1:corroborationRating "**" ;
     ns1:knownDate "December 1872" ;
     ns1:languageGroup "Goreng Goreng" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13039,7 +13039,7 @@ ns1:td0d87
     ns1:corroborationRating "**" ;
     ns1:knownDate "Dec 1839" ;
     ns1:languageGroup "Marrawarra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13078,7 +13078,7 @@ ns1:td0d88
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "1843" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Moreton Bay" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -13119,7 +13119,7 @@ ns1:td0d89
     ns1:corroborationRating "**" ;
     ns1:knownDate "November 1848" ;
     ns1:languageGroup "Wattatonga" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Kingston" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -13160,7 +13160,7 @@ ns1:td0d8a
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1841" ;
     ns1:languageGroup "Gumbaynggirr" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Kempsey" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13202,7 +13202,7 @@ ns1:td0d8b
     ns1:corroborationRating "**" ;
     ns1:knownDate "17 March 1852" ;
     ns1:languageGroup "Yura - Adnyamathanha" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Hawker" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13245,7 +13245,7 @@ ns1:td0d8c
     ns1:corroborationRating "*" ;
     ns1:knownDate "7 June 1895" ;
     ns1:languageGroup "Gumbaynggirr" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Kempsey" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -13287,7 +13287,7 @@ ns1:td0d8d
     ns1:corroborationRating "**" ;
     ns1:knownDate "May 1849" ;
     ns1:languageGroup "Nawu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
     ns1:victimDescription "Aboriginal" ;
@@ -13327,7 +13327,7 @@ ns1:td0d8e
     ns1:corroborationRating "**" ;
     ns1:knownDate "1877" ;
     ns1:languageGroup "Guwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gregory" ;
     ns1:retaliationForDeaths "a 'new chum' in George Fraser's party" ;
     ns1:sourceRecordType "Site" ;
@@ -13377,7 +13377,7 @@ ns1:td0d8f
     ns1:corroborationRating "**" ;
     ns1:knownDate "1890." ;
     ns1:languageGroup "Mindiri and Wardumba" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "station cook" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13418,7 +13418,7 @@ ns1:td0d90
     ns1:corroborationRating "***" ;
     ns1:knownDate "Jan 1864" ;
     ns1:languageGroup "Jangga" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "Reprisal for the killing of shepherds Charley Sadlier and Dan Smith  and" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13458,7 +13458,7 @@ ns1:td0d91
     ns1:corroborationRating "*" ;
     ns1:knownDate "17 May 1849" ;
     ns1:languageGroup "Wirangu, Nauo" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "2 settlers" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13500,7 +13500,7 @@ ns1:td0d92
     ns1:corroborationRating "*" ;
     ns1:knownDate "July 1866" ;
     ns1:languageGroup "Yuru" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victimDescription "Aboriginal" ;
@@ -13541,7 +13541,7 @@ ns1:td0d93
     ns1:corroborationRating "***" ;
     ns1:knownDate "09/08/1875" ;
     ns1:languageGroup "Yolngu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -13583,7 +13583,7 @@ ns1:td0d94
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "28 September 1866" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "Henry Clark" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -13628,7 +13628,7 @@ ns1:td0d95
     ns1:knownDate "Feb-Apr 1874" ;
     ns1:languageGroup "Kaititja, Anmatyerre, Warumungu, Alyawarra, Warlpiri" ;
     ns1:massacreGroup "1873-1874:  Barrow Creek SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "Overland telegraph staff" ;
     ns1:sourceRecordType "Site" ;
@@ -13682,7 +13682,7 @@ ns1:td0d96
     ns1:knownDate "February 1879" ;
     ns1:languageGroup "Yalarrnga" ;
     ns1:massacreGroup "1879: Selwyn Range, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burke River, Boulia" ;
     ns1:retaliationForDeaths "Reprisal for the killing of stockman Bernard Molvo and three other stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -13724,7 +13724,7 @@ ns1:td0d97
     ns1:corroborationRating "***" ;
     ns1:knownDate "1878" ;
     ns1:languageGroup "Malak Malak" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Pine Creek" ;
     ns1:retaliationForDeaths "Teamster James Ellis" ;
     ns1:sourceRecordType "Site" ;
@@ -13767,7 +13767,7 @@ ns1:td0d98
     ns1:knownDate "February 1879" ;
     ns1:languageGroup "Yalarrnga, Pitta Pitts" ;
     ns1:massacreGroup "1879: Selwyn Range, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burke River, Boulia" ;
     ns1:retaliationForDeaths "Stockman Bernard Molvo and 3 other stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -13810,7 +13810,7 @@ ns1:td0d99
     ns1:knownDate "February 1879" ;
     ns1:languageGroup "Yakarrnga, Pitta Pitta" ;
     ns1:massacreGroup "1879: Selwyn Range, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burke River, Boulia" ;
     ns1:retaliationForDeaths "Stockman Bernard Molvo and 3 other unnamed stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -13854,7 +13854,7 @@ ns1:td0d9a
     ns1:knownDate "1884" ;
     ns1:languageGroup "Murrinh-patha, Malak Malak, Woolwonga" ;
     ns1:massacreGroup "1884: Mt Hayward Copper Mine, Daly River, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "Miners John Landers, Henry Hauschildt & Johannes Noltenius and their cook Thomas Schollert." ;
     ns1:sourceRecordType "Site" ;
@@ -13898,7 +13898,7 @@ ns1:td0d9b
     ns1:knownDate "February 1879" ;
     ns1:languageGroup "Yalarrnga, Pitta Pitta" ;
     ns1:massacreGroup "1879: Selwyn Range, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burke River, Boulia" ;
     ns1:retaliationForDeaths "Stockman Bernard Molvo and 3 other stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -13943,7 +13943,7 @@ ns1:td0d9c
     ns1:knownDate "1886" ;
     ns1:languageGroup "Garawa, Ngandji" ;
     ns1:massacreGroup "1886: Abner Range, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Roper River" ;
     ns1:retaliationForDeaths "Ted Lenehan, a stockman on McArthur River Station" ;
     ns1:sourceRecordType "Site" ;
@@ -13984,7 +13984,7 @@ ns1:td0d9d
     ns1:corroborationRating "***" ;
     ns1:knownDate "1884" ;
     ns1:languageGroup "Kalkadoon" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cloncurry" ;
     ns1:retaliationForDeaths "James Powell" ;
     ns1:sourceRecordType "Site" ;
@@ -14033,7 +14033,7 @@ ns1:td0d9e
     ns1:corroborationRating "***" ;
     ns1:knownDate "1901-1902" ;
     ns1:languageGroup "Alawa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -14082,7 +14082,7 @@ ns1:td0d9f
     ns1:corroborationRating "**" ;
     ns1:knownDate "1868" ;
     ns1:languageGroup "Iningai" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Mitchell Pastoral District" ;
     ns1:retaliationForDeaths "station employee" ;
     ns1:sourceRecordType "Site" ;
@@ -14123,7 +14123,7 @@ ns1:td0da0
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "1878" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cardwell" ;
     ns1:retaliationForDeaths "Johnston, passenger on the Louisa Maria" ;
     ns1:sourceRecordType "Site" ;
@@ -14168,7 +14168,7 @@ ns1:td0da1
     ns1:knownDate "1928" ;
     ns1:languageGroup "Warlpiri, Anmatyere, Kaytetye" ;
     ns1:massacreGroup "1928: Coniston, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Barrow Creek" ;
     ns1:retaliationForDeaths "Fred Brooks, Dingo Trapper" ;
     ns1:sourceRecordType "Site" ;
@@ -14223,7 +14223,7 @@ ns1:td0da2
     ns1:corroborationRating "**" ;
     ns1:knownDate "1875" ;
     ns1:languageGroup "Kokomini" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Palmer River" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot, Horse" ;
@@ -14267,7 +14267,7 @@ ns1:td0da3
     ns1:knownDate "1928" ;
     ns1:languageGroup "Warlpiri, Anmatyere, Kaytetye" ;
     ns1:massacreGroup "1928: Coniston, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Barrow Creek" ;
     ns1:retaliationForDeaths "Fred Brooks" ;
     ns1:sourceRecordType "Site" ;
@@ -14327,7 +14327,7 @@ ns1:td0da4
     ns1:corroborationRating "**" ;
     ns1:knownDate "1872" ;
     ns1:languageGroup "Kayardild" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Normanton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Boat" ;
@@ -14369,7 +14369,7 @@ ns1:td0da5
     ns1:corroborationRating "***" ;
     ns1:knownDate "20 October 1784" ;
     ns1:languageGroup "Kuku-Warra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -14411,7 +14411,7 @@ ns1:td0da6
     ns1:corroborationRating "**" ;
     ns1:knownDate "1917" ;
     ns1:languageGroup "Warlpiri, Warumungu" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -14455,7 +14455,7 @@ ns1:td0da7
     ns1:corroborationRating "*" ;
     ns1:knownDate "1872" ;
     ns1:languageGroup "Ngawn" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cloncurry" ;
     ns1:retaliationForDeaths "John Cook" ;
     ns1:sourceRecordType "Site" ;
@@ -14499,7 +14499,7 @@ ns1:td0da8
     ns1:knownDate "March 1872" ;
     ns1:languageGroup "Djiru" ;
     ns1:massacreGroup "1872: ‘Maria’ reprisal massacres, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cardwell" ;
     ns1:retaliationForDeaths "14 crew of the 'Maria' shipwreck" ;
     ns1:sourceRecordType "Site" ;
@@ -14575,7 +14575,7 @@ ns1:td0da9
     ns1:corroborationRating "**" ;
     ns1:knownDate "1889-1896" ;
     ns1:languageGroup "Yolngu, Djinang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -14622,7 +14622,7 @@ ns1:td0daa
     ns1:corroborationRating "***" ;
     ns1:knownDate "October 1881" ;
     ns1:languageGroup "Guugu Yimidhirr" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "Mary Watson, son and Chinese servant" ;
     ns1:sourceRecordType "Site" ;
@@ -14666,7 +14666,7 @@ ns1:td0dab
     ns1:knownDate "February 1892" ;
     ns1:languageGroup "Garawa, Yanuwa" ;
     ns1:massacreGroup "1892: Bowgan, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Anthony's Lagoon" ;
     ns1:retaliationForDeaths "George Williamson Clarke and Charles Deloitte" ;
     ns1:sourceRecordType "Site" ;
@@ -14717,7 +14717,7 @@ ns1:td0dac
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1890" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cairns" ;
     ns1:retaliationForDeaths "Mr Hobson" ;
     ns1:sourceRecordType "Site" ;
@@ -14761,7 +14761,7 @@ ns1:td0dad
     ns1:corroborationRating "**" ;
     ns1:knownDate "1911" ;
     ns1:languageGroup "Yolngu – Dhalwangu and Gumatj people" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Darwin" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -14807,7 +14807,7 @@ ns1:td0dae
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "May 1896" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "Macdonald Mackenzie, owner of Lakefield station" ;
     ns1:sourceRecordType "Site" ;
@@ -14849,7 +14849,7 @@ ns1:td0daf
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1829" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Sorell" ;
     ns1:retaliationForDeaths "2 stockmen" ;
     ns1:sourceRecordType "Site" ;
@@ -14893,7 +14893,7 @@ ns1:td0db0
     ns1:knownDate "1892-1896" ;
     ns1:languageGroup "Garawa, Yanuwa" ;
     ns1:massacreGroup "1892: Bowgan, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Borroloola" ;
     ns1:retaliationForDeaths "George Williamson Clarke and Charles Deloitte" ;
     ns1:sourceRecordType "Site" ;
@@ -14946,7 +14946,7 @@ ns1:td0db1
     ns1:corroborationRating "***" ;
     ns1:knownDate "03/05/1804" ;
     ns1:languageGroup "Oyster Bay [Pydairrererme; Moomairremener]" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Hobart" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -15000,7 +15000,7 @@ ns1:td0db2
     ns1:knownDate "1884" ;
     ns1:languageGroup "Anmatyerr" ;
     ns1:massacreGroup "1884: Anna's Reservoir, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "Harry Figg and Thomas Coombes at Anna's Reservoir" ;
     ns1:sourceRecordType "Site" ;
@@ -15043,7 +15043,7 @@ ns1:td0db3
     ns1:corroborationRating "***" ;
     ns1:knownDate "November 1815" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "sheep" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -15084,7 +15084,7 @@ ns1:td0db4
     ns1:corroborationRating "***" ;
     ns1:knownDate "March-April 1918" ;
     ns1:languageGroup "Wardaman, Bilinara, Mudburra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Timber Creek" ;
     ns1:retaliationForDeaths "Alexander 'Sandy' MacDonald" ;
     ns1:sourceRecordType "Site" ;
@@ -15130,7 +15130,7 @@ ns1:td0db5
     ns1:knownDate "April 1879" ;
     ns1:languageGroup "Pitta Pitta" ;
     ns1:massacreGroup "1879:  Channel Country, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bedourie" ;
     ns1:retaliationForDeaths "a stockman named Scott" ;
     ns1:sourceRecordType "Site" ;
@@ -15174,7 +15174,7 @@ ns1:td0db6
     ns1:corroborationRating "***" ;
     ns1:knownDate "09/12/1826" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Pittwater" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -15217,7 +15217,7 @@ ns1:td0db7
     ns1:corroborationRating "***" ;
     ns1:knownDate "September 1872" ;
     ns1:languageGroup "Yanyuwa, Garrwa" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "No police presence at that time (Borroloola Police Stn not established until Oct 1886)." ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -15260,7 +15260,7 @@ ns1:td0db8
     ns1:knownDate "5 March 1879" ;
     ns1:languageGroup "Pitta Pitta" ;
     ns1:massacreGroup "1879:  Channel Country, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Bedourie" ;
     ns1:retaliationForDeaths "stockman at Murgah station" ;
     ns1:sourceRecordType "Site" ;
@@ -15306,7 +15306,7 @@ ns1:td0db9
     ns1:knownDate "24 July 1875" ;
     ns1:languageGroup "Mangarayi" ;
     ns1:massacreGroup "1875:  Roper Bar, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that time." ;
     ns1:retaliationForDeaths "2" ;
     ns1:sourceRecordType "Site" ;
@@ -15353,7 +15353,7 @@ ns1:td0dba
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "1880" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Sarina" ;
     ns1:retaliationForDeaths "4 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -15398,7 +15398,7 @@ ns1:td0dbb
     ns1:corroborationRating "*" ;
     ns1:knownDate "May 1827" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Richmond" ;
     ns1:retaliationForDeaths "Richard Addey, stock-keeper" ;
     ns1:sourceRecordType "Site" ;
@@ -15441,7 +15441,7 @@ ns1:td0dbc
     ns1:corroborationRating "***" ;
     ns1:knownDate "14 July 1895" ;
     ns1:languageGroup "Bilinara, Wardaman" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "Attack on teamsters John Mulligan and George Ligar in their camp. Ligar survived. Mulligan died within a year." ;
     ns1:sourceRecordType "Site" ;
@@ -15487,7 +15487,7 @@ ns1:td0dbd
     ns1:corroborationRating "*" ;
     ns1:knownDate "30 October 1861" ;
     ns1:languageGroup "Mbara" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -15531,7 +15531,7 @@ ns1:td0dbe
     ns1:corroborationRating "***" ;
     ns1:knownDate "about 1890" ;
     ns1:languageGroup "Malngin and Nyinin" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Gordon Creek and Wyndham" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -15572,7 +15572,7 @@ ns1:td0dbf
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "1864" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Denison" ;
     ns1:retaliationForDeaths "two unnamed white men" ;
     ns1:sourceRecordType "Site" ;
@@ -15615,7 +15615,7 @@ ns1:td0dc0
     ns1:corroborationRating "***" ;
     ns1:knownDate "March 1828" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Oatlands" ;
     ns1:retaliationForDeaths "William Walker, stockman" ;
     ns1:sourceRecordType "Site" ;
@@ -15659,7 +15659,7 @@ ns1:td0dc1
     ns1:knownDate "1884" ;
     ns1:languageGroup "Ngan'gikurrunggurr" ;
     ns1:massacreGroup "1884: Mt Hayward Copper Mine, Daly River, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Yam Creek" ;
     ns1:retaliationForDeaths "Miners John Landers, Henry Hauschildt & Johannes Noltenius and their cook Thomas Schollert." ;
     ns1:sourceRecordType "Site" ;
@@ -15706,7 +15706,7 @@ ns1:td0dc2
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "27 March 1873" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Port Denison" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -15749,7 +15749,7 @@ ns1:td0dc3
     ns1:knownDate "June 1889" ;
     ns1:languageGroup "Kaanju" ;
     ns1:massacreGroup "1889:  Batavia (Wenlock) area, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "Edmund Watson" ;
     ns1:sourceRecordType "Site" ;
@@ -15792,7 +15792,7 @@ ns1:td0dc4
     ns1:corroborationRating "**" ;
     ns1:knownDate "July 1828" ;
     ns1:languageGroup "Oyster Bay / Big River" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Oatlands" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -15834,7 +15834,7 @@ ns1:td0dc5
     ns1:knownDate "June 1889" ;
     ns1:languageGroup "Kaanju" ;
     ns1:massacreGroup "1889:  Batavia (Wenlock) area, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cook town" ;
     ns1:retaliationForDeaths "Edmund Watson" ;
     ns1:sourceRecordType "Site" ;
@@ -15877,7 +15877,7 @@ ns1:td0dc6
     ns1:corroborationRating "**" ;
     ns1:knownDate "23 October 1828" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Oatlands" ;
     ns1:retaliationForDeaths "Anne Geary, Mrs Gough and John Langford" ;
     ns1:sourceRecordType "Site" ;
@@ -15920,7 +15920,7 @@ ns1:td0dc7
     ns1:knownDate "June 1889" ;
     ns1:languageGroup "Kaanju" ;
     ns1:massacreGroup "1889:  Batavia (Wenlock) area, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -15962,7 +15962,7 @@ ns1:td0dc8
     ns1:corroborationRating "**" ;
     ns1:knownDate "22-27/08/1830" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Clyde" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -16004,7 +16004,7 @@ ns1:td0dc9
     ns1:knownDate "June 1889" ;
     ns1:languageGroup "Kaanju" ;
     ns1:massacreGroup "1889:  Batavia (Wenlock) area, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "Edmund Watson" ;
     ns1:sourceRecordType "Site" ;
@@ -16047,7 +16047,7 @@ ns1:td0dca
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1827" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "3 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -16090,7 +16090,7 @@ ns1:td0dcb
     ns1:knownDate "11 June 1889" ;
     ns1:languageGroup "Kaanju" ;
     ns1:massacreGroup "1889:  Batavia (Wenlock) area, QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Cooktown" ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
@@ -16133,7 +16133,7 @@ ns1:td0dcc
     ns1:corroborationRating "**" ;
     ns1:knownDate "06/12/1828" ;
     ns1:languageGroup "Oyster Bay / Little Swanport" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Campbell Town" ;
     ns1:retaliationForDeaths "settler and 2 shepherds" ;
     ns1:sourceRecordType "Site" ;
@@ -16175,7 +16175,7 @@ ns1:td0dcd
     ns1:corroborationRating "**" ;
     ns1:knownDate "14/03/1826" ;
     ns1:languageGroup "Oyster Bay / Little Swanport" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Waterloo Point" ;
     ns1:retaliationForDeaths "Roberts, convict servant of settler Thomas Buxton" ;
     ns1:sourceRecordType "Site" ;
@@ -16218,7 +16218,7 @@ ns1:td0dce
     ns1:corroborationRating "**" ;
     ns1:knownDate "1824-28" ;
     ns1:languageGroup "Tiwi" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Sydney" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -16264,7 +16264,7 @@ ns1:td0dcf
     ns1:corroborationRating "***" ;
     ns1:knownDate "02/04/1828" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Campbell Town" ;
     ns1:retaliationForDeaths "stock-keeper, Henry Beames" ;
     ns1:sourceRecordType "Site" ;
@@ -16304,7 +16304,7 @@ ns1:td0dd0
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:knownDate "1876" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that stage" ;
     ns1:retaliationForDeaths "William Batten" ;
     ns1:sourceRecordType "Site" ;
@@ -16356,7 +16356,7 @@ ns1:td0dd1
     ns1:corroborationRating "**" ;
     ns1:knownDate "12/04/1827" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Campbell Town" ;
     ns1:retaliationForDeaths "Thomas Rawling and Edward Green" ;
     ns1:sourceRecordType "Site" ;
@@ -16398,7 +16398,7 @@ ns1:td0dd2
     ns1:corroborationRating "**" ;
     ns1:knownDate "1880" ;
     ns1:languageGroup "Garawa, Mara, Yanyuwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that stage" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -16441,7 +16441,7 @@ ns1:td0dd3
     ns1:knownDate "December 1857" ;
     ns1:languageGroup "Yiman" ;
     ns1:massacreGroup "1857-1858: Hornet Bank Reprisal Massacres, NSW/QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:retaliationForDeaths "Hornet Bank massacre" ;
     ns1:sourceRecordType "Site" ;
@@ -16483,7 +16483,7 @@ ns1:td0dd4
     ns1:corroborationRating "*" ;
     ns1:knownDate "December 1827" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Launceston" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -16525,7 +16525,7 @@ ns1:td0dd5
     ns1:knownDate "April 1858" ;
     ns1:languageGroup "Yiman" ;
     ns1:massacreGroup "1857-1858: Hornet Bank Reprisal Massacres, NSW/QLD" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:retaliationForDeaths "11 members of Fraser family at Hornet Bank" ;
     ns1:sourceRecordType "Site" ;
@@ -16573,7 +16573,7 @@ ns1:td0dd6
     ns1:knownDate "26/06/1827" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
     ns1:massacreGroup "1827: Quamby Bluff, Western Marshes, VDL/TAS" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "William Knight overseer" ;
     ns1:sourceRecordType "Site" ;
@@ -16616,7 +16616,7 @@ ns1:td0dd7
     ns1:corroborationRating "***" ;
     ns1:knownDate "May-June 1848" ;
     ns1:languageGroup "Bigambul" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Warialda" ;
     ns1:retaliationForDeaths "Johnny Mark" ;
     ns1:sourceRecordType "Site" ;
@@ -16659,7 +16659,7 @@ ns1:td0dd8
     ns1:corroborationRating "***" ;
     ns1:knownDate "01/09/1829" ;
     ns1:languageGroup "Ben Lomond" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Oatlands" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -16700,7 +16700,7 @@ ns1:td0dd9
     ns1:corroborationRating "***" ;
     ns1:knownDate "1875 June-July" ;
     ns1:languageGroup "Kunwinjku" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Darwin" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -16743,7 +16743,7 @@ ns1:td0dda
     ns1:knownDate "27/06/1827" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
     ns1:massacreGroup "1827: Quamby Bluff, Western Marshes, VDL/TAS" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "William Knight overseer" ;
     ns1:sourceRecordType "Site" ;
@@ -16783,7 +16783,7 @@ ns1:td0ddb
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
     ns1:corroborationRating "***" ;
     ns1:languageGroup "Garawa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Unpoliced" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -16824,7 +16824,7 @@ ns1:td0ddc
     ns1:corroborationRating "*" ;
     ns1:knownDate "December 1827" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -16865,7 +16865,7 @@ ns1:td0ddd
     ns1:corroborationRating "***" ;
     ns1:knownDate "December 1878" ;
     ns1:languageGroup "Yanyuwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "William 'Bill' Travers" ;
     ns1:sourceRecordType "Site" ;
@@ -16908,7 +16908,7 @@ ns1:td0dde
     ns1:knownDate "1882" ;
     ns1:languageGroup "Mungarrayi" ;
     ns1:massacreGroup "1882: Elsey Station, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Yam Creek" ;
     ns1:retaliationForDeaths "Duncan Campbell" ;
     ns1:sourceRecordType "Site" ;
@@ -16953,7 +16953,7 @@ ns1:td0ddf
     ns1:knownDate "13/07/1827" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
     ns1:massacreGroup "1827: Quamby Bluff, Western Marshes, VDL/TAS" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "attempted killing of stockkeeper Thomas Baker" ;
     ns1:sourceRecordType "Site" ;
@@ -16996,7 +16996,7 @@ ns1:td0de0
     ns1:corroborationRating "***" ;
     ns1:knownDate "August 1886" ;
     ns1:languageGroup "Yanyuwa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that stage" ;
     ns1:retaliationForDeaths "Captain Alfred Toms" ;
     ns1:sourceRecordType "Site" ;
@@ -17038,7 +17038,7 @@ ns1:td0de1
     ns1:corroborationRating "*" ;
     ns1:knownDate "15/09/1826" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -17079,7 +17079,7 @@ ns1:td0de2
     ns1:corroborationRating "***" ;
     ns1:knownDate "August 1846" ;
     ns1:languageGroup "Gadubanud" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:retaliationForDeaths "Reprisal for killing of James Conroy 26 July 1846 at Blanket Bay." ;
     ns1:sourceRecordType "Site" ;
@@ -17122,7 +17122,7 @@ ns1:td0de3
     ns1:corroborationRating "***" ;
     ns1:knownDate "1864" ;
     ns1:languageGroup "Woolna" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Military settlement" ;
     ns1:retaliationForDeaths "Reprisal for pilfering the camp." ;
     ns1:sourceRecordType "Site" ;
@@ -17166,7 +17166,7 @@ ns1:td0de4
     ns1:knownDate "1886" ;
     ns1:languageGroup "Ngarinman" ;
     ns1:massacreGroup "1886: John Durack Massacres, NT/WA" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Wyndham" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17207,7 +17207,7 @@ ns1:td0de5
     ns1:corroborationRating "**" ;
     ns1:knownDate "1874" ;
     ns1:languageGroup "Wagiman, Mayall, Arigoolia and Jawoyn" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Howley, Yam Creek, Pine Creek" ;
     ns1:retaliationForDeaths "Reprisal for pilfering raids on camps." ;
     ns1:sourceRecordType "Site" ;
@@ -17252,7 +17252,7 @@ ns1:td0de6
     ns1:corroborationRating "*" ;
     ns1:knownDate "18/04/1830" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Norfolk Plains" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -17294,7 +17294,7 @@ ns1:td0de7
     ns1:corroborationRating "***" ;
     ns1:knownDate "November 1895" ;
     ns1:languageGroup "Ngarinyman, Karrangpurru, Nungali, Malngin, Wardaman, Ngaliwurru, Bilinara" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17337,7 +17337,7 @@ ns1:td0de8
     ns1:corroborationRating "**" ;
     ns1:knownDate "1870s" ;
     ns1:languageGroup "Luritja" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that stage" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17380,7 +17380,7 @@ ns1:td0de9
     ns1:knownDate "1895" ;
     ns1:languageGroup "Ngarinman" ;
     ns1:massacreGroup "1895-1896: Bradshaw Station, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek/Timber Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17423,7 +17423,7 @@ ns1:td0dea
     ns1:corroborationRating "*" ;
     ns1:knownDate "12/03/1829" ;
     ns1:languageGroup "North Midlands" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Launceston" ;
     ns1:retaliationForDeaths "1 woman (Mrs Miller), and two men James Hales, Thomas Johnson" ;
     ns1:sourceRecordType "Site" ;
@@ -17466,7 +17466,7 @@ ns1:td0deb
     ns1:knownDate "October 1892" ;
     ns1:languageGroup "Bulinara / Wardaman / Karrangpurru" ;
     ns1:massacreGroup "1892: Willeroo, Victoria River District, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "William Sydney 'Syd' Scott, Manager of Willeroo Station" ;
     ns1:sourceRecordType "Site" ;
@@ -17527,7 +17527,7 @@ ns1:td0dec
     ns1:corroborationRating "*" ;
     ns1:knownDate "1865" ;
     ns1:languageGroup "Woppaburra" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -17569,7 +17569,7 @@ ns1:td0ded
     ns1:corroborationRating "*" ;
     ns1:knownDate "18/02/1829" ;
     ns1:languageGroup "Port Sorell [Pallittore North]" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "George Town" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -17610,7 +17610,7 @@ ns1:td0dee
     ns1:corroborationRating "**" ;
     ns1:knownDate "1885" ;
     ns1:languageGroup "Yolngu, Djinang" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Palmerston (no police presence in Arnhem Land at that time)" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17657,7 +17657,7 @@ ns1:td0def
     ns1:corroborationRating "**" ;
     ns1:knownDate "1841" ;
     ns1:languageGroup "Gumbaynggirr" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Grafton" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -17699,7 +17699,7 @@ ns1:td0df0
     ns1:corroborationRating "**" ;
     ns1:knownDate "January 1828" ;
     ns1:languageGroup "North West" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Circular Head" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -17739,7 +17739,7 @@ ns1:td0df1
     ns1:corroborationRating "***" ;
     ns1:knownDate "1887" ;
     ns1:languageGroup "Arrernte" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Augusta" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17783,7 +17783,7 @@ ns1:td0df2
     ns1:corroborationRating "**" ;
     ns1:knownDate "1902" ;
     ns1:languageGroup "Alyawarr" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17836,7 +17836,7 @@ ns1:td0df3
     ns1:corroborationRating "***" ;
     ns1:knownDate "10/02/1828" ;
     ns1:languageGroup "North West" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Circular Head" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -17879,7 +17879,7 @@ ns1:td0df4
     ns1:corroborationRating "***" ;
     ns1:knownDate "24 June 1891" ;
     ns1:languageGroup "Alyawarr, Wakaya, Kaytete and Warumungu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Augusta" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17931,7 +17931,7 @@ ns1:td0df5
     ns1:knownDate "1896 circa" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
     ns1:massacreGroup "1895-1896: Bradshaw Station, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek/Timber Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -17977,7 +17977,7 @@ ns1:td0df6
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "April- May 1868" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burketown" ;
     ns1:retaliationForDeaths "horses" ;
     ns1:sourceRecordType "Site" ;
@@ -18018,7 +18018,7 @@ ns1:td0df7
     ns1:knownDate "April 1896" ;
     ns1:languageGroup "Ngarinman, Bilinara" ;
     ns1:massacreGroup "1895-1896: Bradshaw Station, NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek/Timber Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18059,7 +18059,7 @@ ns1:td0df8
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "April-May 1868" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Burketown" ;
     ns1:retaliationForDeaths "2 (Cameron and 'a chinaman')" ;
     ns1:sourceRecordType "Site" ;
@@ -18106,7 +18106,7 @@ ns1:td0df9
     ns1:corroborationRating "***" ;
     ns1:knownDate "c 1895" ;
     ns1:languageGroup "Kungarakany, Warray" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Howley, Yam Creek, Pine Creek" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18147,7 +18147,7 @@ ns1:td0dfa
     ns1:corroborationRating "*" ;
     ns1:knownDate "January 1829" ;
     ns1:languageGroup "Paredarerme / Oyster Bay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Campbell Town" ;
     ns1:retaliationForDeaths "James Shirton, servant of settler Mr Hawkins" ;
     ns1:sourceRecordType "Site" ;
@@ -18192,7 +18192,7 @@ ns1:td0dfb
     ns1:knownDate "August 1875" ;
     ns1:languageGroup "Mangarrayi" ;
     ns1:massacreGroup "1875:  Roper Bar, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "None at that stage" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18235,7 +18235,7 @@ ns1:td0dfc
     ns1:corroborationRating "*" ;
     ns1:knownDate "March 1829" ;
     ns1:languageGroup "Oyster Bay" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Richmond" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -18276,7 +18276,7 @@ ns1:td0dfd
     ns1:corroborationRating "*" ;
     ns1:knownDate "28/03/1829" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Clyde" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -18319,7 +18319,7 @@ ns1:td0dfe
     ns1:knownDate "August 1875" ;
     ns1:languageGroup "Yanyuwa" ;
     ns1:massacreGroup "1875:  Roper Bar, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that time." ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18362,7 +18362,7 @@ ns1:td0dff
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nt> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Arrernte" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18405,7 +18405,7 @@ ns1:td0e00
     ns1:corroborationRating "*" ;
     ns1:knownDate "10/03/1829" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Clyde" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -18447,7 +18447,7 @@ ns1:td0e01
     ns1:knownDate "29 August 1875" ;
     ns1:languageGroup "Mangarrayi" ;
     ns1:massacreGroup "1875:  Roper Bar, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that time." ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18492,7 +18492,7 @@ ns1:td0e02
     ns1:knownDate "July 1873" ;
     ns1:languageGroup "Kaititja" ;
     ns1:massacreGroup "1873-1874:  Barrow Creek SA/NT" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Alice Springs" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18537,7 +18537,7 @@ ns1:td0e03
     ns1:corroborationRating "*" ;
     ns1:knownDate "01/04/1830" ;
     ns1:languageGroup "Big River" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Clyde" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -18577,7 +18577,7 @@ ns1:td0e04
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "April 1867" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "South Kennedy Land District" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -18620,7 +18620,7 @@ ns1:td0e05
     ns1:corroborationRating "**" ;
     ns1:knownDate "1834" ;
     ns1:languageGroup "Dhauwurd wurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Portland" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -18689,7 +18689,7 @@ ns1:td0e06
     ns1:knownDate "4 September 1875" ;
     ns1:languageGroup "Mangarrayi" ;
     ns1:massacreGroup "1875:  Roper Bar, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "No police district at that time." ;
     ns1:retaliationForDeaths "Charles Henry Johnston, Abram Daer and Charles Rickards" ;
     ns1:sourceRecordType "Site" ;
@@ -18737,7 +18737,7 @@ ns1:td0e07
     ns1:knownDate "30 October 1882" ;
     ns1:languageGroup "Mangarrayi" ;
     ns1:massacreGroup "1882: Elsey Station, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Yam Creek" ;
     ns1:retaliationForDeaths "Duncan Campbell" ;
     ns1:sourceRecordType "Site" ;
@@ -18779,7 +18779,7 @@ ns1:td0e08
     ns1:corroborationRating "***" ;
     ns1:knownDate "16/07/1836" ;
     ns1:languageGroup "Wathawurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "2 colonists, Charles Franks and Thomas Flinders (killed 09/07/1836) whose mutilated bodies were found." ;
     ns1:sourceRecordType "Site" ;
@@ -18822,7 +18822,7 @@ ns1:td0e09
     ns1:corroborationRating "***" ;
     ns1:knownDate "1872" ;
     ns1:languageGroup "Yanyuwa" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Elsey Creek Overland Telegraph Depot" ;
     ns1:retaliationForDeaths "0" ;
     ns1:sourceRecordType "Site" ;
@@ -18863,7 +18863,7 @@ ns1:td0e0a
     ns1:corroborationRating "*" ;
     ns1:knownDate "November 1837" ;
     ns1:languageGroup "Taungurung" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -18905,7 +18905,7 @@ ns1:td0e0b
     ns1:knownDate "20 October 1892" ;
     ns1:languageGroup "Bulinara / Wardaman / Karrangpurru" ;
     ns1:massacreGroup "1892: Willeroo, Victoria River District, SA/NT" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Gordon Creek" ;
     ns1:retaliationForDeaths "William Sydney 'Syd' Scott, Manager of Willeroo Station" ;
     ns1:sourceRecordType "Site" ;
@@ -18953,7 +18953,7 @@ ns1:td0e0c
     ns1:corroborationRating "***" ;
     ns1:knownDate "June 1839" ;
     ns1:languageGroup "Djadjawurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "James Neill and Hugh Bryan employees from Capt. Charles Hutton' station." ;
     ns1:sourceRecordType "Site" ;
@@ -18995,7 +18995,7 @@ ns1:td0e0d
     ns1:corroborationRating "*" ;
     ns1:knownDate "June 1838" ;
     ns1:languageGroup "Djadjawurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -19036,7 +19036,7 @@ ns1:td0e0e
     ns1:corroborationRating "**" ;
     ns1:knownDate "July 1838" ;
     ns1:languageGroup "Djadjawurrung" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -19077,7 +19077,7 @@ ns1:td0e0f
     ns1:corroborationRating "*" ;
     ns1:knownDate "October 1838" ;
     ns1:languageGroup "Wulluwurrung or Nundadjali" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Geelong" ;
     ns1:retaliationForDeaths "William Heath, hut-keeper at Clover Flat station, Wannon River." ;
     ns1:sourceRecordType "Site" ;
@@ -19167,7 +19167,7 @@ ns1:td0e10
     ns1:corroborationRating "***" ;
     ns1:knownDate "December 1908" ;
     ns1:languageGroup "Wongai" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:policeDistrict "Goldfields" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -19212,7 +19212,7 @@ ns1:td0e11
     ns1:corroborationRating "**" ;
     ns1:knownDate "24-5 May 1824" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Bathurst" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19256,7 +19256,7 @@ ns1:td0e12
     ns1:corroborationRating "***" ;
     ns1:knownDate "27/10/1857" ;
     ns1:languageGroup "Gungabula or Yiman" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19297,7 +19297,7 @@ ns1:td0e13
     ns1:corroborationRating "**" ;
     ns1:knownDate "26/12/1855" ;
     ns1:languageGroup "Gayiri" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19338,7 +19338,7 @@ ns1:td0e14
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "***" ;
     ns1:knownDate "20 July 1900" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Central West" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19377,7 +19377,7 @@ ns1:td0e15
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "***" ;
     ns1:knownDate "August 1834" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Brisbane" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Colonists" ;
@@ -19416,7 +19416,7 @@ ns1:td0e16
     ns1:corroborationRating "***" ;
     ns1:knownDate "17/10/1861" ;
     ns1:languageGroup "Gayiri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Taroom" ;
     ns1:retaliationForDeaths "2 Aboriginal boys" ;
     ns1:sourceRecordType "Site" ;
@@ -19459,7 +19459,7 @@ ns1:td0e17
     ns1:corroborationRating "***" ;
     ns1:knownDate "March 1872" ;
     ns1:languageGroup "Djiru" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Cardwell" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19501,7 +19501,7 @@ ns1:td0e18
     ns1:corroborationRating "***" ;
     ns1:knownDate "December 1859" ;
     ns1:languageGroup "Gudang?" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Curtis" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Boat" ;
@@ -19542,7 +19542,7 @@ ns1:td0e19
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
     ns1:knownDate "June 1869" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:policeDistrict "Somerset" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimNotes "Men, women and children." ;
@@ -19582,7 +19582,7 @@ ns1:td0e1a
     ns1:corroborationRating "***" ;
     ns1:knownDate "July 1840" ;
     ns1:languageGroup "Milmenrura" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Adelaide" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Foot" ;
@@ -19626,7 +19626,7 @@ ns1:td0e1b
     ns1:corroborationRating "**" ;
     ns1:knownDate "1903-1904" ;
     ns1:languageGroup "Eastside Kriol" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Katherine" ;
     ns1:retaliationForDeaths "30" ;
     ns1:sourceRecordType "Site" ;
@@ -19670,7 +19670,7 @@ ns1:td0e1c
     ns1:corroborationRating "***" ;
     ns1:knownDate "12/04/1838" ;
     ns1:languageGroup "Yorta Yorta" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Melbourne" ;
     ns1:retaliationForDeaths "8" ;
     ns1:sourceRecordType "Site" ;
@@ -19711,7 +19711,7 @@ ns1:td0e1d
     ns1:corroborationRating "***" ;
     ns1:knownDate "November 1910" ;
     ns1:languageGroup "Yolngu" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Roper River" ;
     ns1:retaliationForDeaths "6" ;
     ns1:sourceRecordType "Site" ;
@@ -19757,7 +19757,7 @@ ns1:td0e1e
     ns1:corroborationRating "***" ;
     ns1:knownDate "1893" ;
     ns1:languageGroup "Bahasa" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:policeDistrict "Port Darwin" ;
     ns1:retaliationForDeaths "6" ;
     ns1:sourceRecordType "Site" ;
@@ -19797,7 +19797,7 @@ ns1:td6286
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/ppd> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Wulluwurrung or Nundadjali" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -19833,7 +19833,7 @@ ns1:td6287
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/vdl> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Paredarerme / Oyster Bay or Tyerrernotepanner or Ben Lomond" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
     ns1:victimNotes "9 killed and 3 wounded." ;
@@ -19870,7 +19870,7 @@ ns1:td6288
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "**" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victimDescription "Aboriginal" ;
@@ -19917,7 +19917,7 @@ ns1:td6289
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Kullilla, Bitharra" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "1" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -19971,7 +19971,7 @@ ns1:td628a
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Gunggari / Mandandandji" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "4" ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
@@ -20018,7 +20018,7 @@ ns1:td628b
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Ngarla" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Aboriginal" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -20076,7 +20076,7 @@ ns1:td628c
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Nyungar" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "6"^^xsd:int ;
@@ -20113,7 +20113,7 @@ ns1:td628d
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Gamilaraay" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "7" ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -20154,7 +20154,7 @@ ns1:td628e
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Wiradjuri" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "6"^^xsd:int ;
@@ -20198,7 +20198,7 @@ ns1:td628f
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Margany" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:sourceRecordType "Site" ;
     ns1:victimDescription "Native Police" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
@@ -20235,7 +20235,7 @@ ns1:td6290
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "barranbinya" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "20"^^xsd:int ;
@@ -20271,7 +20271,7 @@ ns1:td6291
     ns1:corroborationRating "**" ;
     ns1:languageGroup "Brataualung" ;
     ns1:massacreGroup "1843: Warrigal Creek, Gippsland, PPD/VIC" ;
-    ns1:motive "Reprisal" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/reprisal> ;
     ns1:retaliationForDeaths "5" ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
@@ -20319,7 +20319,7 @@ ns1:td6292
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Binghi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "20"^^xsd:int ;
@@ -20368,7 +20368,7 @@ ns1:td6293
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Binghi" ;
-    ns1:motive "Opportunity" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/opportunity> ;
     ns1:sourceRecordType "Site" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;
     ns1:victimsDead "20"^^xsd:int ;
@@ -20403,7 +20403,7 @@ ns1:td6294
     ns1:corroborationRating "*" ;
     ns1:languageGroup "Gamilaraay (Kamilaroi/Gomeroi)" ;
     ns1:massacreGroup "1838: Slaughterhouse Creek" ;
-    ns1:motive "Unknown" ;
+    ns1:motive <https://data.idnau.org/pid/vocab/motive/unknown> ;
     ns1:sourceRecordType "Site" ;
     ns1:transport "Horse" ;
     ns1:victims "Aboriginal or Torres Strait Islander People" ;

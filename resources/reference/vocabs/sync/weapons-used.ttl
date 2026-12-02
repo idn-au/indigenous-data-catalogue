@@ -231,7 +231,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     rdfs:isDefinedBy cs: ;
     skos:definition "Horses as a means used in a massacre event"@en ;
     skos:inScheme cs: ;
-    skos:notation "Horses"^^xsd:token ;
+    skos:notation "Horse(s)"^^xsd:token ;
     skos:prefLabel "Horses"@en ;
     skos:topConceptOf cs: ;
 .
