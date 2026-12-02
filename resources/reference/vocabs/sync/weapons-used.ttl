@@ -2,7 +2,7 @@ PREFIX : <https://data.idnau.org/pid/vocab/massacre-weapons/>
 PREFIX astatus: <https://linked.data.gov.au/def/reg-statuses/>
 PREFIX cs: <https://data.idnau.org/pid/vocab/massacre-weapons>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX schema: <https://schema.org/>
+PREFIX sdo: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
@@ -48,6 +48,17 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:notation "Double-barrelled Purdey(s)"^^xsd:token ;
     skos:prefLabel "Double-barrelled purdeys"@en ;
 .
+
+:fire
+    a skos:Concept ;
+    rdfs:isDefinedBy cs: ;
+    skos:definition "Fire as a means used in a massacre event"@en ;
+    skos:inScheme cs: ;
+    skos:topConceptOf cs: ;
+    skos:notation "Fire"^^xsd:token ;
+    skos:prefLabel "Fire"@en ;
+.
+
 
 :flourLacedStrychnine
     a skos:Concept ;
@@ -232,7 +243,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     skos:inScheme cs: ;
     skos:notation "Incineration"^^xsd:token ;
     skos:prefLabel "Incineration"@en ;
-    skos:topConceptOf cs: ;
+    skos:broader :fire ;
 .
 
 :knives
@@ -394,9 +405,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://linked.data.gov.au/org/idn>
-    a schema:Organization ;
-    schema:name "Indigenous Data Network" ;
-    schema:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
+    a sdo:Organization ;
+    sdo:name "Indigenous Data Network" ;
+    sdo:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 :axes
@@ -450,9 +461,9 @@ cs:
         :boomerangs ,
         :cannons ,
         :clubs ,
+        :fire ,
         :firearms ,
         :horses ,
-        :incineration ,
         :knives ,
         :machetes ,
         :plasterofParis ,
@@ -465,11 +476,9 @@ cs:
         :swords ,
         :unknown ;
     skos:prefLabel "Weapons of the colonial fronteir massacres"@en ;
-    schema:keywords "Reference" ;
-    schema:additionalType schema:DefinedTermSet ;
-    schema:creator <https://linked.data.gov.au/org/idn> ;
-    schema:dateCreated "2026-08-06"^^xsd:date ;
-    schema:dateModified "2026-11-29"^^xsd:date ;
-    schema:publisher <https://linked.data.gov.au/org/idn> ;
-    schema:status astatus:experimental ;
+    sdo:creator <https://linked.data.gov.au/org/idn> ;
+    sdo:dateCreated "2026-08-06"^^xsd:date ;
+    sdo:dateModified "2026-12-02"^^xsd:date ;
+    sdo:publisher <https://linked.data.gov.au/org/idn> ;
+    sdo:status astatus:experimental ;
 .
