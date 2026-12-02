@@ -1,26 +1,26 @@
 PREFIX astatus: <https://linked.data.gov.au/def/reg-statuses/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX schema: <https://schema.org/>
+PREFIX sdo: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-<https://linked.data.gov.au/def/time-of-day/afternoon>
+<https://data.idnau.org/pid/vocab/time-of-day/afternoon>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:altLabel
         "Mid afternoon"@en ,
         "PM"@en ,
         "Post meridiem"@en ,
         "Postmeridian"@en ;
     skos:definition "The time between noon and sunset" ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Afternoon"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/dawn>
+<https://data.idnau.org/pid/vocab/time-of-day/dawn>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:altLabel
         "Aurora"@en ,
         "Cockcrow"@en ,
@@ -29,32 +29,32 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         "Sunrise"@en ,
         "Sunup"@en ;
     skos:definition "Dawn is the time that marks the beginning of twilight before sunrise." ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Dawn"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/day>
+<https://data.idnau.org/pid/vocab/time-of-day/day>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:definition "Day time" ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Day" ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/evening>
+<https://data.idnau.org/pid/vocab/time-of-day/evening>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:definition "Evening" ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Evening" ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/midday>
+<https://data.idnau.org/pid/vocab/time-of-day/midday>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:altLabel
         "Meridian"@en ,
         "Midpoint"@en ,
@@ -64,14 +64,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         "Noontime"@en ,
         "Solar noon"@en ;
     skos:definition "The time when the Sun appears to contact the local celestial meridian, at 12 noon apparent solar time." ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Midday" ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/morning>
+<https://data.idnau.org/pid/vocab/time-of-day/morning>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:altLabel
         "AM"@en ,
         "Ante meridiem"@en ,
@@ -82,46 +82,48 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         "Midmorning"@en ,
         "Morn"@en ;
     skos:definition "The time between Dawn and Midday"@en ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Morning"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
-<https://linked.data.gov.au/def/time-of-day/night>
+<https://data.idnau.org/pid/vocab/time-of-day/night>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/time-of-day> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:definition "Night" ;
-    skos:inScheme <https://linked.data.gov.au/def/time-of-day> ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/time-of-day> ;
     skos:prefLabel "Night"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/time-of-day> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/time-of-day> ;
 .
 
 <https://linked.data.gov.au/org/idn>
-    a schema:Organization ;
-    schema:name "Indigenous Data Network" ;
-    schema:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
+    a sdo:Organization ;
+    sdo:name "Indigenous Data Network" ;
+    sdo:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
-<https://linked.data.gov.au/def/time-of-day>
+<https://data.idnau.org/pid/vocab/time-of-day>
     a skos:ConceptScheme ;
-    skos:changeNote "2026-11-05: Updated to be VocPub conformant" ;
+    skos:changeNote "2026-11-05: Updated to be VocPub conformant" , "2026-12-03: Switched over to data.idnau.org namespace; added license statement" ;
     skos:definition "The time of day category" ;
     skos:hasTopConcept
-        <https://linked.data.gov.au/def/time-of-day/afternoon> ,
-        <https://linked.data.gov.au/def/time-of-day/dawn> ,
-        <https://linked.data.gov.au/def/time-of-day/day> ,
-        <https://linked.data.gov.au/def/time-of-day/evening> ,
-        <https://linked.data.gov.au/def/time-of-day/midday> ,
-        <https://linked.data.gov.au/def/time-of-day/morning> ,
-        <https://linked.data.gov.au/def/time-of-day/night> ;
+        <https://data.idnau.org/pid/vocab/time-of-day/afternoon> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/dawn> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/day> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/evening> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/midday> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/morning> ,
+        <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     skos:prefLabel "Time of day" ;
-    schema:citation
+    sdo:citation
         <https://en.wikipedia.org/wiki/Category:Parts_of_a_day> ,
         <https://semdom.org/v4/8.4.1.2.3/> ;
-    schema:creator <https://linked.data.gov.au/org/idn> ;
-    schema:dateCreated "2026-08-06"^^xsd:date ;
-    schema:dateModified "2026-11-05"^^xsd:date ;
-    schema:publisher <https://linked.data.gov.au/org/idn> ;
-    schema:status astatus:experimental ;
-    schema:version "0.1.0" ;
+    sdo:creator <https://linked.data.gov.au/org/idn> ;
+    sdo:dateCreated "2026-08-06"^^xsd:date ;
+    sdo:dateModified "2026-11-05"^^xsd:date ;
+    sdo:publisher <https://linked.data.gov.au/org/idn> ;
+    sdo:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    sdo:copyrightNotice "Adapted by the Indigenous Data Network from Semantic Domains v4, domain 8.4.1.2.3, developed by Ron Moe at SIL Global and licensed under CC BY-SA 4.0. IDN selected and reorganised terms for use in the Colonial Frontier Massacres dataset."@en ;
+    sdo:status astatus:experimental ;
+    sdo:version "0.2.0" ;
 .
