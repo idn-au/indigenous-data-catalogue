@@ -1,60 +1,60 @@
 PREFIX astatus: <https://linked.data.gov.au/def/reg-statuses/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX schema: <https://schema.org/>
+PREFIX sdo: <https://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-<https://linked.data.gov.au/def/motive/opportunity>
+<https://data.idnau.org/pid/vocab/motive/opportunity>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/motive> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
     skos:definition "The motive assigned to an event is opportunity."@en ;
-    skos:inScheme <https://linked.data.gov.au/def/motive> ;
-    skos:notation "302"^^xsd:token ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Opportunity"^^xsd:token ;
     skos:prefLabel "Opportunity"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/motive> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
 .
 
-<https://linked.data.gov.au/def/motive/reprisal>
+<https://data.idnau.org/pid/vocab/motive/reprisal>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/motive> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
     skos:definition "The motive assigned to an event is reprisal."@en ;
-    skos:inScheme <https://linked.data.gov.au/def/motive> ;
-    skos:notation "302"^^xsd:token ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Reprisal"^^xsd:token ;
     skos:prefLabel "Reprisal"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/motive> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
 .
 
-<https://linked.data.gov.au/def/motive/unknown>
+<https://data.idnau.org/pid/vocab/motive/unknown>
     a skos:Concept ;
-    rdfs:isDefinedBy <https://linked.data.gov.au/def/motive> ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
     skos:definition "The motive assigned to an event is unknown."@en ;
-    skos:inScheme <https://linked.data.gov.au/def/motive> ;
-    skos:notation "11"^^xsd:token ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Unknown"^^xsd:token ;
     skos:prefLabel "Unknown"@en ;
-    skos:topConceptOf <https://linked.data.gov.au/def/motive> ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
 .
 
 <https://linked.data.gov.au/org/idn>
-    a schema:Organization ;
-    schema:name "Indigenous Data Network" ;
-    schema:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
+    a sdo:Organization ;
+    sdo:name "Indigenous Data Network" ;
+    sdo:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
-<https://linked.data.gov.au/def/motive>
+<https://data.idnau.org/pid/vocab/motive>
     a skos:ConceptScheme ;
-    skos:changeNote "2026-11-05: Updated to be VocPub conformant" ;
+    skos:changeNote "2026-11-05: Updated to be VocPub conformant" , "2026-12-03: Switched over to data.idnau.org namespace" ;
     skos:definition "Motives assigned to events in the Colonial Frontier Massacres in Australia, 1788–1930 dataset."@en ;
     skos:hasTopConcept
-        <https://linked.data.gov.au/def/motive/opportunity> ,
-        <https://linked.data.gov.au/def/motive/reprisal> ,
-        <https://linked.data.gov.au/def/motive/unknown> ;
+        <https://data.idnau.org/pid/vocab/motive/opportunity> ,
+        <https://data.idnau.org/pid/vocab/motive/reprisal> ,
+        <https://data.idnau.org/pid/vocab/motive/unknown> ;
     skos:prefLabel "Motive" ;
-    schema:keywords "Reference" ;
-    schema:additionalType schema:DefinedTermSet ;
-    schema:creator <https://linked.data.gov.au/org/idn> ;
-    schema:dateCreated "2026-08-06"^^xsd:date ;
-    schema:dateModified "2026-11-29"^^xsd:date ;
-    schema:publisher <https://linked.data.gov.au/org/idn> ;
-    schema:status astatus:experimental ;
-    schema:version "0.1.0" ;
+    sdo:creator <https://linked.data.gov.au/org/idn> ;
+    sdo:dateCreated "2026-08-06"^^xsd:date ;
+    sdo:dateModified "2026-12-03"^^xsd:date ;
+    sdo:publisher <https://linked.data.gov.au/org/idn> ;
+    sdo:status astatus:experimental ;
+    sdo:version "0.2.0" ;
+    dcterms:replaces <https://linked.data.gov.au/def/motive> ;
 .
