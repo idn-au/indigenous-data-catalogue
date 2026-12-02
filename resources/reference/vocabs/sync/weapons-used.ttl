@@ -229,7 +229,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 :horses
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "Horses"@en ;
+    skos:definition "Horses as a means used in a massacre event"@en ;
     skos:inScheme cs: ;
     skos:notation "Horses"^^xsd:token ;
     skos:prefLabel "Horses"@en ;
@@ -239,7 +239,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 :incineration
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
-    skos:definition "Incineration"@en ;
+    skos:definition "Incineration as a means used in a massacre event"@en ;
     skos:inScheme cs: ;
     skos:notation "Incineration"^^xsd:token ;
     skos:prefLabel "Incineration"@en ;
@@ -478,7 +478,7 @@ cs:
     skos:prefLabel "Weapons of the colonial fronteir massacres"@en ;
     sdo:creator <https://linked.data.gov.au/org/idn> ;
     sdo:dateCreated "2026-08-06"^^xsd:date ;
-    sdo:dateModified "2026-12-02"^^xsd:date ;
+    sdo:dateModified "2026-12-03"^^xsd:date ;
     sdo:publisher <https://linked.data.gov.au/org/idn> ;
     sdo:status astatus:experimental ;
 .
