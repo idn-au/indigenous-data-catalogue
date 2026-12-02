@@ -458,7 +458,7 @@ ns1:td0c77
             geo:asWKT "POINT(143.735 -37.446)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -543,7 +543,7 @@ ns1:td0c79
             geo:asWKT "POINT(143.027 -38.057)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -588,7 +588,7 @@ ns1:td0c7a
             geo:asWKT "POINT(143.875 -37.21)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -668,7 +668,7 @@ ns1:td0c7c
             geo:asWKT "POINT(141.652 -37.707)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -709,7 +709,7 @@ ns1:td0c7d
             geo:asWKT "POINT(141.424 -37.497)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Shepherd(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -756,7 +756,7 @@ ns1:td0c7e
             geo:asWKT "POINT(141.568 -37.47)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -815,7 +815,7 @@ ns1:td0c7f
             geo:asWKT "POINT(142.303 -37.885)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -899,7 +899,7 @@ ns1:td0c81
             geo:asWKT "POINT(144.413 -37.101)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -984,7 +984,7 @@ ns1:td0c83
             geo:asWKT "POINT(142.337 -37.876)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1026,7 +1026,7 @@ ns1:td0c84
             geo:asWKT "POINT(142.284 -37.558)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1111,7 +1111,7 @@ ns1:td0c86
             geo:asWKT "POINT(147.267 -38.044)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1196,7 +1196,7 @@ ns1:td0c88
             geo:asWKT "POINT(141.423 -37.608)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Hutkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1240,7 +1240,7 @@ ns1:td0c89
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
     ns1:aboriginalPlaceName "Wangkatjungka" ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1282,7 +1282,7 @@ ns1:td0c8a
             geo:asWKT "POINT(142.836 -37.39)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1366,7 +1366,7 @@ ns1:td0c8c
             geo:asWKT "POINT(147.869 -37.881)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1408,7 +1408,7 @@ ns1:td0c8d
             geo:asWKT "POINT(122.24 -28.37)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1451,7 +1451,7 @@ ns1:td0c8e
             geo:asWKT "POINT(142.308 -37.623)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1492,7 +1492,7 @@ ns1:td0c8f
             geo:asWKT "POINT(143.098 -37.149)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1533,7 +1533,7 @@ ns1:td0c90
             geo:asWKT "POINT(137.575 -16.525)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Stockmen/Drover(s), Pastoralist(s)" ;
     ns1:attackerNotes "0" ;
     ns1:attackers "Colonists" ;
@@ -1577,7 +1577,7 @@ ns1:td0c91
             geo:asWKT "POINT(140.938 -33.948)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1665,7 +1665,7 @@ ns1:td0c93
             geo:asWKT "POINT(142.203 -38.209)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1748,7 +1748,7 @@ ns1:td0c95
             geo:asWKT "POINT(142.505 -37.946)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1830,7 +1830,7 @@ ns1:td0c97
             geo:asWKT "POINT(142.044 -38.317)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s), Stockkeeper(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1871,7 +1871,7 @@ ns1:td0c98
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Jarra Jarra and other places" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s), Police, Aboriginal Guide(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1938,7 +1938,7 @@ ns1:td0c99
             geo:asWKT "POINT(147.466 -38.051)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -1981,7 +1981,7 @@ ns1:td0c9a
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Tongalongina (Gudanji name)" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Stockmen/Drover(s), Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2066,7 +2066,7 @@ ns1:td0c9c
             geo:asWKT "POINT(147.011 -38.465)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2222,7 +2222,7 @@ ns1:td0c9d
             geo:asWKT "POINT(147.033 -38.482)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2271,7 +2271,7 @@ ns1:td0c9e
             geo:asWKT "POINT(129.219 -16.528)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Pastoralist(s)" ;
     ns1:attackerNotes "Mounted Constable Collins" ;
     ns1:attackers "Colonists" ;
@@ -2316,7 +2316,7 @@ ns1:td0c9f
             geo:asWKT "POINT(146.962 -38.554)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2361,7 +2361,7 @@ ns1:td0ca0
             geo:asWKT "POINT(146.945 -38.496)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2414,7 +2414,7 @@ ns1:td0ca1
             geo:asWKT "POINT(146.624 -41.653)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Foot Soldier(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2459,7 +2459,7 @@ ns1:td0ca2
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Daguragu" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2504,7 +2504,7 @@ ns1:td0ca3
             geo:asWKT "POINT(142.253 -37.377)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2546,7 +2546,7 @@ ns1:td0ca4
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
     ns1:aboriginalPlaceName "Budj Bim" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2594,7 +2594,7 @@ ns1:td0ca5
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Lilla, Watarrka National Park" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2697,7 +2697,7 @@ ns1:td0ca7
             geo:asWKT "POINT(141.598 -37.172)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2738,7 +2738,7 @@ ns1:td0ca8
             geo:asWKT "POINT(130.91 -16.262)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2782,7 +2782,7 @@ ns1:td0ca9
             geo:asWKT "POINT(147.883 -37.4982)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2865,7 +2865,7 @@ ns1:td0cab
             geo:asWKT "POINT(140.826 -37.09)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2907,7 +2907,7 @@ ns1:td0cac
             geo:asWKT "POINT(141.274 -34.049)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Stockmen/Drover(s), Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2951,7 +2951,7 @@ ns1:td0cad
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
     ns1:aboriginalPlaceName "Dyurrite" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -2991,7 +2991,7 @@ ns1:td0cae
             geo:asWKT "POINT(152.794 -31.326)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3034,7 +3034,7 @@ ns1:td0caf
             geo:asWKT "POINT(152.747 -31.327)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3075,7 +3075,7 @@ ns1:td0cb0
             geo:asWKT "POINT(148.549 -37.74)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3144,7 +3144,7 @@ ns1:td0cb1
             geo:asWKT "POINT(152.847 -31.342)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3186,7 +3186,7 @@ ns1:td0cb2
             geo:asWKT "POINT(141.913 -38.058)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3278,7 +3278,7 @@ ns1:td0cb3
             geo:asWKT "POINT(131.006 -16.565)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3320,7 +3320,7 @@ ns1:td0cb4
             geo:asWKT "POINT(143.559 -35.221)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3362,7 +3362,7 @@ ns1:td0cb5
             geo:asWKT "POINT(131.047 -16.529)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3405,7 +3405,7 @@ ns1:td0cb6
             geo:asWKT "POINT(148.214 -37.443)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3447,7 +3447,7 @@ ns1:td0cb7
             geo:asWKT "POINT(130.96 -16.117)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3492,7 +3492,7 @@ ns1:td0cb8
             geo:asWKT "POINT(148.563 -37.746)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3575,7 +3575,7 @@ ns1:td0cba
             geo:asWKT "POINT(141.795 -38.072)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3621,7 +3621,7 @@ ns1:td0cbb
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Rwetyepme" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3666,7 +3666,7 @@ ns1:td0cbc
             geo:asWKT "POINT(135.777 -16.806)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3715,7 +3715,7 @@ ns1:td0cbd
             geo:asWKT "POINT(141.068 -36.978)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "2"^^xsd:int ;
@@ -3756,7 +3756,7 @@ ns1:td0cbe
             geo:asWKT "POINT(138.331 -16.753)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3797,7 +3797,7 @@ ns1:td0cbf
             geo:asWKT "POINT(146.391 -36.52)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Hutkeeper(s), Settler(s), Shepherd(s), Stockmen/Drover(s)" ;
     ns1:attackerNotes "Killed M:" ;
     ns1:attackers "Colonists" ;
@@ -3942,7 +3942,7 @@ ns1:td0cc1
             geo:asWKT "POINT(146.332 -38.202)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -3983,7 +3983,7 @@ ns1:td0cc2
             geo:asWKT "POINT(145.965 -34.491)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4025,7 +4025,7 @@ ns1:td0cc3
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
     ns1:aboriginalPlaceName "Dyarubbin" ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4066,7 +4066,7 @@ ns1:td0cc4
             geo:asWKT "POINT(146.614 -34.788)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4112,7 +4112,7 @@ ns1:td0cc5
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
     ns1:aboriginalPlaceName "Dyarubbin" ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4196,7 +4196,7 @@ ns1:td0cc7
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
     ns1:aboriginalPlaceName "Dyarubbin" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s), Settler(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4237,7 +4237,7 @@ ns1:td0cc8
             geo:asWKT "POINT(141.154 -17.476)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4278,7 +4278,7 @@ ns1:td0cc9
             geo:asWKT "POINT(149.905 -37.066)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Whaler/Sealer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4320,7 +4320,7 @@ ns1:td0cca
             geo:asWKT "POINT(145.313 -15.285)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4368,7 +4368,7 @@ ns1:td0ccb
             geo:asWKT "POINT(150.742 -34.23)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Foot Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4409,7 +4409,7 @@ ns1:td0ccc
             geo:asWKT "POINT(142.199 -15.757)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4452,7 +4452,7 @@ ns1:td0ccd
             geo:asWKT "POINT(150.839 -34.633)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4493,7 +4493,7 @@ ns1:td0cce
             geo:asWKT "POINT(137.915 -17.045)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4533,7 +4533,7 @@ ns1:td0ccf
             geo:asWKT "POINT(137.983 -17.227)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4575,7 +4575,7 @@ ns1:td0cd0
             geo:asWKT "POINT(149.524 -32.548)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4619,7 +4619,7 @@ ns1:td0cd1
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Dunginmini" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4785,7 +4785,7 @@ ns1:td0cd3
             geo:asWKT "POINT(144.95 -35.942)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Border Police, Mounted Police, Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4838,7 +4838,7 @@ ns1:td0cd4
             geo:asWKT "POINT(151.14 -32.445)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Government Official(s), Mounted Police, Convict(s), Aboriginal Guide(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4883,7 +4883,7 @@ ns1:td0cd5
             geo:asWKT "POINT(142.056 -15.931)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s), Overlander(s), Stockmen/Drover(s)" ;
     ns1:attackerNotes "The attackers were the brothers F and A Jardine, being ahead of the rest of the party." ;
     ns1:attackers "Colonists" ;
@@ -4927,7 +4927,7 @@ ns1:td0cd6
             geo:asWKT "POINT(132.421 -11.249)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Foot Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -4971,7 +4971,7 @@ ns1:td0cd7
             geo:asWKT "POINT(131.828 -22.855)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Afternoon" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/afternoon> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5017,7 +5017,7 @@ ns1:td0cd8
             geo:asWKT "POINT(150.379 -31.815)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5059,7 +5059,7 @@ ns1:td0cd9
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "Ngugi" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Foot Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5099,7 +5099,7 @@ ns1:td0cda
             geo:asWKT "POINT(147.35 -35.985)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5182,7 +5182,7 @@ ns1:td0cdc
             geo:asWKT "POINT(142.47 -34.586)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5283,7 +5283,7 @@ ns1:td0cde
             geo:asWKT "POINT(150.399 -30.431)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5324,7 +5324,7 @@ ns1:td0cdf
             geo:asWKT "POINT(149.602 -33.404)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5365,7 +5365,7 @@ ns1:td0ce0
             geo:asWKT "POINT(149.451 -29.792)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5406,7 +5406,7 @@ ns1:td0ce1
             geo:asWKT "POINT(152.551 -28.947)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Border Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5448,7 +5448,7 @@ ns1:td0ce2
             geo:asWKT "POINT(150.333 -29.708)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5506,7 +5506,7 @@ ns1:td0ce3
             geo:asWKT "POINT(149.756 -33.578)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Convict(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5550,7 +5550,7 @@ ns1:td0ce4
             geo:asWKT "POINT(150.717 -29.778)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5592,7 +5592,7 @@ ns1:td0ce5
             geo:asWKT "POINT(141.912 -34.113)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5671,7 +5671,7 @@ ns1:td0ce7
             geo:asWKT "POINT(152.188 -30.948)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5711,7 +5711,7 @@ ns1:td0ce8
             geo:asWKT "POINT(147.823 -42.905)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Sailor(s), Convict(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5753,7 +5753,7 @@ ns1:td0ce9
             geo:asWKT "POINT(152.397 -30.444)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5797,7 +5797,7 @@ ns1:td0cea
             geo:asWKT "POINT(141.455 -34.142)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackerNotes "Overland party lead by Mr Robinson, Mr Warrener and Mr Barker" ;
     ns1:attackers "Colonists" ;
@@ -5837,7 +5837,7 @@ ns1:td0ceb
             geo:asWKT "POINT(152.183 -27.549)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5919,7 +5919,7 @@ ns1:td0ced
             geo:asWKT "POINT(152.812 -29.631)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Government Official(s), Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -5999,7 +5999,7 @@ ns1:td0cef
             geo:asWKT "POINT(152.584 -26.884)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6091,7 +6091,7 @@ ns1:td0cf1
             geo:asWKT "POINT(147.177 -31.562)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6171,7 +6171,7 @@ ns1:td0cf3
             geo:asWKT "POINT(151.101 -29.139)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6213,7 +6213,7 @@ ns1:td0cf4
             geo:asWKT "POINT(147.524 -23.528)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6260,7 +6260,7 @@ ns1:td0cf5
             geo:asWKT "POINT(151.386 -27.854)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6366,7 +6366,7 @@ ns1:td0cf7
             geo:asWKT "POINT(152.262 -27.843)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Crowns Land Commissioner, Government Official(s), Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6444,7 +6444,7 @@ ns1:td0cf9
             geo:asWKT "POINT(152.288 -30.822)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6484,7 +6484,7 @@ ns1:td0cfa
             geo:asWKT "POINT(152.584 -27.557)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s), Settler(s), Stockmen/Drover(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6525,7 +6525,7 @@ ns1:td0cfb
             geo:asWKT "POINT(152.003 -29.163)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6567,7 +6567,7 @@ ns1:td0cfc
             geo:asWKT "POINT(150.388 -28.632)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6607,7 +6607,7 @@ ns1:td0cfd
             geo:asWKT "POINT(151.798 -28.097)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6648,7 +6648,7 @@ ns1:td0cfe
             geo:asWKT "POINT(151.628 -29.27)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Border Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6689,7 +6689,7 @@ ns1:td0cff
             geo:asWKT "POINT(152.674 -30.844)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Crowns Land Commissioner, Government Official(s), Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6730,7 +6730,7 @@ ns1:td0d00
             geo:asWKT "POINT(152.21 -30.978)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6771,7 +6771,7 @@ ns1:td0d01
             geo:asWKT "POINT(143.217 -34.726)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6811,7 +6811,7 @@ ns1:td0d02
             geo:asWKT "POINT(152.931 -27.265)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Servant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6851,7 +6851,7 @@ ns1:td0d03
             geo:asWKT "POINT(150.552 -28.725)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6893,7 +6893,7 @@ ns1:td0d04
             geo:asWKT "POINT(150.152 -28.525)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6935,7 +6935,7 @@ ns1:td0d05
             geo:asWKT "POINT(152.868 -29.932)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -6976,7 +6976,7 @@ ns1:td0d06
             geo:asWKT "POINT(148.722 -27.589)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7022,7 +7022,7 @@ ns1:td0d07
             geo:asWKT "POINT(148.67 -27.952)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7063,7 +7063,7 @@ ns1:td0d08
             geo:asWKT "POINT(148.395 -26.603)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7105,7 +7105,7 @@ ns1:td0d09
             geo:asWKT "POINT(149.069 -27.081)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Border Police, Crowns Land Commissioner, Government Official(s), Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7147,7 +7147,7 @@ ns1:td0d0a
             geo:asWKT "POINT(149.981 -28.624)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7188,7 +7188,7 @@ ns1:td0d0b
             geo:asWKT "POINT(151.185 -29.085)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7229,7 +7229,7 @@ ns1:td0d0c
             geo:asWKT "POINT(152.181 -24.974)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7272,7 +7272,7 @@ ns1:td0d0d
             geo:asWKT "POINT(148.868 -27.963)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Crowns Land Commissioner, Government Official(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7313,7 +7313,7 @@ ns1:td0d0e
             geo:asWKT "POINT(149.931 -26.548)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s), Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7356,7 +7356,7 @@ ns1:td0d0f
             geo:asWKT "POINT(148.969 -27.114)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7397,7 +7397,7 @@ ns1:td0d10
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "K'Gari" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7445,7 +7445,7 @@ ns1:td0d11
             geo:asWKT "POINT(149.056 -27.146)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7487,7 +7487,7 @@ ns1:td0d12
             geo:asWKT "POINT(148.738 -28.934)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7538,7 +7538,7 @@ ns1:td0d13
             geo:asWKT "POINT(149.009 -27.147)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7581,7 +7581,7 @@ ns1:td0d14
             geo:asWKT "POINT(152.725 -25.537)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7622,7 +7622,7 @@ ns1:td0d15
             geo:asWKT "POINT(152.356 -30.816)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7663,7 +7663,7 @@ ns1:td0d16
             geo:asWKT "POINT(150.306 -29.554)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7781,7 +7781,7 @@ ns1:td0d17
             geo:asWKT "POINT(151.638 -32.697)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7826,7 +7826,7 @@ ns1:td0d18
             geo:asWKT "POINT(150.116 -29.475)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7867,7 +7867,7 @@ ns1:td0d19
             geo:asWKT "POINT(150.85 -30.645)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7909,7 +7909,7 @@ ns1:td0d1a
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "Nunukul" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -7949,7 +7949,7 @@ ns1:td0d1b
             geo:asWKT "POINT(115.958 -31.895)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Settler(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8004,7 +8004,7 @@ ns1:td0d1c
             geo:asWKT "POINT(153.586 -28.859)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8048,7 +8048,7 @@ ns1:td0d1d
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
     ns1:aboriginalPlaceName "Galup" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8136,7 +8136,7 @@ ns1:td0d1e
             geo:asWKT "POINT(147.581 -31.134)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8221,7 +8221,7 @@ ns1:td0d1f
             geo:asWKT "POINT(115.861 -31.953)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -8261,7 +8261,7 @@ ns1:td0d20
             geo:asWKT "POINT(115.871 -32.63)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s), Settler(s), Soldier(s)" ;
     ns1:attackerNotes "Police Superintendant Theophilus Tighe Ellis speared and died from Injuries." ;
     ns1:attackers "Colonists" ;
@@ -8308,7 +8308,7 @@ ns1:td0d21
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
     ns1:aboriginalPlaceName "Dirawong" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s), Sailor(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8358,7 +8358,7 @@ ns1:td0d22
             geo:asWKT "POINT(146.84 -29.952)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8400,7 +8400,7 @@ ns1:td0d23
             geo:asWKT "POINT(115.438 -33.618)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -8443,7 +8443,7 @@ ns1:td0d24
             geo:asWKT "POINT(146.855 -29.957)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8484,7 +8484,7 @@ ns1:td0d25
             geo:asWKT "POINT(114.683 -28.896)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8567,7 +8567,7 @@ ns1:td0d28
             geo:asWKT "POINT(146.942 -29.846)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8627,7 +8627,7 @@ ns1:td0d29
             geo:asWKT "POINT(116.807 -20.581)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Shepherd(s), Police, Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8671,7 +8671,7 @@ ns1:td0d2a
             geo:asWKT "POINT(141.897 -34.11)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -8712,7 +8712,7 @@ ns1:td0d2b
             geo:asWKT "POINT(127.509 -18.2)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackerNotes "Fred Marriot" ;
     ns1:attackers "Colonists" ;
@@ -8861,7 +8861,7 @@ ns1:td0d2d
             geo:asWKT "POINT(152.127 -31.903)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/nsw> ;
@@ -8971,7 +8971,7 @@ ns1:td0d2e
             geo:asWKT "POINT(120.047 -33.582)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -9011,7 +9011,7 @@ ns1:td0d2f
             geo:asWKT "POINT(151.721 -32.141)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9071,7 +9071,7 @@ ns1:td0d30
             geo:asWKT "POINT(128.346 -15.502)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Settler(s), Pastoralist(s), Miner(s)" ;
     ns1:attackerNotes "John Durack." ;
     ns1:attackers "Colonists" ;
@@ -9115,7 +9115,7 @@ ns1:td0d31
             geo:asWKT "POINT(149.993 -25.761)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9159,7 +9159,7 @@ ns1:td0d32
             geo:asWKT "POINT(128.349 -15.584)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police, Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9201,7 +9201,7 @@ ns1:td0d33
             geo:asWKT "POINT(128.122 -17.442)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s), Police, Pastoralist(s)" ;
     ns1:attackerNotes "George Barnett" ;
     ns1:attackers "Colonists" ;
@@ -9244,7 +9244,7 @@ ns1:td0d34
             geo:asWKT "POINT(151.681 -32.447)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackerNotes "M" ;
     ns1:attackers "Colonists" ;
@@ -9288,7 +9288,7 @@ ns1:td0d35
             geo:asWKT "POINT(124.75 -17.5)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9330,7 +9330,7 @@ ns1:td0d36
             geo:asWKT "POINT(151.972 -32.243)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9371,7 +9371,7 @@ ns1:td0d37
             geo:asWKT "POINT(129.003 -16.457)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackerNames "Police Trooper Joe Collins" ;
     ns1:attackerNotes "PC Joe Collins" ;
@@ -9419,7 +9419,7 @@ ns1:td0d38
             geo:asWKT "POINT(149.727 -25.047)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9512,7 +9512,7 @@ ns1:td0d3a
             geo:asWKT "POINT(149.411 -26.461)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9559,7 +9559,7 @@ ns1:td0d3b
             geo:asWKT "POINT(127.392 -15.823)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9601,7 +9601,7 @@ ns1:td0d3c
             geo:asWKT "POINT(125.721 -18.074)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9642,7 +9642,7 @@ ns1:td0d3d
             geo:asWKT "POINT(128.7 -15.804)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9683,7 +9683,7 @@ ns1:td0d3e
             geo:asWKT "POINT(147.949 -26.15)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9726,7 +9726,7 @@ ns1:td0d3f
             geo:asWKT "POINT(128.599 -16.628)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9768,7 +9768,7 @@ ns1:td0d40
             geo:asWKT "POINT(149.215 -24.235)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9812,7 +9812,7 @@ ns1:td0d41
             geo:asWKT "POINT(128.588 -16.662)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9854,7 +9854,7 @@ ns1:td0d42
             geo:asWKT "POINT(149.476 -24.168)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9904,7 +9904,7 @@ ns1:td0d43
             geo:asWKT "POINT(125.035 -18.708)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9945,7 +9945,7 @@ ns1:td0d44
             geo:asWKT "POINT(139.89 -18.208)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -9986,7 +9986,7 @@ ns1:td0d45
             geo:asWKT "POINT(125.778 -18.129)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10028,7 +10028,7 @@ ns1:td0d46
             geo:asWKT "POINT(125.698 -18.111)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10071,7 +10071,7 @@ ns1:td0d47
             geo:asWKT "POINT(146.745 -21.737)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10110,7 +10110,7 @@ ns1:td0d48
             geo:asWKT "POINT(129.141 -15.069)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10151,7 +10151,7 @@ ns1:td0d49
             geo:asWKT "POINT(128.468 -17.008)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10193,7 +10193,7 @@ ns1:td0d4a
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "Pabaju Island" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military, Sailor(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10234,7 +10234,7 @@ ns1:td0d4b
             geo:asWKT "POINT(126.287 -20.641)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10277,7 +10277,7 @@ ns1:td0d4c
             geo:asWKT "POINT(146.003 -18.084)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10317,7 +10317,7 @@ ns1:td0d4d
             geo:asWKT "POINT(128.192 -16.961)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10357,7 +10357,7 @@ ns1:td0d4e
             geo:asWKT "POINT(153.08 -26.458)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10397,7 +10397,7 @@ ns1:td0d4f
             geo:asWKT "POINT(123.693 -18.706)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police, Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10440,7 +10440,7 @@ ns1:td0d50
             geo:asWKT "POINT(152.955 -27.086)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10481,7 +10481,7 @@ ns1:td0d51
             geo:asWKT "POINT(126.004 -16.804)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Aboriginal Assistant(s), Vigilante/Volunteer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10522,7 +10522,7 @@ ns1:td0d52
             geo:asWKT "POINT(147.936 -23.96)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10574,7 +10574,7 @@ ns1:td0d53
             geo:asWKT "POINT(127.889 -19.284)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10616,7 +10616,7 @@ ns1:td0d54
             geo:asWKT "POINT(127.467 -17.311)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10656,7 +10656,7 @@ ns1:td0d55
             geo:asWKT "POINT(145.221 -17.443)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10697,7 +10697,7 @@ ns1:td0d56
             geo:asWKT "POINT(127.85 -15.2)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police, Aboriginal Assistant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10739,7 +10739,7 @@ ns1:td0d57
             geo:asWKT "POINT(140.948 -17.602)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10779,7 +10779,7 @@ ns1:td0d58
             geo:asWKT "POINT(128.699 -17.802)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10820,7 +10820,7 @@ ns1:td0d59
             geo:asWKT "POINT(142.166 -12.017)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10861,7 +10861,7 @@ ns1:td0d5a
             geo:asWKT "POINT(127.641 -18.594)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10902,7 +10902,7 @@ ns1:td0d5b
             geo:asWKT "POINT(150.183 -23.248)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -10947,7 +10947,7 @@ ns1:td0d5c
             geo:asWKT "POINT(128.215 -16.461)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -10996,7 +10996,7 @@ ns1:td0d5d
             geo:asWKT "POINT(118.601 -20.31)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11038,7 +11038,7 @@ ns1:td0d5e
             geo:asWKT "POINT(146.116 -17.858)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11101,7 +11101,7 @@ ns1:td0d5f
             geo:asWKT "POINT(127.883 -17.332)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -11146,7 +11146,7 @@ ns1:td0d60
             geo:asWKT "POINT(146.098 -17.97)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11203,7 +11203,7 @@ ns1:td0d61
             geo:asWKT "POINT(127.891 -17.885)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/wa> ;
@@ -11268,7 +11268,7 @@ ns1:td0d62
             geo:asWKT "POINT(139.877 -20.288)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11328,7 +11328,7 @@ ns1:td0d63
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Imperrenth" ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11373,7 +11373,7 @@ ns1:td0d64
             geo:asWKT "POINT(139.612 -22.057)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11416,7 +11416,7 @@ ns1:td0d65
             geo:asWKT "POINT(133.781 -23.762)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Stockmen/Drover(s), Police, Vigilante/Volunteer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11460,7 +11460,7 @@ ns1:td0d66
             geo:asWKT "POINT(144.698 -15.29)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackerDescription "Government Official(s), Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11512,7 +11512,7 @@ ns1:td0d67
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Lartajarni, near Tartarr." ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11560,7 +11560,7 @@ ns1:td0d68
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "Bunda Bugal" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11600,7 +11600,7 @@ ns1:td0d69
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Yarralin" ;
-    ns1:attackTime "Midday" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/midday> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11644,7 +11644,7 @@ ns1:td0d6a
             geo:asWKT "POINT(139.496 -17.046)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11687,7 +11687,7 @@ ns1:td0d6b
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Tartarr" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police, Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11735,7 +11735,7 @@ ns1:td0d6c
             geo:asWKT "POINT(145.529 -18.93)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11776,7 +11776,7 @@ ns1:td0d6d
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Wirrilu" ;
-    ns1:attackTime "Afternoon" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/afternoon> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11818,7 +11818,7 @@ ns1:td0d6e
             geo:asWKT "POINT(143.339 -28.196)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11939,7 +11939,7 @@ ns1:td0d6f
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Itarlentye" ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -11990,7 +11990,7 @@ ns1:td0d70
             geo:asWKT "POINT(142.301 -25.908)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12032,7 +12032,7 @@ ns1:td0d71
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Birany Birany aka Gunyangara" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12084,7 +12084,7 @@ ns1:td0d72
             geo:asWKT "POINT(145.589 -17.273)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Field Police, Aboriginal Tracker(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12125,7 +12125,7 @@ ns1:td0d73
             geo:asWKT "POINT(152.67 -28.037)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12167,7 +12167,7 @@ ns1:td0d74
             geo:asWKT "POINT(146.259 -25.04)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12204,7 +12204,7 @@ ns1:td0d75
             geo:asWKT "POINT(152.361 -26.367)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12289,7 +12289,7 @@ ns1:td0d76
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Jurlakkula" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "1"^^xsd:int ;
@@ -12352,7 +12352,7 @@ ns1:td0d77
             geo:asWKT "POINT(140.241 -25.648)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12394,7 +12394,7 @@ ns1:td0d78
             geo:asWKT "POINT(148.605 -24.45)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12433,7 +12433,7 @@ ns1:td0d79
             geo:asWKT "POINT(142.688 -10.93)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal Assistant(s)" ;
     ns1:attackerNotes "The Aboriginal stockman was under magistrate Frank Jardine and acting on behalf of colonists." ;
     ns1:attackers "Colonists" ;
@@ -12476,7 +12476,7 @@ ns1:td0d7a
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Warluk" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "2"^^xsd:int ;
@@ -12527,7 +12527,7 @@ ns1:td0d7b
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Areyonga" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12574,7 +12574,7 @@ ns1:td0d7c
             geo:asWKT "POINT(139.504 -26.685)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s), Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12616,7 +12616,7 @@ ns1:td0d7d
             geo:asWKT "POINT(151.883 -30.067)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12659,7 +12659,7 @@ ns1:td0d7e
             geo:asWKT "POINT(139.313 -26.139)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12700,7 +12700,7 @@ ns1:td0d7f
             geo:asWKT "POINT(151.801 -30.599)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12741,7 +12741,7 @@ ns1:td0d80
             geo:asWKT "POINT(141.279 -34.049)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12781,7 +12781,7 @@ ns1:td0d81
             geo:asWKT "POINT(150.703 -32.909)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Foot Soldier(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12823,7 +12823,7 @@ ns1:td0d82
             geo:asWKT "POINT(150.646 -23.384)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Police, Aboriginal Guide(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12865,7 +12865,7 @@ ns1:td0d83
             geo:asWKT "POINT(138.069 -17.541)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12910,7 +12910,7 @@ ns1:td0d84
             geo:asWKT "POINT(145.602 -17.354)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Aboriginal Tracker(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12951,7 +12951,7 @@ ns1:td0d85
             geo:asWKT "POINT(139.955 -34.107)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -12989,7 +12989,7 @@ ns1:td0d86
             geo:asWKT "POINT(151.556 -24.425)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13031,7 +13031,7 @@ ns1:td0d87
             geo:asWKT "POINT(141.277 -34.046)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13111,7 +13111,7 @@ ns1:td0d89
             geo:asWKT "POINT(140.14 -36.942)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13194,7 +13194,7 @@ ns1:td0d8b
             geo:asWKT "POINT(138.553 -31.342)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13237,7 +13237,7 @@ ns1:td0d8c
             geo:asWKT "POINT(152.956 -30.47)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13279,7 +13279,7 @@ ns1:td0d8d
             geo:asWKT "POINT(135.696 -34.1)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13319,7 +13319,7 @@ ns1:td0d8e
             geo:asWKT "POINT(143.03 -22.563)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13369,7 +13369,7 @@ ns1:td0d8f
             geo:asWKT "POINT(139.226 -26.574)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s), Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13410,7 +13410,7 @@ ns1:td0d90
             geo:asWKT "POINT(146.899 -21.476)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13531,7 +13531,7 @@ ns1:td0d93
             geo:asWKT "POINT(135.866 -13.341)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Explorer(s)" ;
     ns1:attackerNames "Thomas 'Tom' Walker" ;
     ns1:attackerNotes "Thomas Walker, Gold prospector" ;
@@ -13576,7 +13576,7 @@ ns1:td0d94
             geo:asWKT "POINT(146.618 -22.047)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13618,7 +13618,7 @@ ns1:td0d95
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Jemelke" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s), Mounted Police" ;
     ns1:attackerNotes "Stationmaster James Laurence Oliver Stapleton & Linesman John Franks, both ‘killed by natives’ at the Barrow Creek Overland Telegraph Station. Attacked 22 Feb 1874. Franks died 22/2 and Stapleton on 23/2." ;
     ns1:attackers "Colonists" ;
@@ -13673,7 +13673,7 @@ ns1:td0d96
             geo:asWKT "POINT(139.76 -22.076)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13716,7 +13716,7 @@ ns1:td0d97
             geo:asWKT "POINT(131.951 -14.217)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13758,7 +13758,7 @@ ns1:td0d98
             geo:asWKT "POINT(140.345 -23.241)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13801,7 +13801,7 @@ ns1:td0d99
             geo:asWKT "POINT(140.034 -21.696)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13845,7 +13845,7 @@ ns1:td0d9a
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Nauiyu" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13889,7 +13889,7 @@ ns1:td0d9b
             geo:asWKT "POINT(139.906 -21.749)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -13933,7 +13933,7 @@ ns1:td0d9c
             geo:asWKT "POINT(135.883 -16.8)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Aboriginal Tracker(s), Pastoralist(s)" ;
     ns1:attackerNotes "Ted Lenehan, a stockman on McArthur River Station." ;
     ns1:attackers "Colonists" ;
@@ -14025,7 +14025,7 @@ ns1:td0d9e
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Minyerri" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14074,7 +14074,7 @@ ns1:td0d9f
             geo:asWKT "POINT(145.588 -22.902)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14116,7 +14116,7 @@ ns1:td0da0
             geo:asWKT "POINT(148.934 -20.349)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14158,7 +14158,7 @@ ns1:td0da1
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Yurrkuru and other places" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackerNotes "Dingo trapper, Fred Brooks, who was killed on 7 August, 1928." ;
     ns1:attackers "Colonists" ;
@@ -14215,7 +14215,7 @@ ns1:td0da2
             geo:asWKT "POINT(144.05 -16.466)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14257,7 +14257,7 @@ ns1:td0da3
             geo:asWKT "POINT(133.669 -21.741)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s), Stockmen/Drover(s), Police, Pastoralist(s)" ;
     ns1:attackerNotes "William John (Nugget) Morton, co-owner of Broadmeadows Station, reported that he was attacked by 15 Warlpiri on 28 August." ;
     ns1:attackers "Colonists" ;
@@ -14319,7 +14319,7 @@ ns1:td0da4
             geo:asWKT "POINT(139.614 -17.131)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14361,7 +14361,7 @@ ns1:td0da5
             geo:asWKT "POINT(144.977 -15.646)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14403,7 +14403,7 @@ ns1:td0da6
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Kargaru" ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Stockmen/Drover(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14447,7 +14447,7 @@ ns1:td0da7
             geo:asWKT "POINT(143.457 -19.713)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14490,7 +14490,7 @@ ns1:td0da8
             geo:asWKT "POINT(146.059 -17.52)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Sailor(s), Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14567,7 +14567,7 @@ ns1:td0da9
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Mirki" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14614,7 +14614,7 @@ ns1:td0daa
             geo:asWKT "POINT(145.46 -14.674)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14657,7 +14657,7 @@ ns1:td0dab
             geo:asWKT "POINT(135.534 -17.985)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14710,7 +14710,7 @@ ns1:td0dac
             geo:asWKT "POINT(145.646 -16.852)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14753,7 +14753,7 @@ ns1:td0dad
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Gangan" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14841,7 +14841,7 @@ ns1:td0daf
             geo:asWKT "POINT(147.831 -42.604)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Field Police, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14884,7 +14884,7 @@ ns1:td0db0
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Nudjabarra" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s), Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14938,7 +14938,7 @@ ns1:td0db1
             geo:asWKT "POINT(147.314 -42.812)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Convict(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -14991,7 +14991,7 @@ ns1:td0db2
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Anmatjere" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15035,7 +15035,7 @@ ns1:td0db3
             geo:asWKT "POINT(147.45 -42.278)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Foot Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15075,7 +15075,7 @@ ns1:td0db4
             geo:asWKT "POINT(129.748 -15.807)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackerNotes "Alexander MacDonald, employee of Auvergne Station." ;
     ns1:attackers "Colonists" ;
@@ -15121,7 +15121,7 @@ ns1:td0db5
             geo:asWKT "POINT(139.133 -24.777)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15166,7 +15166,7 @@ ns1:td0db6
             geo:asWKT "POINT(147.589 -42.735)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Foot Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15208,7 +15208,7 @@ ns1:td0db7
             geo:asWKT "POINT(135.554 -15.201)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s)" ;
     ns1:attackerNotes "NA" ;
     ns1:attackers "Colonists" ;
@@ -15251,7 +15251,7 @@ ns1:td0db8
             geo:asWKT "POINT(138.424 -25.448)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s), Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15296,7 +15296,7 @@ ns1:td0db9
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Yutpundji-Djindiwirritj" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackerNotes "Charles Henry Johnston and  Abram Daer" ;
     ns1:attackers "Colonists" ;
@@ -15346,7 +15346,7 @@ ns1:td0dba
             geo:asWKT "POINT(149.025 -21.065)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15390,7 +15390,7 @@ ns1:td0dbb
             geo:asWKT "POINT(147.715 -42.62)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Military, Settler(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15433,7 +15433,7 @@ ns1:td0dbc
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Pilinara (VRD) and Yarralin (Gordon Creek)" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15479,7 +15479,7 @@ ns1:td0dbd
             geo:asWKT "POINT(143.967 -20.078)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Explorer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15522,7 +15522,7 @@ ns1:td0dbe
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Mistake Creek" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackerNotes "NA" ;
     ns1:attackers "Colonists" ;
@@ -15565,7 +15565,7 @@ ns1:td0dbf
             geo:asWKT "POINT(146.172 -18.891)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15607,7 +15607,7 @@ ns1:td0dc0
             geo:asWKT "POINT(147.188 -42.339)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15649,7 +15649,7 @@ ns1:td0dc1
             geo:asWKT "POINT(130.956 -13.008)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackerNotes "NA" ;
     ns1:attackers "Colonists" ;
@@ -15699,7 +15699,7 @@ ns1:td0dc2
             geo:asWKT "POINT(145.936 -18.536)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15740,7 +15740,7 @@ ns1:td0dc3
             geo:asWKT "POINT(142.99 -13.117)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Stockmen/Drover(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15784,7 +15784,7 @@ ns1:td0dc4
             geo:asWKT "POINT(147.837 -42.12)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Field Police, Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15825,7 +15825,7 @@ ns1:td0dc5
             geo:asWKT "POINT(142.96 -13.159)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15869,7 +15869,7 @@ ns1:td0dc6
             geo:asWKT "POINT(146.943 -42.532)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15911,7 +15911,7 @@ ns1:td0dc7
             geo:asWKT "POINT(142.995 -13.238)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15954,7 +15954,7 @@ ns1:td0dc8
             geo:asWKT "POINT(147.118 -42.244)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Stockkeeper(s), Servant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -15995,7 +15995,7 @@ ns1:td0dc9
             geo:asWKT "POINT(142.814 -12.992)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16039,7 +16039,7 @@ ns1:td0dca
             geo:asWKT "POINT(147.21 -42.233)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16081,7 +16081,7 @@ ns1:td0dcb
             geo:asWKT "POINT(142.943 -12.91)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16125,7 +16125,7 @@ ns1:td0dcc
             geo:asWKT "POINT(147.792 -42.231)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Field Police, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16167,7 +16167,7 @@ ns1:td0dcd
             geo:asWKT "POINT(147.979 -42.243)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16210,7 +16210,7 @@ ns1:td0dce
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Punata" ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Government Official(s), Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16256,7 +16256,7 @@ ns1:td0dcf
             geo:asWKT "POINT(147.504 -42.037)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Stockkeeper(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16348,7 +16348,7 @@ ns1:td0dd1
             geo:asWKT "POINT(147.49 -41.979)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Field Police, Settler(s), Convict(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16432,7 +16432,7 @@ ns1:td0dd3
             geo:asWKT "POINT(149.45 -25.813)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16475,7 +16475,7 @@ ns1:td0dd4
             geo:asWKT "POINT(146.519 -41.622)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16516,7 +16516,7 @@ ns1:td0dd5
             geo:asWKT "POINT(149.264 -25.699)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16564,7 +16564,7 @@ ns1:td0dd6
             geo:asWKT "POINT(146.39 -41.62)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Stockmen/Drover(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16608,7 +16608,7 @@ ns1:td0dd7
             geo:asWKT "POINT(150.113 -28.323)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16651,7 +16651,7 @@ ns1:td0dd8
             geo:asWKT "POINT(147.781 -41.553)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Government Official(s), Settler(s), Shepherd(s), Convict(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16692,7 +16692,7 @@ ns1:td0dd9
             geo:asWKT "POINT(132.862 -12.241)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Afternoon" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/afternoon> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16734,7 +16734,7 @@ ns1:td0dda
             geo:asWKT "POINT(146.71 -41.595)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Stockmen/Drover(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16816,7 +16816,7 @@ ns1:td0ddc
             geo:asWKT "POINT(146.521 -41.593)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16857,7 +16857,7 @@ ns1:td0ddd
             geo:asWKT "POINT(135.636 -15.156)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overlander(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16944,7 +16944,7 @@ ns1:td0ddf
             geo:asWKT "POINT(146.481 -41.551)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Foot Soldier(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -16988,7 +16988,7 @@ ns1:td0de0
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Yulbara" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Sailor(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17030,7 +17030,7 @@ ns1:td0de1
             geo:asWKT "POINT(146.553 -41.55)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17071,7 +17071,7 @@ ns1:td0de2
             geo:asWKT "POINT(143.461 -38.806)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Government Official(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17113,7 +17113,7 @@ ns1:td0de3
             geo:asWKT "POINT(131.266 -12.148)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Military" ;
     ns1:attackerNames "Alaric Ward" ;
     ns1:attackers "Colonists" ;
@@ -17157,7 +17157,7 @@ ns1:td0de4
             geo:asWKT "POINT(129.297 -16.618)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17244,7 +17244,7 @@ ns1:td0de6
             geo:asWKT "POINT(146.686 -41.488)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17286,7 +17286,7 @@ ns1:td0de7
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Judbarra" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17371,7 +17371,7 @@ ns1:td0de9
             geo:asWKT "POINT(130.284 -15.352)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17415,7 +17415,7 @@ ns1:td0dea
             geo:asWKT "POINT(147.296 -41.428)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17457,7 +17457,7 @@ ns1:td0deb
             geo:asWKT "POINT(131.58 -15.562)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17519,7 +17519,7 @@ ns1:td0dec
             geo:asWKT "POINT(150.898 -23.072)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Native Police, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17561,7 +17561,7 @@ ns1:td0ded
             geo:asWKT "POINT(146.964 -41.325)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17602,7 +17602,7 @@ ns1:td0dee
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Murwangi" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Manager(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17649,7 +17649,7 @@ ns1:td0def
             geo:asWKT "POINT(153.234 -29.981)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Border Police, Government Official(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17691,7 +17691,7 @@ ns1:td0df0
             geo:asWKT "POINT(144.688 -40.709)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s), Sailor(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17731,7 +17731,7 @@ ns1:td0df1
             geo:asWKT "POINT(133.368 -23.998)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17828,7 +17828,7 @@ ns1:td0df3
             geo:asWKT "POINT(144.688 -40.697)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Shepherd(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -17870,7 +17870,7 @@ ns1:td0df4
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Litwelepenty" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Pastoralist(s)" ;
     ns1:attackerNotes "Warriors killed attacking the newly established Frew River Station homestead" ;
     ns1:attackers "Colonists" ;
@@ -17970,7 +17970,7 @@ ns1:td0df6
             geo:asWKT "POINT(139.642 -17.8729)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18052,7 +18052,7 @@ ns1:td0df8
             geo:asWKT "POINT(141.095 -17.702)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18098,7 +18098,7 @@ ns1:td0df9
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Perrmadjin" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Servant(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18139,7 +18139,7 @@ ns1:td0dfa
             geo:asWKT "POINT(147.672 -42.384)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Settler(s), Stockkeeper(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18183,7 +18183,7 @@ ns1:td0dfb
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Lurdurdminyi" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18227,7 +18227,7 @@ ns1:td0dfc
             geo:asWKT "POINT(147.455 -42.765)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18268,7 +18268,7 @@ ns1:td0dfd
             geo:asWKT "POINT(146.708 -42.459)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Field Police, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18310,7 +18310,7 @@ ns1:td0dfe
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Yalwarra Lagoon" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18355,7 +18355,7 @@ ns1:td0dff
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Udepata" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18397,7 +18397,7 @@ ns1:td0e00
             geo:asWKT "POINT(146.886 -42.316)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Field Police, Settler(s), Stockkeeper(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18438,7 +18438,7 @@ ns1:td0e01
             geo:asWKT "POINT(134.571 -14.656)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18483,7 +18483,7 @@ ns1:td0e02
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Jemelke" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Government Official(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18529,7 +18529,7 @@ ns1:td0e03
             geo:asWKT "POINT(146.836 -42.322)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/6> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Military" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18570,7 +18570,7 @@ ns1:td0e04
             geo:asWKT "POINT(149.024 -21.067)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Native Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18612,7 +18612,7 @@ ns1:td0e05
             geo:asWKT "POINT(141.662 -38.275)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Whaler/Sealer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18680,7 +18680,7 @@ ns1:td0e06
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Gunduburun or Goondburoon" ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Mounted Police, Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18728,7 +18728,7 @@ ns1:td0e07
             geo:asWKT "POINT(133.27 -14.954)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Mounted Police" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18771,7 +18771,7 @@ ns1:td0e08
             geo:asWKT "POINT(144.634 -37.769)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal, Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18815,7 +18815,7 @@ ns1:td0e09
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
     ns1:aboriginalPlaceName "Jowar" ;
-    ns1:attackTime "Morning" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/morning> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/sa> ;
@@ -18855,7 +18855,7 @@ ns1:td0e0a
             geo:asWKT "POINT(145.154 -36.734)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Settler(s), Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18896,7 +18896,7 @@ ns1:td0e0b
             geo:asWKT "POINT(131.587 -15.463)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18945,7 +18945,7 @@ ns1:td0e0c
             geo:asWKT "POINT(144.688 -36.312)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Mounted Police, Settler(s), Stockmen/Drover(s), Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -18987,7 +18987,7 @@ ns1:td0e0d
             geo:asWKT "POINT(144.446 -37.149)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Stockmen/Drover(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19028,7 +19028,7 @@ ns1:td0e0e
             geo:asWKT "POINT(143.546 -37.282)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Overseer(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19069,7 +19069,7 @@ ns1:td0e0f
             geo:asWKT "POINT(141.582 -37.621)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19204,7 +19204,7 @@ ns1:td0e11
             geo:asWKT "POINT(149.581 -33.183)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19248,7 +19248,7 @@ ns1:td0e12
             geo:asWKT "POINT(149.407 -25.757)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Dawn" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/dawn> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19289,7 +19289,7 @@ ns1:td0e13
             geo:asWKT "POINT(150.989 -23.829)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19331,7 +19331,7 @@ ns1:td0e14
             geo:asWKT "POINT(148.749 -31.737)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/1> ;
-    ns1:attackTime "Evening" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/evening> ;
     ns1:attackerDescription "Warrior(s)" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19370,7 +19370,7 @@ ns1:td0e15
             geo:asWKT "POINT(142.164 -10.085)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Torres Strait Islander(s)" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19408,7 +19408,7 @@ ns1:td0e16
             geo:asWKT "POINT(147.832 -23.841)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19451,7 +19451,7 @@ ns1:td0e17
             geo:asWKT "POINT(146.097 -17.924)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19494,7 +19494,7 @@ ns1:td0e18
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
     ns1:aboriginalPlaceName "Keriri Island" ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "1"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
@@ -19535,7 +19535,7 @@ ns1:td0e19
             geo:asWKT "POINT(142.167 -10.625)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Torres Strait Islander(s)" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19574,7 +19574,7 @@ ns1:td0e1a
             geo:asWKT "POINT(139.306 -35.782)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/4> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19618,7 +19618,7 @@ ns1:td0e1b
             geo:asWKT "POINT(134.587 -14.818)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/7> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Aboriginal" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "0"^^xsd:int ;
@@ -19662,7 +19662,7 @@ ns1:td0e1c
             geo:asWKT "POINT(145.976 -36.549)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/2> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackerDescription "Warrior(s)" ;
     ns1:attackers "Aboriginal or Torres Strait Islander People" ;
     ns1:attackersDead "1"^^xsd:int ;
@@ -19911,7 +19911,7 @@ ns1:td6289
             geo:asWKT "POINT(143.101 -28.484)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/3> ;
-    ns1:attackTime "Day" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/day> ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
     ns1:colony <https://data.idnau.org/pid/vocab/cfm/jurisdictions/qld> ;
@@ -20069,7 +20069,7 @@ ns1:td628c
             geo:asWKT "POINT(116.638 -31.895)"^^geo:wktLiteral ;
         ] ;
     geo:sfWithin <https://linked.data.gov.au/dataset/asgsed3/STE/5> ;
-    ns1:attackTime "Night" ;
+    ns1:attackTime <https://data.idnau.org/pid/vocab/time-of-day/night> ;
     ns1:attackerDescription "Settler(s), Soldier(s)" ;
     ns1:attackers "Colonists" ;
     ns1:attackersDead "0"^^xsd:int ;
