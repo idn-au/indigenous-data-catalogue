@@ -15,14 +15,15 @@ d:
         ] ;
     rdfs:member
         <https://linked.data.gov.au/dataset/asgsed3/SA2> ,
-        <https://linked.data.gov.au/dataset/asgsed3/SA3> ;
+        <https://linked.data.gov.au/dataset/asgsed3/SA3> ,
+        <https://linked.data.gov.au/dataset/asgsed3/STE> ;
     skos:editorialNote "2026-11: Aligned dataset names of ASGS datasets"@en ;
     schema:additionalType <https://data.idnau.org/pid/vocab/cat-obj-types/SpatialDataset> ;
     schema:citation "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026"^^xsd:anyURI ;
     schema:codeRepository "https://github.com/dcceew-bdr/asgs-etl"^^xsd:anyURI ;
     schema:creator <https://linked.data.gov.au/org/abs> ;
     schema:dateCreated "2021-07-20"^^xsd:date ;
-    schema:dateModified "2026-11-28"^^xsd:date ;
+    schema:dateModified "2026-11-29"^^xsd:date ;
     schema:description "Australian Statistical Geography Standard (ASGS) Edition 3, represented with reduced-resolution geometries for BDR reference-data discovery and display." ;
     schema:keywords
         <https://data.idnau.org/pid/vocab/idn-th/place> ,
@@ -53,4 +54,12 @@ d:
         ] ;
     schema:description "Statistical Areas Level 3 in ASGS Edition 3." ;
     schema:name "Statistical Areas Level 3" ;
+.
+
+<https://linked.data.gov.au/dataset/asgsed3/STE>
+    a geo:FeatureCollection ;
+    void:inDataset d: ;
+    schema:citation "https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/main-structure-and-greater-capital-city-statistical-areas/australia-and-stateterritory"^^xsd:anyURI ;
+    schema:description "State and Territory identifiers from ASGS Edition 3. This catalogue collection provides reference records without boundary geometries." ;
+    schema:name "States and Territories" ;
 .
