@@ -96,6 +96,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://data.idnau.org/pid/vocab/persons-indigenous-status> ,
         <https://data.idnau.org/pid/vocab/policy-roles> ,
         <https://data.idnau.org/pid/vocab/policy-types> ,
+        <https://data.idnau.org/pid/vocab/time-of-day> ,
         <https://data.idnau.org/pid/vocab/tk-labels> ,
         <https://data.idnau.org/pid/vocab/urbanity> ,
         <https://doi.org/10.1002/ajs4.200> ,
@@ -114,7 +115,6 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
         <https://linked.data.gov.au/def/data-access-rights> ,
         <https://linked.data.gov.au/def/data-roles> ,
         <https://linked.data.gov.au/def/odrl-action> ,
-        <https://linked.data.gov.au/def/time-of-day> ,
         <https://www.youtube.com/watch?v=tEdweyPh-N8> ;
     schema:name "Indigenous Data Catalogue" ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
