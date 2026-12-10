@@ -15,7 +15,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0001-5640-3202>
     a schema:Person ;
-    schema:email "les@kurrawong.ai"^^xsd:anyURI ;
+    schema:email "les@kurrawong.ai" ;
     schema:name "Les Kneebone" ;
 .
 
@@ -1594,7 +1594,7 @@ cs:
     schema:codeRepository "https://github.com/idn-au/indigenous-data-catalogue"^^xsd:anyURI ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2026-06-24"^^xsd:date ;
-    schema:dateModified "2026-11-29"^^xsd:date ;
+    schema:dateModified "2026-12-10"^^xsd:date ;
     schema:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;

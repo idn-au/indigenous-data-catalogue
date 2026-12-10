@@ -13,7 +13,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:additionalType schema:ScholarlyArticle ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2024"^^xsd:gYear ;
-    schema:dateModified "2026-11-10"^^xsd:date ;
+    schema:dateModified "2026-12-10"^^xsd:date ;
     schema:description "Biosecurity research focuses on invasive species. The dissemination of biosecurity research is hampered by three major issues. First, biosecurity research is not always published and can be difficult to access. Second, biosecurity participants ask questions in different ways..." ;
     schema:keywords
         <https://linked.data.gov.au/def/policy/fefc1657-d98d-4f81-bc7f-3150cd3f6652> ,
@@ -47,7 +47,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             schema:roleName aarr:memberOf ;
         ] ;
     schema:description "Vocabulary Specialist at KurrawongAI" ;
-    schema:email "les@kurrawong.ai"^^xsd:anyURI ;
+    schema:email "les@kurrawong.ai" ;
     schema:identifier "https://orcid.org/0000-0001-5640-3202"^^id:orcid ;
     schema:name "Les Kneebone" ;
 .

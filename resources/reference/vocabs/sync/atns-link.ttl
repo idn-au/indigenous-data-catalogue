@@ -52,7 +52,7 @@ atns-link:59eb95a0-0ea8-589a-9128-470d74fb78f3
 
 <https://orcid.org/0000-0001-5640-3202>
     a schema:Person ;
-    schema:email "mailto:les@kurrawong.ai"^^xsd:anyURI ;
+    schema:email "les@kurrawong.ai" ;
     schema:name "Les Kneebone" ;
 .
 
@@ -75,7 +75,7 @@ cs:
     skos:prefLabel "ATNS Link Types"@en ;
     schema:creator <https://orcid.org/0000-0001-5640-3202> ;
     schema:dateCreated "2026-06-24"^^xsd:date ;
-    schema:dateModified "2026-08-14"^^xsd:date ;
+    schema:dateModified "2026-12-10"^^xsd:date ;
     schema:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
     schema:publisher <https://idn.org.au> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
