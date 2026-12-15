@@ -32702,7 +32702,7 @@ The rentals from the licences were held by the Crown Forestry Rental Trust pendi
 The Collective’s share of the accumulated rentals will be $223 million. They do not form part of the redress package.
 
 The Collective has agreed to allocate its share of the accumulated rentals between member iwi as agreed between themselves."""@en ;
-    schema:url "http://www.nz01.2day.terabyte.co.nz/ots/DocumentLibrary%5CCNIForestDeedofSettlement.pdf"^^xsd:anyURI .
+    schema:url "https://www.whakatau.govt.nz/assets/Treaty-Settlements/FIND_Treaty_Settlements/Central-North-Island-Forests/DOS_documents/Central-North-Island-Forests-Deed-of-Settlement-25-Jun-2008.pdf"^^xsd:anyURI .
 
 idn-resource:24e6bdb4-39f2-5b5c-b7d8-54d7cc8e7f9b a atns:Entity,
         schema:Organization ;
@@ -69873,7 +69873,7 @@ Roles and Responsibilities
 The Commonwealth will be responsible for monitoring and assessing achievement against milestones in the delivery of the Torres Strait Islander Health Protection Strategy. Saibai Island Health Clinic will ensure that outputs are delivered within the agreed timeframe; and provide consequential funding to ensure implementation of the Agreement.  
 
 The role and responsibility of Queensland includes all aspects of delivery on the project outputs, reporting on the delivery of outputs, milestones, reporting and payments."""@en ;
-    schema:url "http://www.federalfinancialrelations.gov.au/content/npa/health/_archive/saibai/project-agreement.pdf"^^xsd:anyURI .
+    schema:url "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2021-01/saibai_island_health_clinic_pa.pdf"^^xsd:anyURI .
 
 idn-resource:4f1dd1a3-b060-5457-9488-94e272666d82 a atns:Entity,
         schema:CreativeWork ;
@@ -92185,7 +92185,7 @@ The Commonwealth will monitor and assess milestones regarding the delivery of se
 The Northern Territory’s responsibilities will include on-forwarding the Commonwealths funding contribution coordinating with the Commonwealth and the WDNWPT Aboriginal Corporation, the execution of the Agreement.  
 
 The Western Desert Nganampa Walytja Palyantjaku Tijutaku Aboriginal Corporation responsibilities include ensuring completion of the Project in a timely and professional manner in accordance ensuring all conditions including the provision of reports, are met and provided to the Commonwealth through the Northern Territory in a timely manner."""@en ;
-    schema:url "http://www.federalfinancialrelations.gov.au/content/npa/health/_archive/renal_services_indigenous/renal_services_IP.pdf"^^xsd:anyURI .
+    schema:url "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2021-01/delivery_renal_services_aboriginal_torres_people_central_region_of_the_nt_pa.pdf"^^xsd:anyURI .
 
 idn-resource:690765d9-c7e4-5cf7-8919-f835d2bd9db9 a atns:Entity,
         schema:Organization ;
@@ -118896,7 +118896,7 @@ The objectives and outcomes of the Agreement will be achieved by outputs set out
 Performance benchmarks and indicators
 
 The performance benchmarks and indicators for the objectives of the Agreement differ from location to location, and are developed as part of the process of developing Local Implementation Plans (Clause 23)."""@en ;
-    schema:url "http://www.curtin.edu.au/research/jcipp/local/docs/National_Partnership_Agreement_on_Remote_Service_Delivery.pdf"^^xsd:anyURI .
+    schema:url "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2021-01/remote_service_delivery_np.pdf"^^xsd:anyURI .
 
 idn-resource:876f3b70-ef3f-5834-a00e-d6a94b6328fa a atns:Entity,
         schema:Organization ;
@@ -142236,7 +142236,7 @@ Review
 A review process is provided for in part 9 of the Deed.
 
 Under this part the Maniapoto and the Crown agree to arrange for their representative to meet (the first meeting being no later than the 3rd anniversary of the deed) to discuss and review the measures taken under the Deed and the Maniapoto legislation, the effectiveness of those measures in meeting the overarching purpose of this Deed and enabling Maniapoto decision making and to consider further action under the Deed."""@en ;
-    schema:url "http://www.nz01.2day.terabyte.co.nz/ots/DocumentLibrary%5CManiapotoCo-Governancedeed.pdf"^^xsd:anyURI .
+    schema:url "https://whakatau.govt.nz/assets/Treaty-Settlements/FIND_Treaty_Settlements/Co-management-of-Waikato-and-Waipa-rivers/Ngati-Maniapoto/Documents/Ngati-Maniapoto-Deed-in-relation-to-Co-governance.pdf"^^xsd:anyURI .
 
 idn-resource:a32f18c2-f25f-5569-b1c0-6b0e241aed66 a atns:Entity ;
     atns:category atns-cat:2d179b15-6fdb-5df4-ada6-b9214e6ed5e4 ;
@@ -157988,7 +157988,7 @@ idn-resource:b696b1e3-f3d9-5187-8da6-c1cc7a883839 a atns:Entity,
     schema:mainEntityOfPage <https://database.atns.net.au/agreement.asp?EntityID=2084> ;
     schema:name "Nisga'a Nation Fiscal Financing Agreement"@en ;
     schema:startDate "2000-01-01"^^xsd:date ;
-    schema:url "http://publications.gc.ca/Collection/R72-289-2000-4E.pdf"^^xsd:anyURI .
+    schema:url "https://publications.gc.ca/Collection/R72-289-2000-4E.pdf"^^xsd:anyURI .
 
 idn-resource:b6a250ca-6df6-5d4b-8a5f-25483a09519f a atns:Entity ;
     dcterms:references idn-resource:dde9e889-26df-54a7-bd07-57022b8a44ae ;
