@@ -46,13 +46,15 @@ This archival dataset is stored on hard disk drives collected by University of M
         <https://vocabularyserver.com/apais/xml.php?skosTema=8> ,
         "Keeping Place" ;
     schema:name
-        "Yirrkala LPC Archive" ,
+        "Yirrkala LPC Archive" ;
+    schema:alternateName
         "Yirrkala LPC Dataset" ;
     schema:temporalCoverage
         [
             schema:coverageStartTime "1968"^^xsd:gYear ;
         ] ;
     schema:usageInfo <https://linked.data.gov.au/def/data-access-rights/restricted> ;
+    schema:conditionsOfAccess "For use by the Yirrkala School Language Production Centre" ;
     rico:hasDirectPart
         <https://data.idnau.org/pid/resource/yirrkala-lpc-archive/compactor-10> ,
         <https://data.idnau.org/pid/resource/yirrkala-lpc-archive/compactor-2> ,
