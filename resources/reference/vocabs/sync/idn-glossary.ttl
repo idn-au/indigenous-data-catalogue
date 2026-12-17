@@ -713,9 +713,9 @@ dataroles:subjectAgent
     skos:inScheme cs: ;
     skos:prefLabel "Indigenous Data Network"@en ;
     skos:topConceptOf cs: ;
-    schema:citation "https://www.idnau.org"^^xsd:anyURI ;
+    schema:citation "https://idnau.org"^^xsd:anyURI ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://www.idnau.org"^^xsd:anyURI ;
+    schema:url "https://idnau.org"^^xsd:anyURI ;
 .
 
 :6ac34814-bd33-44ce-a1e9-5c71e88f8d06
@@ -824,7 +824,7 @@ cs:
     schema:additionalType schema:DefinedTermSet ;
     schema:creator <https://linked.data.gov.au/org/idn> ;
     schema:dateCreated "2024-11-25"^^xsd:date ;
-    schema:dateModified "2026-11-10"^^xsd:date ;
+    schema:dateModified "2026-12-18"^^xsd:date ;
     schema:keywords "Reference" ;
     schema:publisher <https://linked.data.gov.au/org/idn> ;
     schema:status <https://linked.data.gov.au/def/reg-statuses/experimental> ;
