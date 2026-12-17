@@ -2806,13 +2806,16 @@ We use knowledge graphs for data storage, as a transfer format, when serialised,
     schema:name "is alias for" ;
 .
 
+<https://orcid.org/0000-0003-4983-1393>
+    schema:name "James Rose" ;
+.
+
 <https://orcid.org/0000-0002-0346-2820>
     schema:name "Kristen Smith" ;
 .
 
 <https://orcid.org/0000-0002-1398-7524>
     a schema:Person ;
-    schema:email ""^^xsd:anyURI ;
     schema:name "Marcia Langton" ;
 .
 
@@ -2830,6 +2833,11 @@ We use knowledge graphs for data storage, as a transfer format, when serialised,
     a schema:Person ;
     schema:email "leonard.smith@anu.edu.au"^^xsd:anyURI ;
     schema:name "Len Smith" ;
+.
+
+<https://pkp.sfu.ca>
+    a schema:Organization ;
+    schema:name "Public Knowledge Project" ;
 .
 
 <https://prez.dev/Manifest>
