@@ -9,18 +9,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     prov:qualifiedAttribution 
         [
             a prov:Attribution ;
-            schema:agent <https://data.idnau.org/pid/person/6cf32191-8d20-4a43-99ba-1a7727615ad9> ;
-            schema:roleName <https://linked.data.gov.au/def/data-roles/pointOfContact> ;
-        ] ,
-        [
-            a prov:Attribution ;
             schema:agent <https://linked.data.gov.au/org/abs> ;
             schema:roleName
                 <https://def.isotc211.org/codeset/RoleCode/author> ,
                 <https://def.isotc211.org/codeset/RoleCode/originator> ,
                 <https://def.isotc211.org/codeset/RoleCode/owner> ,
                 <https://def.isotc211.org/codeset/RoleCode/pointOfContact> ,
-                <https://def.isotc211.org/codeset/RoleCode/publisher> ;
+                <https://def.isotc211.org/codeset/RoleCode/publisher> ,
+                <https://linked.data.gov.au/def/data-roles/pointOfContact> ;
         ] ;
     schema:additionalType schema:Dataset ;
     schema:copyrightNotice """ABS Copyright
@@ -30,7 +26,7 @@ Apart from any use as permitted under the Copyright Act 1968, and those explicit
 """ ;
     schema:dateCreated "2001"^^xsd:gYear ;
     schema:dateIssued "2026"^^xsd:gYear ;
-    schema:dateModified "2026-08-21"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:description """The Business Longitudinal Analysis Data Environment (BLADE) is an economic data tool combining tax, trade and intellectual property data with information from ABS surveys to provide a better understanding of the Australian economy and businesses performance over time.
 Authorised researchers use BLADE to understand how businesses fare over time and the factors that drive performance, innovation, job creation, competitiveness, and productivity, and provide new insights into the development and evaluation of government policies, programs and services.
 The current BLADE asset contains data on all active businesses from 2001-02 to current, sourced from:
@@ -109,13 +105,6 @@ Additional requestable BLADE data include:
             schema:coverageStartTime "2001"^^xsd:gYear ;
         ] ;
     schema:usageInfo <https://linked.data.gov.au/def/data-access-rights/restricted> ;
-.
-
-<https://data.idnau.org/pid/person/6cf32191-8d20-4a43-99ba-1a7727615ad9>
-    a schema:Person ;
-    schema:email "client.services@abs.gov.au"^^xsd:anyURI ;
-    schema:name "Australian Bureau of Statistics" ;
-    schema:telephone "1300 135 070" ;
 .
 
 <https://linked.data.gov.au/org/abs>
