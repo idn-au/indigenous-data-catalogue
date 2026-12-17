@@ -45,7 +45,7 @@ to LongitudinalStudies@dss.gov.au and ada@anu.edu.au. """ ;
     prov:qualifiedAttribution 
         [
             a prov:Attribution ;
-            schema:agent <https://data.idnau.org/pid/organization/61dc125d-7311-4bae-add2-428a68fbfa8f> ;
+            schema:agent <https://linked.data.gov.au/org/dhs> ;
             schema:roleName
                 <https://def.isotc211.org/codeset/RoleCode/author> ,
                 <https://def.isotc211.org/codeset/RoleCode/custodian> ,
@@ -59,14 +59,14 @@ to LongitudinalStudies@dss.gov.au and ada@anu.edu.au. """ ;
         ] ,
         [
             a prov:Attribution ;
-            schema:agent <https://data.idnau.org/pid/person/6cf32191-8d20-4a43-99ba-1a7727615ad9> ;
+            schema:agent <<https://linked.data.gov.au/org/lss> ;
             schema:roleName <https://linked.data.gov.au/def/data-roles/pointOfContact> ;
         ] ;
     schema:additionalType schema:Dataset ;
     schema:copyrightNotice "The Commonwealth of Australia as represented by the Department of Social Services (the department) owns copyright" ;
     schema:dateCreated "2008"^^xsd:gYear ;
     schema:dateIssued "2024-12"^^xsd:monthYear ;
-    schema:dateModified "2026-08-21"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
     schema:description """Footprints in Time: The Longitudinal Study of Indigenous Children (LSIC) follows the development of up to 1,759 Aboriginal and Torres Strait Islander children and their families across urban, regional and remote Australia. It is funded and managed by the Australian Government Department of Social Services (DSS).
 The study provides a data resource that can be drawn on by government, researchers, service providers, parents and communities. It is one of the largest longitudinal studies of Indigenous people worldwide.
 LSIC aims to improve understanding of the lives of Aboriginal and Torres Strait Islander children, their families and communities to inform better policy and program development.
@@ -131,7 +131,7 @@ The Department of Social Services are currently reviewing our arrangements for i
     schema:usageInfo <https://linked.data.gov.au/def/data-access-rights/metadata-only> ;
 .
 
-<https://data.idnau.org/pid/organization/61dc125d-7311-4bae-add2-428a68fbfa8f>
+<https://linked.data.gov.au/org/dhs>
     a schema:Organization ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:description "The Department of Social Services seeks to improve the lifetime well-being of people and families in Australia through the creation and promotion of longitudinal evidence. The evidence informs policies and practices. The Department produces and manages quality longitudinal resources, encourages the use of those data assets, fosters collaboration between longitudinal survey developers, researchers and policy makers and facilitates broader use of longitudinal data. " ;
@@ -140,7 +140,11 @@ The Department of Social Services are currently reviewing our arrangements for i
     schema:url "https://www.dss.gov.au/"^^xsd:anyURI ;
 .
 
-<https://data.idnau.org/pid/person/6cf32191-8d20-4a43-99ba-1a7727615ad9>
-    a schema:Person ;
-    schema:name "LongitudinalStudiesDataAccess@dss.gov.au. " ;
+<https://linked.data.gov.au/org/lss>
+    a schema:Organization ;
+    schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
+    schema:name "Longitudinal Studies Section" ;
+    schema:url "https://www.dss.gov.au/long-term-research"^^xsd:anyURI ;
+    schema:email "LongitudinalStudiesDataAccess@dss.gov.au"^^xsd:anyURI ;
+    schema:memberOf <https://linked.data.gov.au/org/dhs> ;
 .
