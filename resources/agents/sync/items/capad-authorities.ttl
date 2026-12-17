@@ -4,18 +4,21 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/capad-AAD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/05e89k615"^^id:ror ;
     schema:name "Australian Antarctic Division" ;
 .
 
 <https://linked.data.gov.au/org/capad-ACT_EPSDD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Environment, Planning and Sustainable Development Directorate" ;
     schema:url "https://www.act.gov.au/directorates-and-agencies/epsdd"^^xsd:anyURI ;
 .
 
 <https://linked.data.gov.au/org/capad-AWC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/05e89k615"^^id:ror ;
     schema:name "Australian Wildlife Conservancy" ;
     schema:url "http://www.australianwildlife.org/"^^xsd:anyURI ;
@@ -23,31 +26,37 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/capad-AWC_BA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Australian Wildlife Conservancy and Birdlife Australia" ;
 .
 
 <https://linked.data.gov.au/org/capad-AWC_DAM>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Australian Wildlife Conservancy and Dambimangari People" ;
 .
 
 <https://linked.data.gov.au/org/capad-AWC_DD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Australian Wildlife Conservancy and Department of Defence" ;
 .
 
 <https://linked.data.gov.au/org/capad-AWC_TLLFW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Australian Wildlife Conservancy and Tony and Lisette Lewis Foundation WildlifeLink" ;
 .
 
 <https://linked.data.gov.au/org/capad-AWC_YC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Australian Wildlife Conservancy and Yulmbu Community" ;
 .
 
 <https://linked.data.gov.au/org/capad-BHA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/02bpt5c58"^^id:ror ;
     schema:name "Bush Heritage Australia" ;
     schema:url "https://www.bushheritage.org.au"^^xsd:anyURI ;
@@ -55,21 +64,25 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/capad-BHA_NTWA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Bush Heritage Australia and National Trust of Western Australia" ;
 .
 
 <https://linked.data.gov.au/org/capad-BRC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Burnie Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-CCC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Clarence City Council – Tasmania" ;
 .
 
 <https://linked.data.gov.au/org/capad-DAWE>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "DCCEEW" ;
     schema:identifier "https://ror.org/01db6n192"^^id:ror ;
     schema:name "Australian Government, Department of Climate Change, Energy, the Environment and Water" ;
@@ -77,31 +90,37 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/capad-DCC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Devonport City Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-DRC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Dorset Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-EAC_QLD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Ewamian Aboriginal Corporation" ;
 .
 
 <https://linked.data.gov.au/org/capad-EL_NSW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Enduring Landscapes Inc" ;
 .
 
 <https://linked.data.gov.au/org/capad-FC_NSW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Forestry Corporation of NSW" ;
 .
 
 <https://linked.data.gov.au/org/capad-FUA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/05qbzwv83"^^id:ror ;
     schema:name "Federation University Australia" ;
     schema:url "https://www.federation.edu.au"^^xsd:anyURI ;
@@ -109,182 +128,218 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/capad-GCC_NSW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Gosford City Council – New South Wales" ;
 .
 
 <https://linked.data.gov.au/org/capad-GCC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Glenorchy City Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-HCR_CMA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Hunter Central Rivers Catchment Management Authority" ;
 .
 
 <https://linked.data.gov.au/org/capad-ILC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Indigenous Land Corporation" ;
 .
 
 <https://linked.data.gov.au/org/capad-IMG>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Indigenous Management Group" ;
 .
 
 <https://linked.data.gov.au/org/capad-KNC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Kingborough Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-KRGC_NSW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Ku-ring-gai Council – New South Wales" ;
 .
 
 <https://linked.data.gov.au/org/capad-LCC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Launceston City Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-LILC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Local Indigenous Land Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-MINCA_QLD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Magnetic Island Nature Care Association" ;
 .
 
 <https://linked.data.gov.au/org/capad-NF_SA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Nature Foundation South Australia Inc" ;
 .
 
 <https://linked.data.gov.au/org/capad-NMC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Northern Midlands Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-NSC_QLD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Noosa Shire Council - Queensland" ;
 .
 
 <https://linked.data.gov.au/org/capad-NSW_OEH>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "NSW Office of Environment and Heritage" ;
 .
 
 <https://linked.data.gov.au/org/capad-NTWA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "National Trust of Western Australia" ;
 .
 
 <https://linked.data.gov.au/org/capad-NT_PWCNT>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Parks and Wildlife Commission of the NT" ;
 .
 
 <https://linked.data.gov.au/org/capad-QLD_DES>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Queensland Department of Environment and Science" ;
 .
 
 <https://linked.data.gov.au/org/capad-SA_DEW>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "South Australian Department of Environment and Water" ;
 .
 
 <https://linked.data.gov.au/org/capad-SA_FRST>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Forestry South Australia" ;
 .
 
 <https://linked.data.gov.au/org/capad-SET>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "South Endeavour Trust" ;
 .
 
 <https://linked.data.gov.au/org/capad-SHFT>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Sydney Harbour Federation Trust" ;
 .
 
 <https://linked.data.gov.au/org/capad-SMC_TAS>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Southern Midlands Council" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_DPIPWE>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Tasmanian Department of Primary Industries, Parks, Water and Environment" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_HYDRO>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Hydro Tasmania" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_PAHSMA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Port Arthur Historic Site Management Authority" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_PRIV>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Private (miscellaneous) – Tasmania" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_VAR>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Various managing authorities" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_WATER>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "TasWater" ;
 .
 
 <https://linked.data.gov.au/org/capad-TAS_WPMT>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Wellington Park Management Trust" ;
 .
 
 <https://linked.data.gov.au/org/capad-TFN_QLD>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Queensland Trust for Nature" ;
 .
 
 <https://linked.data.gov.au/org/capad-TFN_VIC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Trust for Nature Victoria" ;
 .
 
 <https://linked.data.gov.au/org/capad-TLC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Tasmanian Land Conservancy Inc" ;
 .
 
 <https://linked.data.gov.au/org/capad-TSRA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Torres Strait Regional Authority" ;
 .
 
 <https://linked.data.gov.au/org/capad-VIC_DELWP>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Victorian Department of Environment, Land, Water and Planning" ;
 .
 
 <https://linked.data.gov.au/org/capad-WAC>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Winangakirri Aboriginal Corporation" ;
     schema:url "https://www.winangakirri.org.au"^^xsd:anyURI ;
 .
 
 <https://linked.data.gov.au/org/capad-WA_DBCA>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Western Australian Department of Biodiversity, Conservation and Attractions" ;
     schema:url "https://www.dbca.wa.gov.au"^^xsd:anyURI ;
 .

@@ -9,6 +9,7 @@ kgm validate manifest.ttl
 kgm sync -u $FUSEKI_USERNAME -p $FUSEKI_PASSWORD manifest.ttl $FUSEKI_URL True False True False
 
 uv run python scripts/sync_labels.py
+uv run python scripts/agent_part.py
 uv run python scripts/sync_agents.py
 uv run python scripts/clear_spatial.py
 

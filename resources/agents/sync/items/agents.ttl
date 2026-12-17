@@ -10,6 +10,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <http://linked.data.gov.au/org/nla>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -22,6 +23,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/abs-coatsis>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/abs-coatsis> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/run-by-indigenous-persons> ;
     dcat:qualifiedRelation
@@ -37,6 +39,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/agilwg>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/organization/agilwg> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
@@ -51,6 +54,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/atns>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/atns> ;
     schema:description "ATNS was launched in 2002 and developed under a series of Australian Research Council (ARC) Linkage Projects focusing on treaties and agreement making with Indigenous Australians. The projects were led by a team of multidisciplinary researchers and partner organisations, including Indigenous organisations and industry partners." ;
     schema:name "Agreements Treaties and Negotiated Settlements" ;
@@ -59,6 +63,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/cecc>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/cecc> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
@@ -80,6 +85,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/lc>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/lc> ;
     schema:description "Local Contexts was founded by Jane Anderson and Kim Christen in 2010. The primary objectives of Local Contexts are to enhance and legitimize locally based decision-making and Indigenous governance frameworks for determining ownership, access, and culturally appropriate conditions for sharing historical, contemporary and future collections of cultural heritage and Indigenous data. Local Contexts is focused on increasing Indigenous involvement in data governance through the integration of Indigenous values into data systems. Local Contexts offers digital strategies for Indigenous communities, cultural institutions and researchers through the TK (Traditional Knowledge) & BC (Biocultural) Labels and Notices. Together they function as a practical mechanism to advance aspirations for Indigenous data sovereignty and Indigenous innovation." ;
     schema:identifier "https://ror.org/03k8h3h23"^^id:ror ;
@@ -89,6 +95,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/nby>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/nby> ;
     schema:description "The Yawuru people are the traditional owners of the lands and waters in and around Rubibi (the town of Broome)" ;
     schema:name "Nyamba Buru Yawuru Ltd" ;
@@ -97,6 +104,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/nntt>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/nntt> ;
     dcat:qualifiedRelation
         [
@@ -117,6 +125,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/uom>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:description "The University of Melbourne is a public research university located in Melbourne, Australia. Founded in 1853, it is Australia's second oldest university and the oldest in Victoria." ;
     schema:identifier
         "84002705224"^^id:ausbn ,
@@ -127,6 +136,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/uts>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:identifier "03f0f6041"^^id:ror ;
     schema:name "University of Technology Sydney" ;
@@ -136,6 +146,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://orcid.org/0000-0002-5477-0874>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:nonIndigenous ;
     dcat:qualifiedRelation 
         [
@@ -154,6 +165,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://orcid.org/0000-0003-1983-6687>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -166,6 +178,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://data.idnau.org/pid/org/isu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcterms:replaces <https://data.idnau.org/pid/agent/isu> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/run-by-indigenous-persons> ;
     dcat:qualifiedRelation
@@ -181,6 +194,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://kurrawong.ai>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:description "Kurrawong AI is a small, Artificial Intelligence, company in Australia specialising in Knowledge Graphs." ;
     schema:identifier "31353542036"^^id:ausbn ;
@@ -190,6 +204,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/abs>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:name "Australian Bureau of Statistics" ;
     schema:url "https://www.abs.gov.au"^^xsd:anyURI ;
@@ -197,6 +212,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/dhs>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
         [
@@ -213,6 +229,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/sa>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
         [
@@ -228,6 +245,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://orcid.org/0000-0002-8742-7730>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
         [
@@ -241,6 +259,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/anu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:alternateName "ANU" ;
     schema:description "ANU is a world-leading university in Australia’s capital. Excellence is embedded in our approach to research and education." ;
@@ -253,6 +272,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/idn>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     dcat:qualifiedRelation
         [
@@ -267,6 +287,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://linked.data.gov.au/org/au>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:identifier "https://ror.org/0314h5y94"^^id:ror ;
     schema:name "Australian Government" ;
@@ -276,6 +297,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
 
 <https://data.idnau.org/pid/org/sum>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:name "Summer Institute of Linguistics" ;
     schema:url "https://www.sila.org.au/"^^xsd:anyURI ;

@@ -8,6 +8,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <http://linked.data.gov.au/org/csiro>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "CSIRO" ;
     schema:identifier
         "41687119230"^^id:ausbn ,
@@ -18,12 +19,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/28-221-722-606>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "28221722606"^^id:ausbn ;
     schema:name "Yothu Yindi" ;
 .
 
 <https://data.idnau.org/pid/org/29c3e9cb-5ea5-456e-b4fa-a90828207ffc>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -35,12 +38,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/44-122-865-623>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "44122865623"^^id:ausbn ;
     schema:name "The Kimberley Institute" ;
 .
 
 <https://data.idnau.org/pid/org/61-249-878-937>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier
         "61249878937"^^id:ausbn ,
         "https://ror.org/00892tw58"^^id:ror ;
@@ -50,6 +55,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/73-190-237-854>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "73190237854"^^id:ausbn ;
     schema:name "State Library of Victoria" ;
     schema:url "https://www.slv.vic.gov.au"^^xsd:anyURI ;
@@ -57,24 +63,28 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/75-818-456-675>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "75818456675"^^id:ausbn ;
     schema:name "The State of Queensland" ;
 .
 
 <https://data.idnau.org/pid/org/78-094-372-050>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "78094372050"^^id:ausbn ;
     schema:name "Productivity Commission" ;
 .
 
 <https://data.idnau.org/pid/org/94-100-487-572>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "94100487572"^^id:ausbn ;
     schema:name "SVA Consulting" ;
 .
 
 <https://data.idnau.org/pid/org/aiatsis>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "AIATSIS" ;
     schema:identifier
         "62020533641"^^id:ausbn ,
@@ -84,6 +94,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-archives>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -96,6 +107,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-collections>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -108,6 +120,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-library>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -120,6 +133,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-nceph>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -132,6 +146,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-rsd>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -144,6 +159,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/atsida>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -157,6 +173,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/jumbunna>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -170,6 +187,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/mayi-kuwayu-study>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -183,6 +201,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/ncig>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -195,28 +214,33 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/phidu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Public Health Information Development Unit" ;
     schema:parentOrganization <https://data.idnau.org/pid/org/99-154-937-005> ;
 .
 
 <https://data.idnau.org/pid/org/qld-dsdsatsip>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Qld Department of Seniors, Disability Services and Aboriginal and Torres Strait Islander Partnerships" ;
 .
 
 <https://data.idnau.org/pid/person/barwick>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Diane Barwick" ;
 .
 
 <https://data.idnau.org/pid/person/briscoe>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
     schema:name "Gordon Briscoe" ;
 .
 
 <https://orcid.org/0000-0002-1398-7524>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
     dcat:qualifiedRelation
         [
@@ -230,6 +254,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-2151-2190>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -242,6 +267,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-5477-0874>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -254,6 +280,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0003-1983-6687>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -266,6 +293,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/99-154-937-005>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier
         "99154937005"^^id:ausbn ,
         "https://ror.org/0351xae06"^^id:ror ;
@@ -274,6 +302,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/anu-fnp>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -286,12 +315,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://ror.org/00rqy9422>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/00rqy9422"^^id:ror ;
     schema:name "University of Queensland" ;
 .
 
 <https://linked.data.gov.au/org/uts>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier
         "77257686961"^^id:ausbn ,
         "https://ror.org/03f0f6041"^^id:ror ;

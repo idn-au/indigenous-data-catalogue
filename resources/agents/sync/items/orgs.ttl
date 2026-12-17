@@ -8,6 +8,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/7fb4c3c8-2317-4cfd-b5b8-b1c6a8c6e321>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/indigeneity/indigeneity-unknown> ;
     dcat:qualifiedRelation
         [
@@ -22,6 +23,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/aihw>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -37,12 +39,14 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/alfant>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Arnhem Land Fire Abatement Ltd" ;
     schema:url "https://www.alfant.com.au"^^xsd:anyURI ;
 .
 
 <https://data.idnau.org/pid/org/apsc>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -56,6 +60,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/ardc>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "ARDC" ;
     schema:identifier "https://ror.org/038sjwq14"^^id:ror ;
     schema:name "Australian Research Data Commons" ;
@@ -64,6 +69,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/atsichs>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "ATSICHS Brisbane" ;
     schema:identifier "22009943435"^^id:ausbn ;
     schema:name "Aboriginal and Torres Strait Islander Community Health Service Brisbane" ;
@@ -72,6 +78,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/awm>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -86,6 +93,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/caepr>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -100,6 +108,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/cass>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -114,6 +123,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/cnrs>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "Centre National de la Recherche Scientifique"@fr ;
     schema:identifier "https://ror.org/02feahw73"^^id:ror ;
     schema:name "French National Centre for Scientific Research" ;
@@ -122,6 +132,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/coap>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -136,6 +147,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/cos>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -150,6 +162,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/cribb>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "68082652471"^^id:ausbn ;
     schema:name "Julian Cribb & Associates" ;
     schema:url "https://www.juliancribb.net"^^xsd:anyURI ;
@@ -157,6 +170,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/dod>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -173,6 +187,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/dva>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -187,6 +202,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/fses>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -201,17 +217,20 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/kimberleyinstitute>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Kimberley Institute" ;
 .
 
 <https://data.idnau.org/pid/org/knp>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "37125747140"^^id:ausbn ;
     schema:name "Kakadu Native Plants Pty Ltd" ;
 .
 
 <https://data.idnau.org/pid/org/naaja>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "63118017842"^^id:ausbn ;
     schema:name "North Australian Aboriginal Justice Agency" ;
     schema:url "https://www.naaja.org.au"^^xsd:anyURI ;
@@ -219,6 +238,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/nailsa>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "80149061174"^^id:ausbn ;
     schema:name "North Australia Indigenous Land & Sea Alliance Ltd" ;
     schema:url "https://nailsma.org.au"^^xsd:anyURI ;
@@ -226,6 +246,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/ncis>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -240,6 +261,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/niaa>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -253,6 +275,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/nulungu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -266,6 +289,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/org/yawuru>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:name "Yawuru" ;
     schema:spatial <https://data.idnau.org/pid/ilm/feature/K1> ;
     schema:url "http://www.yawuru.org.au"^^xsd:anyURI ;
@@ -273,6 +297,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/cdu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:identifier "https://ror.org/048zcaj52"^^id:ror ;
     schema:name "Charles Darwin University" ;
     schema:url "https://www.cdu.edu.au"^^xsd:anyURI ;
@@ -280,6 +305,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://ror.org/0059y1582>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "W3C" ;
     schema:identifier "https://ror.org/0059y1582"^^id:ror ;
     schema:name "World Wide Web Consortium" ;
@@ -288,6 +314,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://ror.org/011rpdz66>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "AIATSIS" ;
     schema:identifier "https://ror.org/011rpdz66"^^id:ror ;
     schema:name "Australian Institute of Aboriginal and Torres Strait Islander Studies" ;
@@ -296,6 +323,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://ror.org/02swcnz29>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -311,6 +339,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/und>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "Notre Dame" ;
     schema:identifier "https://ror.org/02stey378"^^id:ror ;
     schema:name "University of Notre Dame" ;
@@ -319,6 +348,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://linked.data.gov.au/org/anu>
     a schema:Organization ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:alternateName "ANU" ;
     schema:description "ANU is a world-leading university in Australia’s capital. Excellence is embedded in our approach to research and education." ;

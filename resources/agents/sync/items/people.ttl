@@ -8,6 +8,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/06a6f668-3b50-42cd-962e-f687060539fd>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -20,6 +21,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/2661a8c6-5f2b-443b-9396-91abeb661805>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -32,6 +34,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/26ec685f-409d-4698-9aa6-3e8b70f0de40>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
     dcat:qualifiedRelation
         [
@@ -46,6 +49,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/303733f1-8467-4f6c-a076-1dde806b77c8>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -59,6 +63,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/32541463-d9dc-4977-a20f-79caabdbbb1b>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
     dcat:qualifiedRelation
         [
@@ -72,6 +77,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/34d5d6aa-a5b7-4e3a-91f8-117ffeb474d1>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -87,6 +93,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/35f3968d-5b48-472d-9c11-f25816e14156>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -99,6 +106,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/4bcdb364-2bc6-4352-90eb-272c962849c5>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -112,6 +120,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/4d3e7bf1-8c6f-46e5-b37b-c935bdcd4a29>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -124,6 +133,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/6b196829-bdf7-44d0-9372-e81b787e8030>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -137,6 +147,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/7028f9cd-099c-43be-8183-73ed90666564>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -149,6 +160,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/8d860850-d344-4345-803f-63bf953f5970>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -161,6 +173,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/92dc96f8-d130-4fe0-acb5-e20449d701a5>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -174,6 +187,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/9ae5ce5c-ac22-43eb-a7a5-7edb8e54ddfe>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -187,6 +201,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/abe4bbc4-171b-4ad2-be4b-3fa6c741cb98>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -199,6 +214,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/af428829-0c5c-4bb9-9cd8-47c24e10577c>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
     dcat:qualifiedRelation
         [
@@ -213,6 +229,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/c38257f6-e2f7-4b25-a0f8-61fc35333971>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -225,6 +242,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/cab5236f-d970-472b-86ca-6d64d746b382>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -238,6 +256,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/person/e758f983-540b-4e36-aebd-f00a55132a15>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -250,6 +269,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0001-6348-8734>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -263,6 +283,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0001-7121-9710>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -276,6 +297,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-0346-2820>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:nonIndigenous ;
     dcat:qualifiedRelation
         [
@@ -290,6 +312,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-0879-0313>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -304,6 +327,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-3128-4638>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -317,6 +341,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-4214-2205>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -331,6 +356,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-7675-9916>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -346,6 +372,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-7923-6379>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -360,6 +387,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0002-9046-8226>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -373,6 +401,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0003-1489-2866>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -386,6 +415,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0000-0003-4471-0998>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
@@ -400,6 +430,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://orcid.org/0009-0004-9228-3892>
     a schema:Person ;
+    schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
         [
             a dcat:Relationship ;
