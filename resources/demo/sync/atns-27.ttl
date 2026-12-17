@@ -1,8 +1,8 @@
 PREFIX atns: <https://linked.data.gov.au/def/atns/model/>
-PREFIX atns-cat: <https://data.idnau.org/pid/atns-cat/>
-PREFIX atns-country: <https://linked.data.gov.au/def/atns/country/>
-PREFIX atns-sub: <https://linked.data.gov.au/def/atns/sub/>
-PREFIX atns-subcat: <https://linked.data.gov.au/def/atns/subcat/>
+PREFIX atns-cat: <https://data.idnau.org/pid/vocab/atns-cat/>
+PREFIX atns-country: <https://data.idnau.org/pid/vocab/atns-country/>
+PREFIX atns-sub: <https://data.idnau.org/pid/vocab/atns-sub/>
+PREFIX atns-subcat: <https://data.idnau.org/pid/vocab/atns-subcat/>
 PREFIX cat-obj-types: <https://data.idnau.org/pid/vocab/cat-obj-types/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX idn-policy: <https://data.idnau.org/pid/policy/>
@@ -11,9 +11,7 @@ PREFIX schema: <https://schema.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 idn-resource:dd9b004b-1c22-5b53-8381-bd93760ee922
-    a
-        atns:Entity ,
-        schema:CreativeWork ;
+    a schema:CreativeWork ;
     dcterms:relation idn-policy:telstra-ngaanyatjarra-ilua ;
     atns:category atns-cat:13e77fec-44fd-554f-a075-ec60788eb1b1 ;
     atns:country atns-country:244f6961-729f-5b21-8fc9-baff9dd9af7e ;
@@ -32,4 +30,5 @@ idn-resource:dd9b004b-1c22-5b53-8381-bd93760ee922
     schema:location "Shire of Laverton and Shire of Ngaanyatjarra, West, Western Australia, Australia"@en ;
     schema:name "Telstra Ngaanyatjarra Indigenous Land Use Agreement (ILUA)"@en ;
     schema:startDate "2006-08-11"^^xsd:date ;
+    schema:dateModified "2026-12-17"^^xsd:date ;
 .

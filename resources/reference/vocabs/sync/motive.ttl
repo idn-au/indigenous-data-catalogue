@@ -1,0 +1,60 @@
+PREFIX astatus: <https://linked.data.gov.au/def/reg-statuses/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX sdo: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<https://data.idnau.org/pid/vocab/motive/opportunity>
+    a skos:Concept ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
+    skos:definition "The motive assigned to an event is opportunity."@en ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Opportunity"^^xsd:token ;
+    skos:prefLabel "Opportunity"@en ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
+.
+
+<https://data.idnau.org/pid/vocab/motive/reprisal>
+    a skos:Concept ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
+    skos:definition "The motive assigned to an event is reprisal."@en ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Reprisal"^^xsd:token ;
+    skos:prefLabel "Reprisal"@en ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
+.
+
+<https://data.idnau.org/pid/vocab/motive/unknown>
+    a skos:Concept ;
+    rdfs:isDefinedBy <https://data.idnau.org/pid/vocab/motive> ;
+    skos:definition "The motive assigned to an event is unknown."@en ;
+    skos:inScheme <https://data.idnau.org/pid/vocab/motive> ;
+    skos:notation "Unknown"^^xsd:token ;
+    skos:prefLabel "Unknown"@en ;
+    skos:topConceptOf <https://data.idnau.org/pid/vocab/motive> ;
+.
+
+<https://linked.data.gov.au/org/idn>
+    a sdo:Organization ;
+    sdo:name "Indigenous Data Network" ;
+    sdo:url "https://mspgh.unimelb.edu.au/centres-institutes/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
+.
+
+<https://data.idnau.org/pid/vocab/motive>
+    a skos:ConceptScheme ;
+    skos:changeNote "2026-11-05: Updated to be VocPub conformant" , "2026-12-03: Switched over to data.idnau.org namespace" ;
+    skos:definition "Motives assigned to events in the Colonial Frontier Massacres in Australia, 1788–1930 dataset."@en ;
+    skos:hasTopConcept
+        <https://data.idnau.org/pid/vocab/motive/opportunity> ,
+        <https://data.idnau.org/pid/vocab/motive/reprisal> ,
+        <https://data.idnau.org/pid/vocab/motive/unknown> ;
+    skos:prefLabel "Motive" ;
+    sdo:creator <https://linked.data.gov.au/org/idn> ;
+    sdo:dateCreated "2026-08-06"^^xsd:date ;
+    sdo:dateModified "2026-12-03"^^xsd:date ;
+    sdo:publisher <https://linked.data.gov.au/org/idn> ;
+    sdo:status astatus:experimental ;
+    sdo:version "0.2.0" ;
+    dcterms:replaces <https://linked.data.gov.au/def/motive> ;
+.

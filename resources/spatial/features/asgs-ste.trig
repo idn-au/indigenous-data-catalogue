@@ -1,0 +1,55 @@
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX ste: <https://linked.data.gov.au/dataset/asgsed3/STE/>
+
+<https://linked.data.gov.au/dataset/asgsed3> {
+    <https://linked.data.gov.au/dataset/asgsed3/STE>
+        rdfs:member ste:1 , ste:2 , ste:3 , ste:4 , ste:5 , ste:6 , ste:7 , ste:8 , ste:9 ;
+    .
+
+    ste:1
+        a geo:Feature ;
+        schema:name "New South Wales"@en ;
+    .
+
+    ste:2
+        a geo:Feature ;
+        schema:name "Victoria"@en ;
+    .
+
+    ste:3
+        a geo:Feature ;
+        schema:name "Queensland"@en ;
+    .
+
+    ste:4
+        a geo:Feature ;
+        schema:name "South Australia"@en ;
+    .
+
+    ste:5
+        a geo:Feature ;
+        schema:name "Western Australia"@en ;
+    .
+
+    ste:6
+        a geo:Feature ;
+        schema:name "Tasmania"@en ;
+    .
+
+    ste:7
+        a geo:Feature ;
+        schema:name "Northern Territory"@en ;
+    .
+
+    ste:8
+        a geo:Feature ;
+        schema:name "Australian Capital Territory"@en ;
+    .
+
+    ste:9
+        a geo:Feature ;
+        schema:name "Other Territories"@en ;
+    .
+}

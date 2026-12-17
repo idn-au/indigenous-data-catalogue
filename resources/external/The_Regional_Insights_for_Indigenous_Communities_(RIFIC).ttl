@@ -6,7 +6,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/resource/319ac706-fb32-4021-9759-634cfce12819>
     a schema:CreativeWork ;
-    dcterms:type <https://data.idnau.org/pid/vocab/indigeneity/about-indigenous-people> ;
+    schema:keywords <https://data.idnau.org/pid/vocab/indigeneity/about-indigenous-people> ;
     prov:qualifiedAttribution 
         [
             a prov:Attribution ;
@@ -21,7 +21,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:copyrightNotice "© Australian Institute of Health and Welfare 2026" ;
     schema:dateCreated "2025"^^xsd:gYear ;
     schema:dateIssued "2025"^^xsd:gYear ;
-    schema:dateModified "2026-08-21"^^xsd:date ;
+    schema:dateModified "2026-11-28"^^xsd:date ;
     schema:description """The Regional Insights for Indigenous Communities (RIFIC) website brings together a range of regional statistics about the health and wellbeing of Aboriginal and Torres Strait Islander people and their communities. The aim of the website is to provide access to data at a local level, to help communities set their priorities and participate in joint planning with government and service providers. The Indigenous communities and Other locations referenced, are derived from the Australian Government Indigenous Programs & Policy Locations and Australian Bureau of Statistics’ State Suburbs data sets. Refer to the Communities and locations page for more information.
 Information about data is supplied through three main dashboards:
 The Regional overview dashboard allows you to search for a community (or other location) and view statistics about a region that community is in. You can use the dashboard to compare regions and select different topics.
@@ -49,9 +49,7 @@ The health of both mothers and babies can have important ongoing implications. E
             a schema:DataDownload ;
             dcat:accessURL "https://www.rific.gov.au/life-stages/mothers-and-babies?app=rific&code=lsmb&release=r2&latitude=-24&longitude=134&region=MH_AUS"^^xsd:anyURI ;
             schema:description """The Life stages dashboard allows you to search for a community (or other location) and access regional level statistics on and related to the relevant life stage. You can use the dashboard to compare regions and look at trends over time, where possible.
-The health of both mothers and babies can have important ongoing implications. Explore the characteristics and health of mothers and their babies through interactive data visualisations, and in-depth information and trends on the antenatal period, labour and birth, and outcomes for babies at birth.
-
-""" ;
+The health of both mothers and babies can have important ongoing implications. Explore the characteristics and health of mothers and their babies through interactive data visualisations, and in-depth information and trends on the antenatal period, labour and birth, and outcomes for babies at birth.""" ;
             schema:name "Mothers and Babies : Life Stages" ;
         ] ;
     schema:keywords
@@ -67,13 +65,14 @@ The health of both mothers and babies can have important ongoing implications. E
         <https://vocabularyserver.com/apais/xml.php?skosTema=8> ,
         "External" ;
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
-    schema:name " The Regional Insights for Indigenous Communities (RIFIC)" ;
+    schema:name "The Regional Insights for Indigenous Communities (RIFIC)" ;
     schema:usageInfo <https://linked.data.gov.au/def/data-access-rights/open> ;
+    schema:version "1" ;
 .
 
 <https://data.idnau.org/pid/organization/5b819e8a-927f-49ef-b885-2bb072b067ef>
     a schema:Organization ;
-    dcterms:type <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
+    schema:keywords <https://data.idnau.org/pid/vocab/org-indigeneity/non-indigenous> ;
     schema:description """The Australian Institute of Health and Welfare (AIHW) is an independent statutory Australian Government agency with more than 35 years of experience working with health and welfare data.
 Role
 Their role is to provide meaningful information and statistics for the benefit of the Australian people by:
