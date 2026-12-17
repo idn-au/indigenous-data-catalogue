@@ -2775,8 +2775,7 @@ We use knowledge graphs for data storage, as a transfer format, when serialised,
 
 <https://linked.data.gov.au/org/dcceew>
     schema:name
-        "Department of Climate Change, Energy, the Environment and Water" ,
-        "Department of Climate Change, energy, the Environment and Water" ;
+        "Department of Climate Change, Energy, the Environment and Water" ;
 .
 
 <https://linked.data.gov.au/org/idn>
