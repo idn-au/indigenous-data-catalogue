@@ -1,10 +1,11 @@
 PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX odrl: <http://www.w3.org/ns/odrl/2/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX schema: <https://schema.org/>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 <https://data.idnau.org/pid/nntt> {
-<https://data.idnau.org/pid/agil/point-locations>
+<https://data.idnau.org/pid/nntt/ilua>
     rdfs:member
         <https://data.idnau.org/pid/nntt/QIA2000-004> ,
         <https://data.idnau.org/pid/nntt/QIA2000-005> ,
@@ -338,7 +339,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -349,7 +352,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -360,7 +365,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -371,7 +378,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -382,7 +391,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -393,7 +404,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -404,7 +417,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -415,7 +430,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2000-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -426,7 +443,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2001-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -437,7 +456,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2001-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -448,7 +469,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2001-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -459,7 +482,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/QIA2001-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -470,7 +495,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2003-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -481,7 +508,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2003-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -492,7 +521,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2003-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -503,7 +534,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2004-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -514,7 +547,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2004-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -525,7 +560,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2005-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -536,7 +573,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2005-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -547,7 +586,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -558,7 +599,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -569,7 +612,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -580,7 +625,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -591,7 +638,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -602,7 +651,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -613,7 +664,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -624,7 +677,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -635,7 +690,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -646,7 +703,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -657,7 +716,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-019>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -668,7 +729,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-020>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -679,7 +742,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-021>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -690,7 +755,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-022>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -701,7 +768,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2006-023>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -712,7 +781,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2007-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -723,7 +794,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -734,7 +807,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -745,7 +820,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -756,7 +833,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -767,7 +846,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -778,7 +859,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -789,7 +872,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -800,7 +885,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -811,7 +898,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -822,7 +911,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -833,7 +924,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -844,7 +937,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2008-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -855,7 +950,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2009-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -866,7 +963,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2009-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -877,7 +976,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2009-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -888,7 +989,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2010-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -899,7 +1002,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -910,7 +1015,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -921,7 +1028,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -932,7 +1041,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -943,7 +1054,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -954,7 +1067,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -965,7 +1080,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -976,7 +1093,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -987,7 +1106,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -998,7 +1119,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1009,7 +1132,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1020,7 +1145,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1031,7 +1158,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1042,7 +1171,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1053,7 +1184,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1064,7 +1197,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1075,7 +1210,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-018>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1086,7 +1223,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-019>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1097,7 +1236,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-020>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1108,7 +1249,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-021>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1119,7 +1262,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-022>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1130,7 +1275,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-023>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1141,7 +1288,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-024>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1152,7 +1301,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2011-025>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1163,7 +1314,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1174,7 +1327,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1185,7 +1340,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1196,7 +1353,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1207,7 +1366,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1218,7 +1379,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1229,7 +1392,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1240,7 +1405,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1251,7 +1418,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1262,7 +1431,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1273,7 +1444,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1284,7 +1457,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1295,7 +1470,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1306,7 +1483,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1317,7 +1496,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1328,7 +1509,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1339,7 +1522,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2012-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1350,7 +1535,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2013-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1361,7 +1548,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2013-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1372,7 +1561,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1383,7 +1574,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1394,7 +1587,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1405,7 +1600,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1416,7 +1613,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1427,7 +1626,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1438,7 +1639,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1449,7 +1652,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1460,7 +1665,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1471,7 +1678,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1482,7 +1691,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1493,7 +1704,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2014-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1504,7 +1717,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2015-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1515,7 +1730,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2015-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1526,7 +1743,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2015-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1537,7 +1756,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2015-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1548,7 +1769,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2016-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1559,7 +1782,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2016-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1570,7 +1795,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2016-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1581,7 +1808,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2016-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1592,7 +1821,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2017-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1603,7 +1834,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2017-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1614,7 +1847,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2018-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1625,7 +1860,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2018-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1636,7 +1873,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2018-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1647,7 +1886,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2019-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1658,7 +1899,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2019-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1669,7 +1912,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2020-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1680,7 +1925,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2020-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1691,7 +1938,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2021-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1702,7 +1951,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2022-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1713,7 +1964,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2022-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1724,7 +1977,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SI2022-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1735,7 +1990,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/SIA2000-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1746,7 +2003,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2001-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1757,7 +2016,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2001-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1768,7 +2029,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2002-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1779,7 +2042,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2002-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1790,7 +2055,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2002-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1801,7 +2068,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2002-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1812,7 +2081,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1823,7 +2094,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1834,7 +2107,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1845,7 +2120,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1856,7 +2133,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1867,7 +2146,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1878,7 +2159,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1889,7 +2172,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2004-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1900,7 +2185,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1911,7 +2198,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1922,7 +2211,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1933,7 +2224,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1944,7 +2237,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1955,7 +2250,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1966,7 +2263,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1977,7 +2276,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1988,7 +2289,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -1999,7 +2302,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2010,7 +2315,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2005-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2021,7 +2328,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2006-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2032,7 +2341,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2007-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2043,7 +2354,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2007-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2054,7 +2367,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2008-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2065,7 +2380,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2009-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2076,7 +2393,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2010-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2087,7 +2406,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2010-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2098,7 +2419,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2010-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2109,7 +2432,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2011-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2120,7 +2445,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2012-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2131,7 +2458,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2012-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2142,7 +2471,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2012-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2153,7 +2484,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2012-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2164,7 +2497,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2012-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2175,7 +2510,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2186,7 +2523,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2197,7 +2536,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2208,7 +2549,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2219,7 +2562,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2230,7 +2575,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2241,7 +2588,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2252,7 +2601,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2263,7 +2614,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2274,7 +2627,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2013-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2285,7 +2640,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2015-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2296,7 +2653,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2015-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2307,7 +2666,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2016-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2318,7 +2679,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2018-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2329,7 +2692,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2018-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2340,7 +2705,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2019-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2351,7 +2718,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VI2023-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2362,7 +2731,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VIA1999-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2373,7 +2744,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VIA2000-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2384,7 +2757,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VIA2000-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2395,7 +2770,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VIA2000-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2406,7 +2783,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/VIA2001-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2417,7 +2796,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2001-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2428,7 +2809,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2002-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2439,7 +2822,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2004-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2450,7 +2835,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2004-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2461,7 +2848,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2005-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2472,7 +2861,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2005-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2483,7 +2874,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2005-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2494,7 +2887,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2006-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2505,7 +2900,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2006-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2516,7 +2913,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2007-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2527,7 +2926,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2008-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2538,7 +2939,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2549,7 +2952,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-023>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2560,7 +2965,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-024>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2571,7 +2978,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-025>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2582,7 +2991,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-026>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2593,7 +3004,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2009-027>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2604,7 +3017,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2615,7 +3030,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2626,7 +3043,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2637,7 +3056,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2648,7 +3069,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2659,7 +3082,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2670,7 +3095,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2681,7 +3108,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2692,7 +3121,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2703,7 +3134,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2714,7 +3147,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2725,7 +3160,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2736,7 +3173,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2747,7 +3186,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2758,7 +3199,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2769,7 +3212,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2780,7 +3225,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-018>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2791,7 +3238,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-019>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2802,7 +3251,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-020>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2813,7 +3264,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-021>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2824,7 +3277,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-022>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2835,7 +3290,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-023>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2846,7 +3303,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-024>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2857,7 +3316,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-025>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2868,7 +3329,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-026>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2879,7 +3342,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2010-027>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2890,7 +3355,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2901,7 +3368,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2912,7 +3381,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2923,7 +3394,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2934,7 +3407,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2945,7 +3420,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2956,7 +3433,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2967,7 +3446,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2978,7 +3459,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2011-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -2989,7 +3472,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3000,7 +3485,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3011,7 +3498,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3022,7 +3511,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3033,7 +3524,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3044,7 +3537,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3055,7 +3550,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3066,7 +3563,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3077,7 +3576,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3088,7 +3589,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2012-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3099,7 +3602,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3110,7 +3615,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3121,7 +3628,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3132,7 +3641,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3143,7 +3654,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3154,7 +3667,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3165,7 +3680,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3176,7 +3693,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3187,7 +3706,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3198,7 +3719,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3209,7 +3732,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3220,7 +3745,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2013-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3231,7 +3758,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3242,7 +3771,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3253,7 +3784,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3264,7 +3797,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3275,7 +3810,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3286,7 +3823,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3297,7 +3836,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3308,7 +3849,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3319,7 +3862,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3330,7 +3875,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3341,7 +3888,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3352,7 +3901,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3363,7 +3914,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3374,7 +3927,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2014-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3385,7 +3940,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3396,7 +3953,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3407,7 +3966,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3418,7 +3979,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3429,7 +3992,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3440,7 +4005,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3451,7 +4018,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3462,7 +4031,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3473,7 +4044,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3484,7 +4057,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3495,7 +4070,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3506,7 +4083,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3517,7 +4096,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3528,7 +4109,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-018>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3539,7 +4122,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-019>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3550,7 +4135,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-020>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3561,7 +4148,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-021>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3572,7 +4161,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2015-022>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3583,7 +4174,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-001>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3594,7 +4187,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3605,7 +4200,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-003>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3616,7 +4213,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3627,7 +4226,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-005>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3638,7 +4239,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3649,7 +4252,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3660,7 +4265,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3671,7 +4278,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3682,7 +4291,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3693,7 +4304,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3704,7 +4317,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3715,7 +4330,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3726,7 +4343,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3737,7 +4356,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3748,7 +4369,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-016>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3759,7 +4382,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-017>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3770,7 +4395,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-018>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3781,7 +4408,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-019>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3792,7 +4421,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-020>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3803,7 +4434,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-021>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3814,7 +4447,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2016-022>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3825,7 +4460,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-002>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3836,7 +4473,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-004>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3847,7 +4486,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-006>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3858,7 +4499,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-007>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3869,7 +4512,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-008>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3880,7 +4525,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-009>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3891,7 +4538,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-010>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3902,7 +4551,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-011>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3913,7 +4564,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-012>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3924,7 +4577,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-013>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3935,7 +4590,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-014>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
@@ -3946,7 +4603,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 .
 
 <https://data.idnau.org/pid/nntt/WI2017-015>
-    a geo:Feature ;
+    a
+        geo:Feature ,
+        odrl:Asset ;
     geo:hasGeometry
         [
             a geo:Geometry ;
