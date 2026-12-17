@@ -62,7 +62,7 @@ The health of both mothers and babies can have important ongoing implications. E
     schema:license <http://purl.org/NET/rdflicense/cc-by4.0> ;
     schema:name "The Regional Insights for Indigenous Communities (RIFIC)" ;
     schema:usageInfo <https://linked.data.gov.au/def/data-access-rights/open> ;
-    schema:version "1" ;
+    schema:version "2" ;
 .
 
 <https://data.idnau.org/pid/org/aihw>
