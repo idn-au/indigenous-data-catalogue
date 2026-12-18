@@ -259,7 +259,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:url "https://cass.anu.edu.au/study/australian-indigenous-studies"^^xsd:anyURI ;
 .
 
-<https://data.idnau.org/pid/org/niaa>
+<https://linked.data.gov.au/org/niaa>
     a schema:Organization ;
     schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     dcat:qualifiedRelation
@@ -268,7 +268,9 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             schema:agent <https://linked.data.gov.au/org/au> ;
             schema:roleName aarr:partOf ;
         ] ;
-    schema:identifier "30429895164"^^id:ausbn ;
+    schema:identifier 
+        "https://ror.org/01y9eeh73"^^id:ror ,
+        "30429895164"^^id:ausbn ;
     schema:name "National Indigenous Australians Agency" ;
     schema:url "https://www.niaa.gov.au"^^xsd:anyURI ;
 .
