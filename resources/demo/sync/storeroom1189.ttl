@@ -82,6 +82,6 @@ uom:
     a schema:Organization ;
     schema:keywords orgind:non-indigenous ;
     schema:alternateName "UoM" ;
-    schema:name "University of Melbourne" ;
+    schema:name "The University of Melbourne" ;
     schema:url "https://www.unimelb.edu.au"^^xsd:anyURI ;
 .
