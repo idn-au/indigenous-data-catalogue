@@ -630,7 +630,7 @@ Islander peoples, communities, cultures, lands, or knowledges, including:
     schema:citation "https://www.naaja.org.au/"^^xsd:anyURI ;
 .
 
-<https://data.idnau.org/pid/org/niaa>
+<https://linked.data.gov.au/org/niaa>
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
     skos:altLabel "NIAA"@en ;
@@ -810,7 +810,7 @@ cs:
         <https://data.idnau.org/pid/org/ardc> ,
         <https://data.idnau.org/pid/org/atsichs> ,
         <https://data.idnau.org/pid/org/naaja> ,
-        <https://data.idnau.org/pid/org/niaa> ,
+        <https://linked.data.gov.au/org/niaa> ,
         <https://kurrawong.ai> ,
         <https://linked.data.gov.au/org/idn> ;
     skos:historyNote "This glossary is developed to assist ongoing operation of the Indigenous Data Network." ;
