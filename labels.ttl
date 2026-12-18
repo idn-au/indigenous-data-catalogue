@@ -3027,6 +3027,10 @@ schema:currency
     schema:name "currency" ;
 .
 
+schema:dateAcquired
+    schema:name "date acquired" ;
+.
+
 schema:dateCreated
     schema:description "The date on which the CreativeWork was created or the item was added to a DataFeed." ;
     schema:name "date created" ;
