@@ -224,7 +224,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
         "O-000880"^^idncp:agorId ,
         "CA-7853"^^idncp:crsId ;
     schema:name "Department of Human Services" ;
-    schema:url "https://www.humanservices.gov.au"^^xsd:anyURI ;
+    schema:url "https://www.servicesaustralia.gov.au"^^xsd:anyURI ;
 .
 
 <https://linked.data.gov.au/org/sa>
