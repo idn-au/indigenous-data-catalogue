@@ -96,7 +96,7 @@ atns-cat:8896af60-959e-5d4c-b541-5947e9f5ca5f
 
 <https://orcid.org/0000-0001-5640-3202>
     a schema:Person ;
-    schema:email "les@kurrawong.ai" ;
+    schema:email "les@kurrawong.ai"^^xsd:anyURI ;
     schema:name "Les Kneebone" ;
 .
 

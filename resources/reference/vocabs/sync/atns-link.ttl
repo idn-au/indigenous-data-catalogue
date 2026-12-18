@@ -52,7 +52,7 @@ atns-link:59eb95a0-0ea8-589a-9128-470d74fb78f3
 
 <https://orcid.org/0000-0001-5640-3202>
     a schema:Person ;
-    schema:email "les@kurrawong.ai" ;
+    schema:email "les@kurrawong.ai"^^xsd:anyURI ;
     schema:name "Les Kneebone" ;
 .
 

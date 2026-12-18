@@ -47,7 +47,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
             schema:roleName aarr:memberOf ;
         ] ;
     schema:description "Vocabulary Specialist at KurrawongAI" ;
-    schema:email "les@kurrawong.ai" ;
+    schema:email "les@kurrawong.ai"^^xsd:anyURI ;
     schema:identifier "https://orcid.org/0000-0001-5640-3202"^^id:orcid ;
     schema:name "Les Kneebone" ;
 .
