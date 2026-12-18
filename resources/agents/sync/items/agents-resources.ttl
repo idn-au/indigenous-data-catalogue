@@ -82,7 +82,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:name "SVA Consulting" ;
 .
 
-<https://data.idnau.org/pid/org/aiatsis>
+<https://linked.data.gov.au/org/aiatsis>
     a schema:Organization ;
     schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "AIATSIS" ;
