@@ -131,7 +131,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
         "84002705224"^^id:ausbn ,
         "https://ror.org/01ej9dk98"^^id:ror ;
     schema:name "The University of Melbourne" ;
-    schema:url "https://www.unimelb.edu.au/"^^xsd:anyURI ;
+    schema:url "https://www.unimelb.edu.au"^^xsd:anyURI ;
 .
 
 <https://linked.data.gov.au/org/uts>
