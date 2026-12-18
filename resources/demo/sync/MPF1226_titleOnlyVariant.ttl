@@ -46,5 +46,5 @@ orgrol:bc9c0054-7929-4b61-9c72-b4b9613b7ede
 
 <https://linked.data.gov.au/org/uom>
     a schema:Organization ;
-    schema:name "The University of Melbourne"@en ;
+    schema:name "The University of Melbourne" ;
 .
