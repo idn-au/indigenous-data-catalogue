@@ -138,7 +138,7 @@ If you know of (or think there may be) items among the collections here of relev
 idn:
     a schema:Organization ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idnau.org"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 :authorization

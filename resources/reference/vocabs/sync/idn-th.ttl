@@ -394,7 +394,7 @@ apo:e6d90a8f-eeeb-47eb-b61c-5c9cbab9f025
 idn:
     a schema:Organization ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idnau.org"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 rdmtcs:

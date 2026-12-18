@@ -119,7 +119,7 @@ kai:
 <https://linked.data.gov.au/org/idn>
     a schema:Organization ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idnau.org"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 ont:

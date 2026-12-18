@@ -110,7 +110,7 @@ CC0 (aka CC Zero) is a public dedication tool, which enables creators to give up
 <https://linked.data.gov.au/org/idn>
     a schema:Organization ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idnau.org"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 rdflicense:cc-by4.0

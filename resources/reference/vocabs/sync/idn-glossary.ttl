@@ -715,7 +715,7 @@ dataroles:subjectAgent
     skos:topConceptOf cs: ;
     schema:citation "https://idnau.org"^^xsd:anyURI ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idnau.org"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 :6ac34814-bd33-44ce-a1e9-5c71e88f8d06
