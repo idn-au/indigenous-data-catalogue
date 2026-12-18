@@ -59,7 +59,7 @@ atns-link:59eb95a0-0ea8-589a-9128-470d74fb78f3
 <https://linked.data.gov.au/org/idn>
     a schema:Organization ;
     schema:name "Indigenous Data Network" ;
-    schema:url "https://idn.org.au"^^xsd:anyURI ;
+    schema:url "https://publichealth.unimelb.edu.au/onemda/research-group/indigenous-studies-unit/indigenous-data-network"^^xsd:anyURI ;
 .
 
 cs:
