@@ -173,7 +173,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
             schema:roleName aarr:affiliateOf ;
         ] ;
     schema:email "ssilcot@gmail.com"^^xsd:anyURI ;
-    schema:name "Sandra Silcot"@en ;
+    schema:name "Sandra Silcot" ;
 .
 
 <https://data.idnau.org/pid/org/isu>
