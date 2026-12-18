@@ -160,7 +160,7 @@ The Act establishes the Tribunal as an independent body with a wide range of fun
             schema:roleName aarr:affiliateOf ;
         ] ;
     schema:email "leonard.smith@anu.edu.au"^^xsd:anyURI ;
-    schema:name "Len Smith"@en ;
+    schema:name "Len Smith" ;
 .
 
 <https://orcid.org/0000-0003-1983-6687>
