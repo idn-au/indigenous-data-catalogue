@@ -564,7 +564,7 @@ Islander peoples, communities, cultures, lands, or knowledges, including:
     schema:citation "https://ardc.edu.au/hass-and-indigenous-research-data-commons/"^^xsd:anyURI ;
 .
 
-<https://data.idnau.org/pid/org/aiatsis>
+<https://linked.data.gov.au/org/aiatsis>
     a skos:Concept ;
     rdfs:isDefinedBy cs: ;
     skos:altLabel "AIATSIS"@en ;
@@ -804,7 +804,7 @@ cs:
         :f3ddb2c6-6bcd-411a-9fd0-fb2349a7d05d ,
         :f962d3c0-b94d-4306-9c47-f1c430509101 ,
         :fe51a1c3-b6dd-43ea-9976-2a194b389f06 ,
-        <https://data.idnau.org/pid/org/aiatsis> ,
+        <https://linked.data.gov.au/org/aiatsis> ,
         <https://data.idnau.org/pid/org/aihw> ,
         <https://data.idnau.org/pid/org/aps> ,
         <https://data.idnau.org/pid/org/ardc> ,
