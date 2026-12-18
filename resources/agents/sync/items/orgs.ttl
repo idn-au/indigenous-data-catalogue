@@ -320,7 +320,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:alternateName "AIATSIS" ;
     schema:identifier "https://ror.org/011rpdz66"^^id:ror ;
     schema:name "Australian Institute of Aboriginal and Torres Strait Islander Studies" ;
-    schema:url "https://www.w3.org/"^^xsd:anyURI ;
+    schema:url "https://aiatsis.gov.au"^^xsd:anyURI ;
 .
 
 <https://ror.org/02swcnz29>
