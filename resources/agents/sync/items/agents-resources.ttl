@@ -231,7 +231,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:name "Diane Barwick" ;
 .
 
-<https://data.idnau.org/pid/person/briscoe>
+<https://data.idnau.org/pid/person/af428829-0c5c-4bb9-9cd8-47c24e10577c>
     a schema:Person ;
     schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:keywords pis:indigenous ;
