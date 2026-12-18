@@ -303,7 +303,7 @@ void:inDataset
 
 <http://viaf.org/viaf/3517148390832810830006>
     schema:description "Australian aboriginal leader" ;
-    schema:name "RaymattjaMarika-Munungirritj"@en-AU ;
+    schema:name "Raymattja Marika-Munungirritj" ;
 .
 
 <http://www.opengis.net/ont/geosparql>
