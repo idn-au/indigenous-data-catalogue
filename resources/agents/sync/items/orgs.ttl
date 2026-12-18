@@ -312,7 +312,7 @@ PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
     schema:url "https://www.w3.org/"^^xsd:anyURI ;
 .
 
-<https://ror.org/011rpdz66>
+<https://linked.data.gov.au/org/aiatsis>
     a schema:Organization ;
     schema:isPartOf <https://data.idnau.org/pid/agentsdb> ;
     schema:alternateName "AIATSIS" ;
